@@ -74,6 +74,11 @@ class VideoLayerPrivate
         bool m_outputsAsInputs {false};
         bool m_firstRun {true};
 
+        // While the saved sources are being restored every setter would
+        // rewrite (and fdatasync) the whole configuration file, so the saves
+        // are deferred and done once at the end.
+        bool m_loadingSources {false};
+
         // Dedicated discovery instances
         AkElementPtr m_cameraDiscovery {akPluginManager->create<AkElement>("VideoSource/CameraCapture")};
         AkElementPtr m_screenDiscovery {akPluginManager->create<AkElement>("VideoSource/DesktopCapture")};
@@ -1365,6 +1370,7 @@ void VideoLayerPrivate::loadProperties()
 
     config.beginGroup("StreamConfigs");
     int size = config.beginReadArray("sources");
+    this->m_loadingSources = true;
 
     for (int i = 0; i < size; i++) {
         config.setArrayIndex(i);
@@ -1408,8 +1414,13 @@ void VideoLayerPrivate::loadProperties()
         self->setSourceLabel(id, label);
     }
 
+    this->m_loadingSources = false;
+
     config.endArray();
     config.endGroup();
+
+    if (size > 0)
+        this->saveSources();
 
     if (this->m_firstRun)
         this->trySetupFirstRunDevice();
@@ -1462,6 +1473,9 @@ void VideoLayerPrivate::trySetupFirstRunDevice()
 
 void VideoLayerPrivate::saveSources()
 {
+    if (this->m_loadingSources)
+        return;
+
     QSettings config;
     config.beginGroup("StreamConfigs");
     config.beginWriteArray("sources");

@@ -301,7 +301,8 @@ Dialog {
                         updatesDialog.close()
                         break
                     case "downloaded":
-                        installDialog.open()
+                        installDialogLoader.active = true
+                        installDialogLoader.item.open()
                         break
                     case "error":
                         updatesDialog.startDownload()
@@ -341,8 +342,14 @@ Dialog {
         }
     }
 
-    DailyBuildInstallDialog {
-        id: installDialog
+    // The confirmation dialog is only needed when the user asks to install.
+    Loader {
+        id: installDialogLoader
+        active: false
+
+        sourceComponent: DailyBuildInstallDialog {
+            id: installDialog
+        }
     }
 
     Settings {

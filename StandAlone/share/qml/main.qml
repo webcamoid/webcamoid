@@ -129,6 +129,16 @@ ApplicationWindow {
         }
     }
 
+    // Heavy dialogs that don't have to exist at startup are created the
+    // first time they are needed. This returns the loaded dialog (or the
+    // wrapper item holding it), creating it if necessary.
+    function lazyItem(loader)
+    {
+        loader.active = true
+
+        return loader.item
+    }
+
     Connections {
         target: mediaTools
 
@@ -209,7 +219,8 @@ ApplicationWindow {
                     recording.savePhoto(pendingPhotoPath)
                     pendingPhotoPath = ""
                     photoPreviewSaveAnimation.start()
-                    picturesGallery.model.reload()
+                    if (picturesGalleryLoader.item)
+                        picturesGalleryLoader.item.reload()
                 }
             } else if (pendingPhotoAction === "clipboard") {
                 if (recording.copyToClipboard())
@@ -227,7 +238,7 @@ ApplicationWindow {
 
         function onStreamingError(errorMsg)
         {
-            streamingFailedDialog.showError(errorMsg)
+            wdgMainWidget.lazyItem(streamingFailedDialogLoader).showError(errorMsg)
         }
 
         function onStateChanged(state)
@@ -393,7 +404,7 @@ ApplicationWindow {
                         settingsDialog.open();
                     }
                     onOpenDonationsDialog: Qt.openUrlExternally(mediaTools.projectDonationsUrl)
-                    onOpenAboutDialog: aboutDialog.open()
+                    onOpenAboutDialog: wdgMainWidget.lazyItem(aboutDialogLoader).open()
                 }
             }
             Item {
@@ -502,14 +513,14 @@ ApplicationWindow {
                 onClicked: {
                     if (photoPreview.status == Image.Ready) {
                         if (recording.latestPhotoUri.length > 1) {
-                            picturesGallery.openAtUrl(recording.latestPhotoUri)
+                            wdgMainWidget.lazyItem(picturesGalleryLoader).openAtUrl(recording.latestPhotoUri)
                         } else {
                             let url = "" + photoPreview.icon.source
 
                             if (!url.startsWith(wdgMainWidget.filePrefix))
                                 url = wdgMainWidget.filePrefix + url
 
-                            picturesGallery.openAtUrl(url)
+                            wdgMainWidget.lazyItem(picturesGalleryLoader).openAtUrl(url)
                         }
                     }
                 }
@@ -629,7 +640,10 @@ ApplicationWindow {
                         }
 
                         recording.state = AkElement.ElementStateNull
-                        moviesGallery.model.reload()
+
+                        if (moviesGalleryLoader.item)
+                            moviesGalleryLoader.item.reload()
+
                         videoPreviewSaveAnimation.start()
                     }
                 }
@@ -653,14 +667,14 @@ ApplicationWindow {
                 onClicked: {
                     if (videoPreview.status == Image.Ready) {
                         if (recording.latestVideoUri.length > 1) {
-                            moviesGallery.openAtUrl(recording.latestVideoUri)
+                            wdgMainWidget.lazyItem(moviesGalleryLoader).openAtUrl(recording.latestVideoUri)
                         } else {
                             let url = recording.lastVideo
 
                             if (!url.startsWith(wdgMainWidget.filePrefix))
                                 url = wdgMainWidget.filePrefix + url
 
-                            moviesGallery.openAtUrl(url)
+                            wdgMainWidget.lazyItem(moviesGalleryLoader).openAtUrl(url)
                         }
                     }
                 }
@@ -755,15 +769,19 @@ ApplicationWindow {
                                 wdgMainWidget.width)
 
         onOpenErrorDialog: (title, message) =>
-            videoOutputError.openError(title, message)
+            wdgMainWidget.lazyItem(videoOutputErrorLoader).openError(title, message)
         onOpenVideoEffectsDialog: function (sourceId) {
             mediaTools.showAd(MediaTools.AdType_Interstitial);
-            videoEffectsDialog.sourceId = sourceId
-            videoEffectsDialog.open()
+            let dialog = wdgMainWidget.lazyItem(videoEffectsDialogLoader)
+            dialog.sourceId = sourceId
+            dialog.open()
         }
-        onOpenLocalStreamingAdvancedDialog: localStreamingAdvanced.open()
-        onOpenWindowsVirtualCameraDialog: windowsVirtualCamera.open()
-        onEnterEditLayoutMode: layoutEditorDialog.open()
+        onOpenLocalStreamingAdvancedDialog:
+            wdgMainWidget.lazyItem(localStreamingAdvancedLoader).open()
+        onOpenWindowsVirtualCameraDialog:
+            wdgMainWidget.lazyItem(windowsVirtualCameraLoader).open()
+        onEnterEditLayoutMode:
+            wdgMainWidget.lazyItem(layoutEditorDialogLoader).open()
     }
     Rectangle {
         id: flashRectangle
@@ -903,33 +921,69 @@ ApplicationWindow {
         message: qsTr("Running commands")
         anchors.centerIn: Overlay.overlay
     }
-    AK.MediaGalleryDialog {
-        id: picturesGallery
-        width: parent.width
-        height: parent.height
-        directory: recording.imagesDirectory
+    Loader {
+        id: picturesGalleryLoader
+        anchors.fill: parent
+        active: false
 
-        onOpenMedia: (url) => { picturesGalleryViewer.openAtUrl(url) }
-    }
-    AK.MediaViewerDialog {
-        id: picturesGalleryViewer
-        width: parent.width
-        height: parent.height
-        model: picturesGallery.model
-    }
-    AK.MediaGalleryDialog {
-        id: moviesGallery
-        width: parent.width
-        height: parent.height
-        directory: recording.videoDirectory
+        sourceComponent: Item {
+            function openAtUrl(url)
+            {
+                picturesGallery.openAtUrl(url)
+            }
 
-        onOpenMedia: (url) => { moviesGalleryViewer.openAtUrl(url) }
+            function reload()
+            {
+                picturesGallery.model.reload()
+            }
+
+            AK.MediaGalleryDialog {
+                id: picturesGallery
+                width: parent.width
+                height: parent.height
+                directory: recording.imagesDirectory
+
+                onOpenMedia: (url) => { picturesGalleryViewer.openAtUrl(url) }
+            }
+            AK.MediaViewerDialog {
+                id: picturesGalleryViewer
+                width: parent.width
+                height: parent.height
+                model: picturesGallery.model
+            }
+        }
     }
-    AK.MediaViewerDialog {
-        id: moviesGalleryViewer
-        width: parent.width
-        height: parent.height
-        model: moviesGallery.model
+    Loader {
+        id: moviesGalleryLoader
+        anchors.fill: parent
+        active: false
+
+        sourceComponent: Item {
+            function openAtUrl(url)
+            {
+                moviesGallery.openAtUrl(url)
+            }
+
+            function reload()
+            {
+                moviesGallery.model.reload()
+            }
+
+            AK.MediaGalleryDialog {
+                id: moviesGallery
+                width: parent.width
+                height: parent.height
+                directory: recording.videoDirectory
+
+                onOpenMedia: (url) => { moviesGalleryViewer.openAtUrl(url) }
+            }
+            AK.MediaViewerDialog {
+                id: moviesGalleryViewer
+                width: parent.width
+                height: parent.height
+                model: moviesGallery.model
+            }
+        }
     }
     FirstRunFallbackDialog {
         id: firstRunFallbackDialog
@@ -946,18 +1000,30 @@ ApplicationWindow {
 
         onRejected: btnStreaming.checked = !btnStreaming.checked
     }
-    LayoutEditorDialog {
-        id: layoutEditorDialog
-        width: parent.width
-        height: parent.height
-    }
-    VideoEffectsDialog {
-        id: videoEffectsDialog
-        width: parent.width
-        height: parent.height
+    Loader {
+        id: layoutEditorDialogLoader
+        anchors.fill: parent
+        active: false
 
-        onOpenSourceOptions: function (sourceId) {
-            mainPanel.openSourceOptions(sourceId)
+        sourceComponent: LayoutEditorDialog {
+            id: layoutEditorDialog
+            width: parent.width
+            height: parent.height
+        }
+    }
+    Loader {
+        id: videoEffectsDialogLoader
+        anchors.fill: parent
+        active: false
+
+        sourceComponent: VideoEffectsDialog {
+            id: videoEffectsDialog
+            width: parent.width
+            height: parent.height
+
+            onOpenSourceOptions: function (sourceId) {
+                mainPanel.openSourceOptions(sourceId)
+            }
         }
     }
     SettingsDialog {
@@ -965,23 +1031,45 @@ ApplicationWindow {
         width: parent.width
         height: parent.height
     }
-    VideoOutputError {
-        id: videoOutputError
-        anchors.centerIn: Overlay.overlay
+    Loader {
+        id: videoOutputErrorLoader
+        active: false
+
+        sourceComponent: VideoOutputError {
+            id: videoOutputError
+            anchors.centerIn: Overlay.overlay
+        }
     }
-    StreamingFailedDialog {
-        id: streamingFailedDialog
-        anchors.centerIn: Overlay.overlay
+    Loader {
+        id: streamingFailedDialogLoader
+        active: false
+
+        sourceComponent: StreamingFailedDialog {
+            id: streamingFailedDialog
+            anchors.centerIn: Overlay.overlay
+        }
     }
-    LocalStreamingAdvanced {
-        id: localStreamingAdvanced
-        width: parent.width
-        height: parent.height
+    Loader {
+        id: localStreamingAdvancedLoader
+        anchors.fill: parent
+        active: false
+
+        sourceComponent: LocalStreamingAdvanced {
+            id: localStreamingAdvanced
+            width: parent.width
+            height: parent.height
+        }
     }
-    WindowsVirtualCamera {
-        id: windowsVirtualCamera
-        width: parent.width
-        height: parent.height
+    Loader {
+        id: windowsVirtualCameraLoader
+        anchors.fill: parent
+        active: false
+
+        sourceComponent: WindowsVirtualCamera {
+            id: windowsVirtualCamera
+            width: parent.width
+            height: parent.height
+        }
     }
     UpdatingVirtualCamerasDialog {
         id: updatingVirtualCamerasDialog
@@ -991,8 +1079,13 @@ ApplicationWindow {
         id: updatesDialog
         anchors.centerIn: Overlay.overlay
     }
-    AboutDialog {
-        id: aboutDialog
-        anchors.centerIn: Overlay.overlay
+    Loader {
+        id: aboutDialogLoader
+        active: false
+
+        sourceComponent: AboutDialog {
+            id: aboutDialog
+            anchors.centerIn: Overlay.overlay
+        }
     }
 }

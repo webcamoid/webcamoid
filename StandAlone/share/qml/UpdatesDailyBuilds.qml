@@ -177,8 +177,14 @@ ColumnLayout {
         return m + ":" + (s < 10? "0": "") + s
     }
 
-    DailyBuildInstallDialog {
-        id: installDialog
+    // The confirmation dialog is only needed when the user asks to install.
+    Loader {
+        id: installDialogLoader
+        active: false
+
+        sourceComponent: DailyBuildInstallDialog {
+            id: installDialog
+        }
     }
 
     ButtonGroup {
@@ -536,7 +542,10 @@ ColumnLayout {
                 highlighted: true
                 visible: root.installs
 
-                onClicked: installDialog.open()
+                onClicked: {
+                    installDialogLoader.active = true
+                    installDialogLoader.item.open()
+                }
             }
             Button {
                 text: qsTr("Show in folder")

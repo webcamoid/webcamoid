@@ -67,6 +67,8 @@ set(SOURCES
     src/videoencoderffmpeg.h
     src/videoencoderffmpegelement.cpp
     src/videoencoderffmpegelement.h
+    src/videoprobecache.cpp
+    src/videoprobecache.h
     pspec.json)
 
 if (NOT NOFFMPEG AND FFMPEG_FOUND)

@@ -303,17 +303,21 @@ QList<QMetaMethod> AkElementPrivate::methodsByName(const QObject *object,
 {
     QList<QMetaMethod> methods;
     QStringList methodSignatures;
+    auto name = methodName.trimmed().toUtf8();
+    auto metaObject = object->metaObject();
 
-    for (int i = 0; i < object->metaObject()->methodCount(); i++) {
-        QMetaMethod method = object->metaObject()->method(i);
+    for (int i = 0; i < metaObject->methodCount(); i++) {
+        QMetaMethod method = metaObject->method(i);
+
+        if (method.name() != name)
+            continue;
+
         QString signature(method.methodSignature());
-        QRegularExpression re(QString(R"(^\s*%1\s*\(.*$)").arg(methodName));
 
-        if (re.match(signature).hasMatch())
-            if (!methodSignatures.contains(signature)) {
-                methods << method;
-                methodSignatures << signature;
-            }
+        if (!methodSignatures.contains(signature)) {
+            methods << method;
+            methodSignatures << signature;
+        }
     }
 
     return methods;

@@ -18,6 +18,7 @@
  */
 
 #include <QMutex>
+#include <QMutexLocker>
 #include <QQueue>
 #include <QThread>
 #include <QVariant>
@@ -49,6 +50,7 @@ extern "C" {
 }
 
 #include "videoencoderffmpegelement.h"
+#include "videoprobecache.h"
 
 #if 0
 // Warning, on my tests, some codecs seems to crash when this mode is enabled
@@ -638,6 +640,20 @@ bool VideoEncoderFFmpegElementPrivate::isAvailable(const QString &codec) const
         return false;
     }
 
+    bool cachedAvailable = false;
+
+    if (VideoProbeCache::instance().lookup(codec, &cachedAvailable)) {
+        if (ffmpegVideoEncAvailableCodecsSize < 32) {
+            auto i = ffmpegVideoEncAvailableCodecsSize++;
+            ffmpegVideoEncAvailableCodecs[i].codec = encoder->name;
+            ffmpegVideoEncAvailableCodecs[i].isAvailable = cachedAvailable;
+        }
+
+        qDebug() << (cachedAvailable? "Available": "Not available") << "(cached)";
+
+        return cachedAvailable;
+    }
+
     bool isAvailable = false;
     auto context = avcodec_alloc_context3(encoder);
 
@@ -772,6 +788,8 @@ bool VideoEncoderFFmpegElementPrivate::isAvailable(const QString &codec) const
         if (hw_device_ctx)
             av_buffer_unref(&hw_device_ctx);
     }
+
+    VideoProbeCache::instance().store(codec, isAvailable);
 
     if (ffmpegVideoEncAvailableCodecsSize < 32) {
         auto i = ffmpegVideoEncAvailableCodecsSize++;

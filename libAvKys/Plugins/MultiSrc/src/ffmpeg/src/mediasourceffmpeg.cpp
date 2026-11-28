@@ -21,6 +21,7 @@
 #include <QFileInfo>
 #include <QFuture>
 #include <QMutex>
+#include <QMutexLocker>
 #include <QScreen>
 #include <QThreadPool>
 #include <QWaitCondition>
@@ -117,6 +118,8 @@ class MediaSourceFFmpegPrivate
         AkElement::ElementState m_state {AkElement::ElementStateNull};
         bool m_loop {false};
         bool m_sync {true};
+        QMutex m_pauseMutex;
+        QWaitCondition m_pauseCond;
         bool m_run {false};
         bool m_paused {false};
         bool m_eos {false};
@@ -616,6 +619,11 @@ bool MediaSourceFFmpeg::setState(AkElement::ElementState state)
             this->d->m_run = false;
 
             {
+                QMutexLocker pauseLocker(&this->d->m_pauseMutex);
+                this->d->m_pauseCond.wakeAll();
+            }
+
+            {
                 QMutexLocker mutexLocker(&this->d->m_dataMutex);
 
                 this->d->m_packetQueueNotFull.wakeAll();
@@ -646,6 +654,12 @@ bool MediaSourceFFmpeg::setState(AkElement::ElementState state)
                 stream->setState(state);
 
             this->d->m_paused = false;
+
+            {
+                QMutexLocker pauseLocker(&this->d->m_pauseMutex);
+                this->d->m_pauseCond.wakeAll();
+            }
+
             this->d->m_state = state;
             emit this->stateChanged(state);
 
@@ -661,6 +675,11 @@ bool MediaSourceFFmpeg::setState(AkElement::ElementState state)
         switch (state) {
         case AkElement::ElementStateNull: {
             this->d->m_run = false;
+
+            {
+                QMutexLocker pauseLocker(&this->d->m_pauseMutex);
+                this->d->m_pauseCond.wakeAll();
+            }
 
             {
                 QMutexLocker mutexLocker(&this->d->m_dataMutex);
@@ -982,7 +1001,11 @@ void MediaSourceFFmpegPrivate::readPackets()
 {
     while (this->m_run) {
         if (this->m_paused) {
-            QThread::msleep(500);
+            // Sleep on a condition so stopping a paused source is immediate.
+            QMutexLocker locker(&this->m_pauseMutex);
+
+            if (this->m_paused && this->m_run)
+                this->m_pauseCond.wait(&this->m_pauseMutex, ulong(500));
 
             continue;
         }

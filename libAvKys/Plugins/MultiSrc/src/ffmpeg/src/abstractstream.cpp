@@ -20,6 +20,8 @@
 #include <QAbstractEventDispatcher>
 #include <QEventLoop>
 #include <QFuture>
+#include <QMutex>
+#include <QMutexLocker>
 #include <QQueue>
 #include <QThread>
 #include <QThreadPool>
@@ -60,6 +62,8 @@ class AbstractStreamPrivate
         QThreadPool m_threadPool;
         QMutex m_packetMutex;
         QMutex m_dataMutex;
+        QMutex m_pauseMutex;
+        QWaitCondition m_pauseCond;
         QWaitCondition m_packetQueueNotEmpty;
         QWaitCondition m_dataQueueNotEmpty;
         QWaitCondition m_dataQueueNotFull;
@@ -84,6 +88,8 @@ class AbstractStreamPrivate
         void packetLoop();
         void readPacket();
         void dataLoop();
+        void waitWhilePaused();
+        void wakePausedLoops();
         void readData();
         static void deletePacket(AVPacket *packet);
         static void deleteFrame(AVFrame *frame);
@@ -395,6 +401,7 @@ bool AbstractStream::setState(AkElement::ElementState state)
         switch (state) {
         case AkElement::ElementStateNull: {
             this->d->m_runPacketLoop = false;
+            this->d->wakePausedLoops();
 
             {
                 QMutexLocker locker(&this->d->m_packetMutex);
@@ -404,6 +411,7 @@ bool AbstractStream::setState(AkElement::ElementState state)
             waitLoop(this->d->m_packetLoopResult);
 
             this->d->m_run = false;
+            this->d->wakePausedLoops();
 
             {
                 QMutexLocker locker(&this->d->m_dataMutex);
@@ -435,6 +443,7 @@ bool AbstractStream::setState(AkElement::ElementState state)
         }
         case AkElement::ElementStatePlaying: {
             this->d->m_paused = false;
+            this->d->wakePausedLoops();
             this->d->m_state = state;
             emit this->stateChanged(state);
 
@@ -450,6 +459,7 @@ bool AbstractStream::setState(AkElement::ElementState state)
         switch (state) {
         case AkElement::ElementStateNull: {
             this->d->m_runPacketLoop = false;
+            this->d->wakePausedLoops();
 
             {
                 QMutexLocker locker(&this->d->m_packetMutex);
@@ -459,6 +469,7 @@ bool AbstractStream::setState(AkElement::ElementState state)
             waitLoop(this->d->m_packetLoopResult);
 
             this->d->m_run = false;
+            this->d->wakePausedLoops();
 
             {
                 QMutexLocker locker(&this->d->m_dataMutex);
@@ -521,11 +532,27 @@ AbstractStreamPrivate::AbstractStreamPrivate(AbstractStream *self):
 {
 }
 
+// While paused the loops sleep on a condition instead of a fixed msleep(500),
+// so stopping a paused stream does not have to wait for the sleep to end.
+void AbstractStreamPrivate::waitWhilePaused()
+{
+    QMutexLocker locker(&this->m_pauseMutex);
+
+    if (this->m_paused && (this->m_run || this->m_runPacketLoop))
+        this->m_pauseCond.wait(&this->m_pauseMutex, ulong(500));
+}
+
+void AbstractStreamPrivate::wakePausedLoops()
+{
+    QMutexLocker locker(&this->m_pauseMutex);
+    this->m_pauseCond.wakeAll();
+}
+
 void AbstractStreamPrivate::packetLoop()
 {
     while (this->m_runPacketLoop) {
         if (this->m_paused) {
-            QThread::msleep(500);
+            this->waitWhilePaused();
 
             continue;
         }
@@ -569,7 +596,7 @@ void AbstractStreamPrivate::dataLoop()
 {
     while (this->m_run) {
         if (this->m_paused) {
-            QThread::msleep(500);
+            this->waitWhilePaused();
 
             continue;
         }
