@@ -5705,22 +5705,22 @@
         <translation>Ihinto ang kasalukuyang pagre-record ng bidyo</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="651"/>
+        <location filename="../qml/main.qml" line="653"/>
         <source>Open last video</source>
         <translation>Buksan ang huling bidyo</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="663"/>
+        <location filename="../qml/main.qml" line="665"/>
         <source>Open last recorded video</source>
         <translation>Buksan ang huling nai-record na bidyo</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="918"/>
+        <location filename="../qml/main.qml" line="920"/>
         <source>Installing virtual camera</source>
         <translation>Nag-i-install ng virtual camera</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="919"/>
+        <location filename="../qml/main.qml" line="921"/>
         <source>Running commands</source>
         <translation>Nagpapatakbo ng mga command</translation>
     </message>

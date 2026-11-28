@@ -5349,22 +5349,22 @@
         <translation>Stop de huidige opname</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="651"/>
+        <location filename="../qml/main.qml" line="653"/>
         <source>Open last video</source>
         <translation>Recentste video tonen</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="663"/>
+        <location filename="../qml/main.qml" line="665"/>
         <source>Open last recorded video</source>
         <translation>Toon de recentst opgenomen video</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="918"/>
+        <location filename="../qml/main.qml" line="920"/>
         <source>Installing virtual camera</source>
         <translation>Bezig met opzetten van virtuele camera…</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="919"/>
+        <location filename="../qml/main.qml" line="921"/>
         <source>Running commands</source>
         <translation>Bezig met uitvoeren van opdrachten…</translation>
     </message>

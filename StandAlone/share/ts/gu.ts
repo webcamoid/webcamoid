@@ -5705,22 +5705,22 @@
         <translation>વર્તમાન વિડિયો રેકોર્ડિંગ બંધ કરો</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="651"/>
+        <location filename="../qml/main.qml" line="653"/>
         <source>Open last video</source>
         <translation>છેલ્લું વિડિયો ખોલો</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="663"/>
+        <location filename="../qml/main.qml" line="665"/>
         <source>Open last recorded video</source>
         <translation>રેકોર્ડ કરેલ છેલ્લું વિડિયો ખોલો</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="918"/>
+        <location filename="../qml/main.qml" line="920"/>
         <source>Installing virtual camera</source>
         <translation>વર્ચ્યુઅલ કેમેરા ઇન્સ્ટોલ થાય છે</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="919"/>
+        <location filename="../qml/main.qml" line="921"/>
         <source>Running commands</source>
         <translation>ચલાવી રહેલા આદેશો</translation>
     </message>

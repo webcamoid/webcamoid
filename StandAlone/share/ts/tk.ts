@@ -5705,22 +5705,22 @@
         <translation>Häzirki wideo ýazuwy duruz</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="651"/>
+        <location filename="../qml/main.qml" line="653"/>
         <source>Open last video</source>
         <translation>Soňky wideony aç</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="663"/>
+        <location filename="../qml/main.qml" line="665"/>
         <source>Open last recorded video</source>
         <translation>Soňky ýazylan wideony aç</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="918"/>
+        <location filename="../qml/main.qml" line="920"/>
         <source>Installing virtual camera</source>
         <translation>Wirtual kamera gurma</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="919"/>
+        <location filename="../qml/main.qml" line="921"/>
         <source>Running commands</source>
         <translation>Ýörite buýruklar</translation>
     </message>

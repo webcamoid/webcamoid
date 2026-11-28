@@ -5705,22 +5705,22 @@
         <translation>Ағымдағы бейне жазуын тоқтату</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="651"/>
+        <location filename="../qml/main.qml" line="653"/>
         <source>Open last video</source>
         <translation>Соңғы бейнені ашу</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="663"/>
+        <location filename="../qml/main.qml" line="665"/>
         <source>Open last recorded video</source>
         <translation>Соңғы жазылған бейнені ашу</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="918"/>
+        <location filename="../qml/main.qml" line="920"/>
         <source>Installing virtual camera</source>
         <translation>Виртуалды камераны орнату</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="919"/>
+        <location filename="../qml/main.qml" line="921"/>
         <source>Running commands</source>
         <translation>Өкілдерді орындау</translation>
     </message>

@@ -5418,22 +5418,22 @@
         <translation>বৰ্তমান ভিডিঅ&apos; ৰেকৰ্ডিং বন্ধ কৰক</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="651"/>
+        <location filename="../qml/main.qml" line="653"/>
         <source>Open last video</source>
         <translation>শেষৰ ভিডিঅ&apos; খোলক</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="663"/>
+        <location filename="../qml/main.qml" line="665"/>
         <source>Open last recorded video</source>
         <translation>শেষত ৰেকৰ্ড কৰা ভিডিঅ&apos; খোলক</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="918"/>
+        <location filename="../qml/main.qml" line="920"/>
         <source>Installing virtual camera</source>
         <translation>ভাৰ্চুৱেল কেমেৰা ইনষ্টল কৰি আছে</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="919"/>
+        <location filename="../qml/main.qml" line="921"/>
         <source>Running commands</source>
         <translation>কমাণ্ড চলাই আছে</translation>
     </message>

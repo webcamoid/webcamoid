@@ -5705,22 +5705,22 @@
         <translation>தற்போதைய வீடியோ பதிவை நிறுத்து</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="651"/>
+        <location filename="../qml/main.qml" line="653"/>
         <source>Open last video</source>
         <translation>கடைசி வீடியோவைத் திறக்கவும்</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="663"/>
+        <location filename="../qml/main.qml" line="665"/>
         <source>Open last recorded video</source>
         <translation>கடைசியாக பதிவு செய்யப்பட்ட வீடியோவைத் திறக்கவும்</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="918"/>
+        <location filename="../qml/main.qml" line="920"/>
         <source>Installing virtual camera</source>
         <translation>மெய்நிகர் கேமரா நிறுவப்படுகிறது</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="919"/>
+        <location filename="../qml/main.qml" line="921"/>
         <source>Running commands</source>
         <translation>கட்டளைகள் இயக்கப்படுகின்றன</translation>
     </message>

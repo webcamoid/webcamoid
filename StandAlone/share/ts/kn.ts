@@ -5705,22 +5705,22 @@
         <translation>ಪ್ರಸ್ತುತ ವೀಡಿಯೊ ರೆಕಾರ್ಡಿಂಗ್ ನಿಲ್ಲಿಸಿ</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="651"/>
+        <location filename="../qml/main.qml" line="653"/>
         <source>Open last video</source>
         <translation>ಕೊನೆಯ ವೀಡಿಯೊ ತೆರೆಯಿರಿ</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="663"/>
+        <location filename="../qml/main.qml" line="665"/>
         <source>Open last recorded video</source>
         <translation>ಕೊನೆಯ ರೆಕಾರ್ಡ್ ಮಾಡಿದ ವೀಡಿಯೊ ತೆರೆಯಿರಿ</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="918"/>
+        <location filename="../qml/main.qml" line="920"/>
         <source>Installing virtual camera</source>
         <translation>ವರ್ಚುವಲ್ ಕ್ಯಾಮೆರಾ ಸ್ಥಾಪಿಸಲಾಗುತ್ತಿದೆ</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="919"/>
+        <location filename="../qml/main.qml" line="921"/>
         <source>Running commands</source>
         <translation>ಕಮಾಂಡ್‌ಗಳನ್ನು ರನ್ ಮಾಡಲಾಗುತ್ತಿದೆ</translation>
     </message>

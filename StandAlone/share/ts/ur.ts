@@ -5705,22 +5705,22 @@
         <translation>موجودہ ویڈیو ریکارڈنگ بند کریں</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="651"/>
+        <location filename="../qml/main.qml" line="653"/>
         <source>Open last video</source>
         <translation>آخری ویڈیو کھولیں</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="663"/>
+        <location filename="../qml/main.qml" line="665"/>
         <source>Open last recorded video</source>
         <translation>آخری ریکارڈ کی گئی ویڈیو کھولیں</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="918"/>
+        <location filename="../qml/main.qml" line="920"/>
         <source>Installing virtual camera</source>
         <translation>ورچوئل کیمرہ انسٹال ہو رہا ہے</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="919"/>
+        <location filename="../qml/main.qml" line="921"/>
         <source>Running commands</source>
         <translation>کمانڈز چل رہی ہیں</translation>
     </message>

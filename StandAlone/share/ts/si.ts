@@ -5547,22 +5547,22 @@
         <translation>වත්මන් වීඩියෝ පටිගත කිරීම නවත්වන්න</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="651"/>
+        <location filename="../qml/main.qml" line="653"/>
         <source>Open last video</source>
         <translation>අවසන් වීඩියෝව විවෘත කරන්න</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="663"/>
+        <location filename="../qml/main.qml" line="665"/>
         <source>Open last recorded video</source>
         <translation>පටිගත කරන ලද අවසන් වීඩියෝව විවෘත කරන්න</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="918"/>
+        <location filename="../qml/main.qml" line="920"/>
         <source>Installing virtual camera</source>
         <translation>අතථ්‍ය කැමරාව ස්ථාපනය කරමින්</translation>
     </message>
     <message>
-        <location filename="../qml/main.qml" line="919"/>
+        <location filename="../qml/main.qml" line="921"/>
         <source>Running commands</source>
         <translation>විධාන ක්‍රියාත්මක කරමින්</translation>
     </message>
