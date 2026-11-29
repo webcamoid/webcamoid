@@ -150,7 +150,7 @@
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="28"/>
         <source>Audio Encoder Options</source>
-        <translation >Webcamoid பற்றி %1</translation>
+        <translation >ஒலி குறியாக்கி விருப்பங்கள்</translation>
     </message>
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="205"/>
