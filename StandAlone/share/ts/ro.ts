@@ -3351,22 +3351,22 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="573"/>
         <source>Open downloads page</source>
-        <translation type="unfinished"></translation>
+        <translation>Deschide pagina de descărcări</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="580"/>
         <source>Skip this build</source>
-        <translation type="unfinished"></translation>
+        <translation>Omite această versiune</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="599"/>
         <source>&lt;b&gt;Last checked&lt;/b&gt;: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Ultima verificare&lt;/b&gt;: %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="605"/>
         <source>Check now</source>
-        <translation type="unfinished"></translation>
+        <translation>Verifică acum</translation>
     </message>
 </context>
 <context>
@@ -3374,7 +3374,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="42"/>
         <source>New daily build available!</source>
-        <translation type="unfinished"></translation>
+        <translation>Este disponibilă o nouă versiune zilnică!</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="32"/>
@@ -3384,32 +3384,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="36"/>
         <source>Downloading the new daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Se descarcă noua versiune zilnică</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="38"/>
         <source>New daily build ready</source>
-        <translation type="unfinished"></translation>
+        <translation>Noua versiune zilnică este pregătită</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="40"/>
         <source>The download failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Descărcarea a eșuat</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="116"/>
         <source>%1 MB</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="121"/>
         <source>%1% of %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1% din %2</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="178"/>
         <source>A new daily build is available (commit %1). Download it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Este disponibilă o nouă versiune zilnică (commit %1). Dorești să o descarci acum?</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="180"/>
@@ -3419,32 +3419,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="188"/>
         <source>Downloading and verifying the new build. You can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Se descarcă și se verifică noua versiune. Poți continua să folosești Webcamoid între timp.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="209"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Descărcarea a fost finalizată și verificată. Android îți va cere să confirmi instalarea.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="211"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Descărcarea a fost finalizată și verificată. Webcamoid se va închide pentru a porni programul de instalare.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="213"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Descărcarea a fost finalizată și verificată. Noua versiune va fi compilată și instalată dintr-o fereastră Terminal; poți continua să folosești Webcamoid între timp.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="215"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation type="unfinished"></translation>
+        <translation>Descărcarea a fost finalizată și verificată. Webcamoid se va închide pentru a porni noua versiune.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="224"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Programul de instalare rulează în Terminal. Când compilarea se încheie, îți va cere să închizi Webcamoid pentru a finaliza instalarea.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="252"/>
@@ -3454,52 +3454,52 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="276"/>
         <source>Hide</source>
-        <translation type="unfinished"></translation>
+        <translation>Ascunde</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="279"/>
         <source>Run again</source>
-        <translation type="unfinished"></translation>
+        <translation>Pornește din nou</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="284"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalează</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="285"/>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>Rulează</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="287"/>
         <source>Try again</source>
-        <translation type="unfinished"></translation>
+        <translation>Încearcă din nou</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="289"/>
         <source>Yes</source>
-        <translation type="unfinished"></translation>
+        <translation>Da</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="325"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Anulează</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="327"/>
         <source>Later</source>
-        <translation type="unfinished"></translation>
+        <translation>Mai târziu</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="329"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Închide</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="331"/>
         <source>No</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu</translation>
     </message>
 </context>
 <context>
@@ -3541,12 +3541,12 @@
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="28"/>
         <source>Video Encoder Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Opțiuni pentru codificatorul video</translation>
     </message>
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="216"/>
         <source>Show advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Afișează opțiunile avansate</translation>
     </message>
 </context>
 <context>
@@ -3554,17 +3554,17 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="98"/>
         <source>There is no active video source, this effect needs a video source playing to receive audio.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu există nicio sursă video activă; acest efect are nevoie de o sursă video în redare pentru a primi audio.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="100"/>
         <source>There are no audio inputs, please add an audio input for this effect to work.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu există intrări audio. Adaugă o intrare audio pentru ca acest efect să funcționeze.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation type="unfinished"></translation>
+        <translation>Această sursă video nu este asociată unei intrări audio. Asociază <a href=&quot;source&quot;>sursa</a> unei intrări audio pentru ca acest efect să funcționeze.</translation>
     </message>
 </context>
 <context>
@@ -3582,12 +3582,12 @@
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="122"/>
         <source>Reset</source>
-        <translation type="unfinished">Resetează</translation>
+        <translation>Resetează</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="127"/>
         <source>Reset %1 to default values</source>
-        <translation type="unfinished"></translation>
+        <translation>Resetează %1 la valorile implicite</translation>
     </message>
 </context>
 <context>
@@ -3625,31 +3625,31 @@
         <location filename="../qml/VideoEffectsList.qml" line="284"/>
         <source>Rotate effects</source>
         <extracomment>Change the applied effect periodically, one at a time.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Rotește efectele</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="306"/>
         <source>Interval (seconds)</source>
         <extracomment>Time between each effect change.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Interval (secunde)</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="332"/>
         <source>Mode</source>
         <extracomment>How the next effect is chosen.</extracomment>
-        <translation type="unfinished">Mod</translation>
+        <translation>Mod</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="339"/>
         <source>Random</source>
         <extracomment>The next effect is chosen at random.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Aleatoriu</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="341"/>
         <source>Sequential</source>
         <extracomment>The effects are applied one after another, in order.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Secvențial</translation>
     </message>
 </context>
 <context>
@@ -3657,12 +3657,12 @@
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="30"/>
         <source>Select the camera to add</source>
-        <translation type="unfinished"></translation>
+        <translation>Selectează camera de adăugat</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="55"/>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Cameră</translation>
     </message>
 </context>
 <context>
@@ -3670,81 +3670,81 @@
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="97"/>
         <source>Rename text source</source>
-        <translation type="unfinished"></translation>
+        <translation>Redenumește sursa text</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="103"/>
         <source>Leave empty to use the color</source>
-        <translation type="unfinished"></translation>
+        <translation>Lasă necompletat pentru a folosi culoarea</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="104"/>
         <source>Rename color source</source>
-        <translation type="unfinished"></translation>
+        <translation>Redenumește sursa de culoare</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="108"/>
         <source>Edit media file source</source>
-        <translation type="unfinished"></translation>
+        <translation>Editează sursa fișierului media</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="112"/>
         <source>Edit media URL source</source>
-        <translation type="unfinished"></translation>
+        <translation>Editează sursa URL-ului media</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="116"/>
         <source>Add media file source</source>
-        <translation type="unfinished"></translation>
+        <translation>Adaugă o sursă de fișier media</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="117"/>
         <source>Add media URL source</source>
-        <translation type="unfinished"></translation>
+        <translation>Adaugă o sursă URL media</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="151"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="198"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="243"/>
         <source>Description</source>
-        <translation type="unfinished"></translation>
+        <translation>Descriere</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="157"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="204"/>
         <source>Source title</source>
-        <translation type="unfinished"></translation>
+        <translation>Titlul sursei</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="167"/>
         <source>Path</source>
-        <translation type="unfinished"></translation>
+        <translation>Cale</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="177"/>
         <source>File path</source>
-        <translation type="unfinished"></translation>
+        <translation>Calea fișierului</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="178"/>
         <source>Search file to use as source</source>
-        <translation type="unfinished"></translation>
+        <translation>Caută fișierul de folosit ca sursă</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="214"/>
         <source>URL</source>
-        <translation type="unfinished"></translation>
+        <translation>URL</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="96"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="249"/>
         <source>Leave empty to use the text</source>
-        <translation type="unfinished"></translation>
+        <translation>Lasă necompletat pentru a folosi textul</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="309"/>
         <source>Choose the file to add as source</source>
-        <translation type="unfinished"></translation>
+        <translation>Alege fișierul de adăugat ca sursă</translation>
     </message>
 </context>
 <context>
@@ -3778,17 +3778,17 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="69"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Niciuna</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="82"/>
         <source>%1 (not available)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (indisponibil)</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="136"/>
         <source>Rename</source>
-        <translation type="unfinished"></translation>
+        <translation>Redenumește</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="137"/>
@@ -3803,42 +3803,42 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="166"/>
         <source>Manage source effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Gestionează efectele sursei</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="178"/>
         <source>Opacity</source>
-        <translation type="unfinished">Opacitate</translation>
+        <translation>Opacitate</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="196"/>
         <source>Source opacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Opacitatea sursei</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="207"/>
         <source>Aspect ratio mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Modul raportului de aspect</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="209"/>
         <source>Ignore</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignoră</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="210"/>
         <source>Keep</source>
-        <translation type="unfinished"></translation>
+        <translation>Păstrează</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="211"/>
         <source>Keep by expanding</source>
-        <translation type="unfinished"></translation>
+        <translation>Păstrează prin extindere</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="255"/>
         <source>Associated audio device</source>
-        <translation type="unfinished"></translation>
+        <translation>Dispozitiv audio asociat</translation>
     </message>
 </context>
 <context>
@@ -3846,37 +3846,37 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="103"/>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Cameră</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="105"/>
         <source>Screen</source>
-        <translation type="unfinished">Ecran</translation>
+        <translation>Ecran</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="107"/>
         <source>Image</source>
-        <translation type="unfinished">Imagine</translation>
+        <translation>Imagine</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="109"/>
         <source>Video</source>
-        <translation type="unfinished">Video</translation>
+        <translation>Video</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="111"/>
         <source>Text</source>
-        <translation type="unfinished">Text</translation>
+        <translation>Text</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="113"/>
         <source>Color</source>
-        <translation type="unfinished">Culoare</translation>
+        <translation>Culoare</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="115"/>
         <source>Unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>Necunoscut</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="134"/>
@@ -3886,7 +3886,7 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="146"/>
         <source>Add camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Adaugă o cameră</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="154"/>
@@ -3916,27 +3916,27 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="183"/>
         <source>Add text</source>
-        <translation type="unfinished"></translation>
+        <translation>Adaugă text</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="189"/>
         <source>Add color</source>
-        <translation type="unfinished">Adaugă culoare</translation>
+        <translation>Adaugă o culoare</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="205"/>
         <source>Manage canvas effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Gestionează efectele pânzei</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="197"/>
         <source>Edit layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Editează aspectul</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="401"/>
         <source>Source %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Sursa %1</translation>
     </message>
 </context>
 <context>
@@ -4054,12 +4054,12 @@
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="115"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>Fișiere imagine (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="116"/>
         <source>All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Toate fișierele (*)</translation>
     </message>
 </context>
 <context>
@@ -4087,12 +4087,12 @@
     <message>
         <location filename="../qml/VideoOutputs.qml" line="138"/>
         <source>Add network camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Adaugă o cameră de rețea</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputs.qml" line="197"/>
         <source>Network camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Cameră de rețea</translation>
     </message>
 </context>
 <context>
@@ -4105,7 +4105,7 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="32"/>
         <source>Configure the video recording format and codecs.</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurează formatul și codecurile înregistrării video.</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="100"/>
@@ -4135,17 +4135,17 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="153"/>
         <source>File format</source>
-        <translation type="unfinished">Format fișier</translation>
+        <translation>Format fișier</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="165"/>
         <source>Video codec</source>
-        <translation type="unfinished">Codec video</translation>
+        <translation>Codec video</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="178"/>
         <source>Audio codec</source>
-        <translation type="unfinished">Codec audio</translation>
+        <translation>Codec audio</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="193"/>
@@ -4235,27 +4235,27 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="32"/>
         <source>Using as virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Utilizare ca și cameră virtuală</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="54"/>
         <source>In Windows, you can use the network camera as any other system camera, for doing so, follow the next steps.</source>
-        <translation type="unfinished"></translation>
+        <translation>În Windows, poți folosi camera de rețea ca orice altă cameră a sistemului. Pentru aceasta, urmează pașii de mai jos.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="60"/>
         <source>&lt;b&gt;Windows 11&lt;/b&gt;: Go to Settings &gt; Bluetooth &amp; devices &gt; Cameras. It will start searching for the local network cameras, select Search for cameras, then select Webcamoid&apos;s network camera.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Windows 11&lt;/b&gt;: Accesează Setări &gt; Bluetooth și dispozitive &gt; Camere. Va începe căutarea camerelor din rețeaua locală. Selectează Caută camere, apoi selectează camera de rețea Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="66"/>
         <source>&lt;b&gt;Windows 10&lt;/b&gt;: Go to Settings &gt; Devices &gt; Bluetooth &amp; other devices. Select Add Bluetooth or other device. In the Add a device popup, select Everything else. Wait for discovery to complete, then select Webcamoid&apos;s network camera.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Windows 10&lt;/b&gt;: Accesează Setări &gt; Dispozitive &gt; Bluetooth și alte dispozitive. Selectează Adaugă Bluetooth sau alt dispozitiv. În fereastra Adaugă un dispozitiv, selectează Orice altceva. Așteaptă finalizarea detectării, apoi selectează camera de rețea Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Pentru mai multe informații, poți consulta <a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;>documentația Microsoft despre camerele de rețea</a></translation>
     </message>
 </context>
 <context>
@@ -4982,7 +4982,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="37"/>
         <source>Position</source>
-        <translation type="unfinished"></translation>
+        <translation>Poziție</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="44"/>
@@ -4994,24 +4994,24 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="67"/>
         <source>Size (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Dimensiune (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="86"/>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="146"/>
         <source>Minimum level (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Nivel minim (dB)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="105"/>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="167"/>
         <source>Fall time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>Timp de cădere (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="124"/>
         <source>Peak hold time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>Timp de menținere a vârfului (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Crop/share/qml/main.qml" line="118"/>
@@ -5064,7 +5064,7 @@
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/share/qml/main.qml" line="53"/>
         <source>Choose the color</source>
-        <translation type="unfinished"></translation>
+        <translation>Alege culoarea</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/share/qml/main.qml" line="63"/>
@@ -5285,32 +5285,32 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="473"/>
         <source>Pixel grid width</source>
-        <translation type="unfinished"></translation>
+        <translation>Lățimea grilei de pixeli</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="490"/>
         <source>Pixel grid height</source>
-        <translation type="unfinished"></translation>
+        <translation>Înălțimea grilei de pixeli</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="533"/>
         <source>Adjust the size and position of the face marker area.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ajustează dimensiunea și poziția zonei marcatorului feței.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="639"/>
         <source>Detection Loss</source>
-        <translation type="unfinished"></translation>
+        <translation>Pierderea detecției</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="644"/>
         <source>Keep the marker in its last position for some time after the face is lost, to avoid showing the face when the detector misses it. Set to 0 to disable.</source>
-        <translation type="unfinished"></translation>
+        <translation>Păstrează marcatorul în ultima sa poziție pentru o perioadă după pierderea feței, pentru a evita afișarea feței când detectorul nu o detectează. Setează la 0 pentru dezactivare.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="652"/>
         <source>Hold time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>Timp de menținere (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="255"/>
@@ -5667,7 +5667,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/share/qml/main.qml" line="117"/>
         <source>Turbulence</source>
-        <translation type="unfinished"></translation>
+        <translation>Turbulență</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="44"/>
@@ -5682,48 +5682,48 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="62"/>
         <source>Camera distance</source>
-        <translation type="unfinished"></translation>
+        <translation>Distanța camerei</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="80"/>
         <source>Rotation X</source>
-        <translation type="unfinished"></translation>
+        <translation>Rotație X</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="98"/>
         <source>Rotation Y</source>
-        <translation type="unfinished"></translation>
+        <translation>Rotație Y</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="116"/>
         <source>Rotation Z</source>
-        <translation type="unfinished"></translation>
+        <translation>Rotație Z</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="134"/>
         <source>Speed X</source>
-        <translation type="unfinished"></translation>
+        <translation>Viteză X</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="152"/>
         <source>Speed Y</source>
-        <translation type="unfinished"></translation>
+        <translation>Viteză Y</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="170"/>
         <source>Speed Z</source>
-        <translation type="unfinished"></translation>
+        <translation>Viteză Z</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="188"/>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="148"/>
         <source>Keep aspect ratio</source>
-        <translation type="unfinished"></translation>
+        <translation>Păstrează raportul de aspect</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="196"/>
         <source>Shading</source>
-        <translation type="unfinished"></translation>
+        <translation>Umbrire</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/share/qml/main.qml" line="195"/>
@@ -6287,12 +6287,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/share/qml/main.qml" line="149"/>
         <source>Backgroud color</source>
-        <translation type="unfinished"></translation>
+        <translation>Culoarea fundalului</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/share/qml/main.qml" line="151"/>
         <source>Choose the backgroud color</source>
-        <translation type="unfinished"></translation>
+        <translation>Alege culoarea fundalului</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="70"/>
@@ -6307,17 +6307,17 @@
     <message>
         <location filename="../qml/main.qml" line="183"/>
         <source>Creating &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Se creează camera virtuală &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="193"/>
         <source>Editing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Se editează camera virtuală &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="203"/>
         <source>Removing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Se elimină camera virtuală &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="386"/>
@@ -6455,17 +6455,17 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="34"/>
         <source>Segments</source>
-        <translation type="unfinished"></translation>
+        <translation>Segmente</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="70"/>
         <source>Rotation</source>
-        <translation type="unfinished"></translation>
+        <translation>Rotație</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="88"/>
         <source>Rotation speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Viteza de rotație</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="106"/>
@@ -6482,7 +6482,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="142"/>
         <source>Mirror</source>
-        <translation type="unfinished"></translation>
+        <translation>Oglindire</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Swirl/share/qml/main.qml" line="66"/>
@@ -6492,83 +6492,83 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Nervous/share/qml/main.qml" line="42"/>
         <source>Smooth</source>
-        <translation type="unfinished"></translation>
+        <translation>Netezire</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/share/qml/main.qml" line="45"/>
         <source>Horizontal pan</source>
-        <translation type="unfinished"></translation>
+        <translation>Panoramare orizontală</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/share/qml/main.qml" line="62"/>
         <source>Vertical pan</source>
-        <translation type="unfinished"></translation>
+        <translation>Panoramare verticală</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="27"/>
         <source>Red intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>Intensitate roșu</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="45"/>
         <source>Green intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>Intensitate verde</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="63"/>
         <source>Blue intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>Intensitate albastru</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="75"/>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="102"/>
         <source>Text</source>
-        <translation type="unfinished">Text</translation>
+        <translation>Text</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="79"/>
         <source>Text from</source>
-        <translation type="unfinished"></translation>
+        <translation>Text din</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="81"/>
         <source>Text box</source>
-        <translation type="unfinished"></translation>
+        <translation>Casetă text</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="81"/>
         <source>File</source>
-        <translation type="unfinished"></translation>
+        <translation>Fișier</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="97"/>
         <source>Type the text here</source>
-        <translation type="unfinished"></translation>
+        <translation>Introdu textul aici</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="114"/>
         <source>Text file path</source>
-        <translation type="unfinished"></translation>
+        <translation>Calea fișierului text</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="115"/>
         <source>Search the text file to use</source>
-        <translation type="unfinished"></translation>
+        <translation>Caută fișierul text de folosit</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="134"/>
         <source>The text updates automatically when the file changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Textul se actualizează automat când fișierul se modifică.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="148"/>
         <source>Family</source>
-        <translation type="unfinished"></translation>
+        <translation>Familie</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="157"/>
         <source>Size (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Dimensiune (pixeli)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="165"/>
