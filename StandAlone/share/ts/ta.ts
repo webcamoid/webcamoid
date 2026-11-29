@@ -3545,7 +3545,7 @@
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="216"/>
         <source>Show advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation >மேம்பட்ட விருப்பங்களைக் காட்டு</translation>
     </message>
 </context>
 <context>
@@ -4239,22 +4239,22 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="54"/>
         <source>In Windows, you can use the network camera as any other system camera, for doing so, follow the next steps.</source>
-        <translation type="unfinished"></translation>
+        <translation >Windows-இல், மற்ற கணினி கேமராக்களைப் போலவே பிணையக் கேமராவையும் பயன்படுத்தலாம். அதற்குப் பின்வரும் படிகளைப் பின்பற்றவும்.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="60"/>
         <source>&lt;b&gt;Windows 11&lt;/b&gt;: Go to Settings &gt; Bluetooth &amp; devices &gt; Cameras. It will start searching for the local network cameras, select Search for cameras, then select Webcamoid&apos;s network camera.</source>
-        <translation type="unfinished"></translation>
+        <translation >&lt;b&gt;Windows 11&lt;/b&gt;: Settings &gt; Bluetooth &amp; devices &gt; Cameras என்பதற்குச் செல்லவும். அது உள்ளகப் பிணையக் கேமராக்களைத் தேடத் தொடங்கும். Search for cameras என்பதைத் தேர்ந்தெடுத்து, Webcamoid-இன் பிணையக் கேமராவைத் தேர்ந்தெடுக்கவும்.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="66"/>
         <source>&lt;b&gt;Windows 10&lt;/b&gt;: Go to Settings &gt; Devices &gt; Bluetooth &amp; other devices. Select Add Bluetooth or other device. In the Add a device popup, select Everything else. Wait for discovery to complete, then select Webcamoid&apos;s network camera.</source>
-        <translation type="unfinished"></translation>
+        <translation >&lt;b&gt;Windows 10&lt;/b&gt;: Settings &gt; Devices &gt; Bluetooth &amp; other devices என்பதற்குச் செல்லவும். Add Bluetooth or other device என்பதைத் தேர்ந்தெடுக்கவும். தோன்றும் Add a device சாளரத்தில் Everything else என்பதைத் தேர்ந்தெடுக்கவும். கண்டறிதல் முடியும் வரை காத்திருந்து, Webcamoid-இன் பிணையக் கேமராவைத் தேர்ந்தெடுக்கவும்.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation >மேலும் தகவலுக்கு &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft-இன் பிணையக் கேமரா ஆவணங்களைப்&lt;/a&gt; படிக்கலாம்</translation>
     </message>
 </context>
 <context>
@@ -6311,12 +6311,12 @@
     <message>
         <location filename="../qml/main.qml" line="193"/>
         <source>Editing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation >&lt;b&gt;%1&lt;/b&gt; மெய்நிகர் கேமராவைத் திருத்துகிறது</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="203"/>
         <source>Removing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation >&lt;b&gt;%1&lt;/b&gt; மெய்நிகர் கேமராவை அகற்றுகிறது</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="386"/>
@@ -6862,7 +6862,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="97"/>
         <source>Still: when Freeze is on, the current frame is kept on the output.</source>
-        <translation type="unfinished"></translation>
+        <translation >நிலையானது: Freeze இயக்கப்பட்டிருக்கும்போது, தற்போதைய படச்சட்டம் வெளியீட்டில் தக்கவைக்கப்படும்.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="106"/>
