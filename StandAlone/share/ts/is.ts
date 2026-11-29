@@ -3134,238 +3134,238 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="123"/>
         <source>Built on %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Smíðað %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="127"/>
         <source>commit %1</source>
-        <translation type="unfinished"></translation>
+        <translation>commit %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="144"/>
         <source>Downloading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Sæki...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="148"/>
         <source>Update ready to install</source>
-        <translation type="unfinished"></translation>
+        <translation>Uppfærsla tilbúin til uppsetningar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="149"/>
         <source>Download ready</source>
-        <translation type="unfinished">Niðurhal tilbúið</translation>
+        <translation>Niðurhal tilbúið</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="153"/>
         <source>A newer daily build was skipped</source>
-        <translation type="unfinished"></translation>
+        <translation>Nýrri daglegri smíð var sleppt</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="154"/>
         <source>New daily build available</source>
-        <translation type="unfinished"></translation>
+        <translation>Ný dagleg smíð í boði</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="157"/>
         <source>You have the latest daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Þú ert með nýjustu daglegu smíðina</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="160"/>
         <source>You are using a build newer than the daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Þú notar smíð sem er nýrri en daglega smíðin</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="162"/>
         <source>Latest daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Nýjasta daglega smíð</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="169"/>
         <source>Never</source>
-        <translation type="unfinished">Aldrei</translation>
+        <translation>Aldrei</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="213"/>
         <source>Update channel</source>
-        <translation type="unfinished"></translation>
+        <translation>Uppfærslurás</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="222"/>
         <source>Stable releases</source>
-        <translation type="unfinished"></translation>
+        <translation>Stöðugar útgáfur</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="230"/>
         <source>Recommended for most people. Available to everyone.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ráðlagt fyrir flesta. Aðgengilegt öllum.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="247"/>
         <source>Daily builds</source>
-        <translation type="unfinished"></translation>
+        <translation>Daglegar smíðar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="280"/>
         <source>Sponsors</source>
-        <translation type="unfinished"></translation>
+        <translation>Styrktaraðilar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nýjustu þróunarsmíðar, uppfærðar daglega. Ertu ekki styrktaraðili ennþá? &lt;a href=&quot;sponsor&quot;&gt;Gerast styrktaraðili&lt;/a&gt; til að fá aðgang.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
         <source>GitHub account</source>
-        <translation type="unfinished"></translation>
+        <translation>GitHub-reikningur</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="313"/>
         <source>Sign in with the GitHub account you sponsor with to download the daily builds.</source>
-        <translation type="unfinished"></translation>
+        <translation>Skráðu þig inn með GitHub-reikningnum sem þú notar til að styrkja verkefnið til að sækja daglegar smíðar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="317"/>
         <source>Sign in with GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Skrá inn með GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="331"/>
         <source>Contacting GitHub...</source>
-        <translation type="unfinished"></translation>
+        <translation>Hef samband við GitHub...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="332"/>
         <source>Open GitHub and enter this code to sign in:</source>
-        <translation type="unfinished"></translation>
+        <translation>Opnaðu GitHub og sláðu inn þennan kóða til að skrá þig inn:</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="356"/>
         <source>Copy code</source>
-        <translation type="unfinished"></translation>
+        <translation>Afrita kóða</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="365"/>
         <source>Open GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Opna GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="384"/>
         <source>Waiting for authorization... the code expires in %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Bíð eftir heimild... kóðinn rennur út eftir %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="390"/>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="504"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Hætta við</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="404"/>
         <source>Signed in with GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Skráð(ur) inn með GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="405"/>
         <source>Signed in as &lt;b&gt;%1&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Skráð(ur) inn sem &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="412"/>
         <source>Sign out</source>
-        <translation type="unfinished"></translation>
+        <translation>Skrá út</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="419"/>
         <source>This system has no secure storage for credentials, so your session will not be saved. You will have to sign in again the next time you check for updates after restarting Webcamoid.</source>
-        <translation type="unfinished"></translation>
+        <translation>Þetta kerfi hefur enga örugga geymslu fyrir auðkennisupplýsingar, svo lotan þín verður ekki vistuð. Þú þarft að skrá þig inn aftur næst þegar þú leitar að uppfærslum eftir að Webcamoid hefur verið endurræst.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Gakktu úr skugga um að þú styrkir verkefnið og hafir samþykkt boðið í einkageymsluna. &lt;a href=&quot;sponsor&quot;&gt;Gerast styrktaraðili&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>
         <source>Daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Dagleg smíð</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="464"/>
         <source>Checking for the latest daily build...</source>
-        <translation type="unfinished"></translation>
+        <translation>Leita að nýjustu daglegu smíðinni...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="514"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Niðurhali lokið og það hefur verið sannreynt. Android biður þig um að staðfesta uppsetninguna.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="516"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Niðurhali lokið og það hefur verið sannreynt. Webcamoid lokast til að keyra uppsetningarforritið.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="518"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Niðurhali lokið og það hefur verið sannreynt. Nýja útgáfan verður þýdd og sett upp í Terminal-glugga; þú getur haldið áfram að nota Webcamoid á meðan.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="520"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation type="unfinished"></translation>
+        <translation>Niðurhali lokið og það hefur verið sannreynt. Webcamoid lokast til að keyra nýju útgáfuna.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="528"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uppsetningarforritið keyrir í Terminal. Þegar þýðingunni lýkur biður það þig um að loka Webcamoid til að ljúka uppsetningunni.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="538"/>
         <source>Run again</source>
-        <translation type="unfinished"></translation>
+        <translation>Keyra aftur</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="540"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Setja upp</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="541"/>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>Keyra</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="551"/>
         <source>Show in folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Sýna í möppu</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="564"/>
         <source>Download</source>
-        <translation type="unfinished"></translation>
+        <translation>Sækja</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="573"/>
         <source>Open downloads page</source>
-        <translation type="unfinished"></translation>
+        <translation>Opna niðurhalssíðu</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="580"/>
         <source>Skip this build</source>
-        <translation type="unfinished"></translation>
+        <translation>Sleppa þessari smíð</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="599"/>
         <source>&lt;b&gt;Last checked&lt;/b&gt;: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Síðast athugað&lt;/b&gt;: %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="605"/>
         <source>Check now</source>
-        <translation type="unfinished"></translation>
+        <translation>Athuga núna</translation>
     </message>
 </context>
 <context>
@@ -3373,7 +3373,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="42"/>
         <source>New daily build available!</source>
-        <translation type="unfinished"></translation>
+        <translation>Ný dagleg smíð í boði!</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="32"/>
@@ -3383,32 +3383,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="36"/>
         <source>Downloading the new daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Sæki nýju daglegu smíðina</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="38"/>
         <source>New daily build ready</source>
-        <translation type="unfinished"></translation>
+        <translation>Ný dagleg smíð tilbúin</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="40"/>
         <source>The download failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Niðurhal mistókst</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="116"/>
         <source>%1 MB</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="121"/>
         <source>%1% of %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1% af %2</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="178"/>
         <source>A new daily build is available (commit %1). Download it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Ný dagleg smíð er í boði (commit %1). Viltu sækja hana núna?</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="180"/>
@@ -3418,32 +3418,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="188"/>
         <source>Downloading and verifying the new build. You can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sæki og sannreyni nýju smíðina. Þú getur haldið áfram að nota Webcamoid á meðan.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="209"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Niðurhali lokið og það hefur verið sannreynt. Android biður þig um að staðfesta uppsetninguna.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="211"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Niðurhali lokið og það hefur verið sannreynt. Webcamoid lokast til að keyra uppsetningarforritið.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="213"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Niðurhali lokið og það hefur verið sannreynt. Nýja útgáfan verður þýdd og sett upp í Terminal-glugga; þú getur haldið áfram að nota Webcamoid á meðan.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="215"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation type="unfinished"></translation>
+        <translation>Niðurhali lokið og það hefur verið sannreynt. Webcamoid lokast til að keyra nýju útgáfuna.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="224"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uppsetningarforritið keyrir í Terminal. Þegar þýðingunni lýkur biður það þig um að loka Webcamoid til að ljúka uppsetningunni.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="252"/>
@@ -3453,52 +3453,52 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="276"/>
         <source>Hide</source>
-        <translation type="unfinished"></translation>
+        <translation>Fela</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="279"/>
         <source>Run again</source>
-        <translation type="unfinished"></translation>
+        <translation>Keyra aftur</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="284"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Setja upp</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="285"/>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>Keyra</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="287"/>
         <source>Try again</source>
-        <translation type="unfinished"></translation>
+        <translation>Reyna aftur</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="289"/>
         <source>Yes</source>
-        <translation type="unfinished"></translation>
+        <translation>Já</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="325"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Hætta við</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="327"/>
         <source>Later</source>
-        <translation type="unfinished"></translation>
+        <translation>Síðar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="329"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Loka</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="331"/>
         <source>No</source>
-        <translation type="unfinished"></translation>
+        <translation>Nei</translation>
     </message>
 </context>
 <context>
@@ -3540,12 +3540,12 @@
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="28"/>
         <source>Video Encoder Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Myndskeiðskóðunarvalkostir</translation>
     </message>
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="216"/>
         <source>Show advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Sýna ítarlega valkosti</translation>
     </message>
 </context>
 <context>
@@ -3553,17 +3553,17 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="98"/>
         <source>There is no active video source, this effect needs a video source playing to receive audio.</source>
-        <translation type="unfinished"></translation>
+        <translation>Enginn virkur myndskeiðsuppruni er til staðar; þessi áhrif þurfa myndskeiðsuppruna í spilun til að taka við hljóði.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="100"/>
         <source>There are no audio inputs, please add an audio input for this effect to work.</source>
-        <translation type="unfinished"></translation>
+        <translation>Engin hljóðinntök eru til staðar; bættu við hljóðinntaki til að þessi áhrif virki.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation type="unfinished"></translation>
+        <translation>Þessi myndskeiðsuppruni er ekki tengdur hljóðinntaki. Til að áhrifin virki skaltu tengja &lt;a href=&quot;source&quot;&gt;upprunann&lt;/a&gt; við hljóðinntak.</translation>
     </message>
 </context>
 <context>
@@ -3581,12 +3581,12 @@
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="122"/>
         <source>Reset</source>
-        <translation type="unfinished">Endurstilla</translation>
+        <translation>Endurstilla</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="127"/>
         <source>Reset %1 to default values</source>
-        <translation type="unfinished"></translation>
+        <translation>Endurstilla %1 á sjálfgefin gildi</translation>
     </message>
 </context>
 <context>
@@ -3624,31 +3624,31 @@
         <location filename="../qml/VideoEffectsList.qml" line="284"/>
         <source>Rotate effects</source>
         <extracomment>Change the applied effect periodically, one at a time.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Snúa áhrifum</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="306"/>
         <source>Interval (seconds)</source>
         <extracomment>Time between each effect change.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Millibil (sekúndur)</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="332"/>
         <source>Mode</source>
         <extracomment>How the next effect is chosen.</extracomment>
-        <translation type="unfinished">Hamur</translation>
+        <translation>Hamur</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="339"/>
         <source>Random</source>
         <extracomment>The next effect is chosen at random.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Handahófskennt</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="341"/>
         <source>Sequential</source>
         <extracomment>The effects are applied one after another, in order.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Í röð</translation>
     </message>
 </context>
 <context>
@@ -3656,12 +3656,12 @@
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="30"/>
         <source>Select the camera to add</source>
-        <translation type="unfinished"></translation>
+        <translation>Veldu myndavélina sem á að bæta við</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="55"/>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Myndavél</translation>
     </message>
 </context>
 <context>
@@ -3669,81 +3669,81 @@
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="97"/>
         <source>Rename text source</source>
-        <translation type="unfinished"></translation>
+        <translation>Endurnefna textauppruna</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="103"/>
         <source>Leave empty to use the color</source>
-        <translation type="unfinished"></translation>
+        <translation>Skildu eftir autt til að nota litinn</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="104"/>
         <source>Rename color source</source>
-        <translation type="unfinished"></translation>
+        <translation>Endurnefna litauppruna</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="108"/>
         <source>Edit media file source</source>
-        <translation type="unfinished"></translation>
+        <translation>Breyta miðlaskráaruppruna</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="112"/>
         <source>Edit media URL source</source>
-        <translation type="unfinished"></translation>
+        <translation>Breyta miðlaslóðaruppruna</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="116"/>
         <source>Add media file source</source>
-        <translation type="unfinished"></translation>
+        <translation>Bæta við miðlaskráaruppruna</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="117"/>
         <source>Add media URL source</source>
-        <translation type="unfinished"></translation>
+        <translation>Bæta við miðlaslóðaruppruna</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="151"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="198"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="243"/>
         <source>Description</source>
-        <translation type="unfinished"></translation>
+        <translation>Lýsing</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="157"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="204"/>
         <source>Source title</source>
-        <translation type="unfinished"></translation>
+        <translation>Titill uppruna</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="167"/>
         <source>Path</source>
-        <translation type="unfinished"></translation>
+        <translation>Slóð</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="177"/>
         <source>File path</source>
-        <translation type="unfinished"></translation>
+        <translation>Skráarslóð</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="178"/>
         <source>Search file to use as source</source>
-        <translation type="unfinished"></translation>
+        <translation>Leita að skrá til að nota sem uppruna</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="214"/>
         <source>URL</source>
-        <translation type="unfinished"></translation>
+        <translation>URL</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="96"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="249"/>
         <source>Leave empty to use the text</source>
-        <translation type="unfinished"></translation>
+        <translation>Skildu eftir autt til að nota textann</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="309"/>
         <source>Choose the file to add as source</source>
-        <translation type="unfinished"></translation>
+        <translation>Veldu skrána sem á að bæta við sem uppruna</translation>
     </message>
 </context>
 <context>
@@ -3777,17 +3777,17 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="69"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Ekkert</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="82"/>
         <source>%1 (not available)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (ekki tiltækt)</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="136"/>
         <source>Rename</source>
-        <translation type="unfinished"></translation>
+        <translation>Endurnefna</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="137"/>
@@ -3802,42 +3802,42 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="166"/>
         <source>Manage source effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Sýsla með upprunaáhrif</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="178"/>
         <source>Opacity</source>
-        <translation type="unfinished">Ógegnsæi</translation>
+        <translation>Ógegnsæi</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="196"/>
         <source>Source opacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Ógegnsæi uppruna</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="207"/>
         <source>Aspect ratio mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Stilling stærðarhlutfalls</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="209"/>
         <source>Ignore</source>
-        <translation type="unfinished"></translation>
+        <translation>Hunsa</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="210"/>
         <source>Keep</source>
-        <translation type="unfinished"></translation>
+        <translation>Halda</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="211"/>
         <source>Keep by expanding</source>
-        <translation type="unfinished"></translation>
+        <translation>Halda með því að stækka</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="255"/>
         <source>Associated audio device</source>
-        <translation type="unfinished"></translation>
+        <translation>Tengt hljóðtæki</translation>
     </message>
 </context>
 <context>
@@ -3845,37 +3845,37 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="103"/>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Myndavél</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="105"/>
         <source>Screen</source>
-        <translation type="unfinished">Skjár</translation>
+        <translation>Skjár</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="107"/>
         <source>Image</source>
-        <translation type="unfinished">Mynd</translation>
+        <translation>Mynd</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="109"/>
         <source>Video</source>
-        <translation type="unfinished">Myndband</translation>
+        <translation>Myndskeið</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="111"/>
         <source>Text</source>
-        <translation type="unfinished">Texti</translation>
+        <translation>Texti</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="113"/>
         <source>Color</source>
-        <translation type="unfinished">Litir</translation>
+        <translation>Litur</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="115"/>
         <source>Unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>Óþekkt</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="134"/>
@@ -3885,7 +3885,7 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="146"/>
         <source>Add camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Bæta við myndavél</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="154"/>
@@ -3915,27 +3915,27 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="183"/>
         <source>Add text</source>
-        <translation type="unfinished"></translation>
+        <translation>Bæta við texta</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="189"/>
         <source>Add color</source>
-        <translation type="unfinished">Bæta við lit</translation>
+        <translation>Bæta við lit</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="205"/>
         <source>Manage canvas effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Sýsla með strigaáhrif</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="197"/>
         <source>Edit layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Breyta útliti</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="401"/>
         <source>Source %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Uppruni %1</translation>
     </message>
 </context>
 <context>
@@ -4053,12 +4053,12 @@
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="115"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>Myndskrár (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="116"/>
         <source>All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Allar skrár (*)</translation>
     </message>
 </context>
 <context>
@@ -4086,12 +4086,12 @@
     <message>
         <location filename="../qml/VideoOutputs.qml" line="138"/>
         <source>Add network camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Bæta við netmyndavél</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputs.qml" line="197"/>
         <source>Network camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Netmyndavél</translation>
     </message>
 </context>
 <context>
@@ -4104,7 +4104,7 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="32"/>
         <source>Configure the video recording format and codecs.</source>
-        <translation type="unfinished"></translation>
+        <translation>Stilltu upptökusnið myndskeiðs og kóðara.</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="100"/>
@@ -4134,17 +4134,17 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="153"/>
         <source>File format</source>
-        <translation type="unfinished">Skráarform</translation>
+        <translation>Skráarsnið</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="165"/>
         <source>Video codec</source>
-        <translation type="unfinished">Myndbandskóðari</translation>
+        <translation>Myndskeiðskóðari</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="178"/>
         <source>Audio codec</source>
-        <translation type="unfinished">Hljóðkóðari</translation>
+        <translation>Hljóðkóðari</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="193"/>
