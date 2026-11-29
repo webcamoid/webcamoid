@@ -150,12 +150,12 @@
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="28"/>
         <source>Audio Encoder Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Аудио кодтағышының параметрлері</translation>
     </message>
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="205"/>
         <source>Show advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Қосымша параметрлерді көрсету</translation>
     </message>
 </context>
 <context>
@@ -405,19 +405,19 @@
         <location filename="../qml/ColorSchemeAddEdit.qml" line="639"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="919"/>
         <source>Ok</source>
-        <translation type="unfinished"></translation>
+        <translation>Жарайды</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="647"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="927"/>
         <source>Warning</source>
-        <translation type="unfinished"></translation>
+        <translation>Ескерту</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="655"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="935"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>Қате</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="680"/>
@@ -464,7 +464,7 @@
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="688"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Күйі</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="704"/>
@@ -730,109 +730,109 @@
     <message>
         <location filename="../qml/CompositionConfig.qml" line="28"/>
         <source>Composition</source>
-        <translation type="unfinished"></translation>
+        <translation>Композиция</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="29"/>
         <source>Configure the canvas, the output resolution, and the frame rate.</source>
-        <translation type="unfinished"></translation>
+        <translation>Кенепті, шығыс ажыратымдылығын және кадр жиілігін баптаңыз.</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="130"/>
         <source>Orientation</source>
-        <translation type="unfinished"></translation>
+        <translation>Бағдары</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="131"/>
         <source>Landscape</source>
-        <translation type="unfinished"></translation>
+        <translation>Көлденең</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="131"/>
         <source>Portrait</source>
-        <translation type="unfinished"></translation>
+        <translation>Тік</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="158"/>
         <location filename="../qml/CompositionConfig.qml" line="177"/>
         <source>Canvas resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>Кенеп ажыратымдылығы</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="215"/>
         <source>Custom</source>
-        <translation type="unfinished">Теңшеу</translation>
+        <translation>Таңдамалы</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="264"/>
         <source>%1×%2 @ %3 FPS</source>
-        <translation type="unfinished"></translation>
+        <translation>%1×%2 @ %3 FPS</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="231"/>
         <location filename="../qml/CompositionConfig.qml" line="250"/>
         <source>Output resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>Шығыс ажыратымдылығы</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="219"/>
         <source>%1×%2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1×%2</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="270"/>
         <source>same as the canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>кенеппен бірдей</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="277"/>
         <source>Canvas color</source>
-        <translation type="unfinished"></translation>
+        <translation>Кенеп түсі</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="279"/>
         <source>Choose the canvas color</source>
-        <translation type="unfinished"></translation>
+        <translation>Кенеп түсін таңдаңыз</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="293"/>
         <source>Advanced settings</source>
-        <translation type="unfinished">Кеңейтілген параметрлер</translation>
+        <translation>Қосымша баптаулар</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="306"/>
         <source>Canvas size</source>
-        <translation type="unfinished"></translation>
+        <translation>Кенеп өлшемі</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="324"/>
         <source>Width</source>
-        <translation type="unfinished">Ені</translation>
+        <translation>Ені</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="353"/>
         <source>Height</source>
-        <translation type="unfinished">Биіктігі</translation>
+        <translation>Биіктігі</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="382"/>
         <source>Frame rate</source>
-        <translation type="unfinished">Кадр жылдамдығы</translation>
+        <translation>Кадр жиілігі</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="406"/>
         <source>Canvas output buffers</source>
-        <translation type="unfinished"></translation>
+        <translation>Кенептің шығыс буферлері</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="417"/>
         <source>Enable asynchronous read</source>
-        <translation type="unfinished"></translation>
+        <translation>Асинхронды оқуды қосу</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="433"/>
         <source>Output buffers</source>
-        <translation type="unfinished"></translation>
+        <translation>Шығыс буферлері</translation>
     </message>
 </context>
 <context>
@@ -859,32 +859,32 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="30"/>
         <source>Install the new version?</source>
-        <translation type="unfinished"></translation>
+        <translation>Жаңа нұсқаны орнату керек пе?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="31"/>
         <source>Run the new version?</source>
-        <translation type="unfinished"></translation>
+        <translation>Жаңа нұсқаны іске қосу керек пе?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="54"/>
         <source>Android will ask you to confirm the installation, and Webcamoid will close when it starts. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Android орнатуды растауды сұрайды, ал орнату басталғанда Webcamoid жабылады. Егер ағын таратып, жазып немесе маңызды жұмыс істеп жатсаңыз, алдымен оны аяқтаңыз.&lt;br /&gt;&lt;br /&gt;Жаңа нұсқаны қазір орнатқыңыз келе ме?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="56"/>
         <source>Webcamoid will close and the installer will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Webcamoid жабылып, орнатқыш іске қосылады. Егер ағын таратып, жазып немесе маңызды жұмыс істеп жатсаңыз, алдымен оны аяқтаңыз.&lt;br /&gt;&lt;br /&gt;Жаңа нұсқаны қазір орнатқыңыз келе ме?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="58"/>
         <source>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Mac жүйесінде жаңа нұсқаны құрастыру және орнату үшін Терминал терезесі ашылады. Бұл ұзақ уақыт алуы және әкімші құпиясөзін сұрауы мүмкін. Осы уақытта Webcamoid қолдана беруге болады: құрастыру аяқталғанда орнатқыш орнатуды аяқтау үшін бағдарламаны жабуды сұрайды.&lt;br /&gt;&lt;br /&gt;Қазір бастағыңыз келе ме?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="60"/>
         <source>Webcamoid will close and the new version will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to run the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Webcamoid жабылып, жаңа нұсқа іске қосылады. Егер ағын таратып, жазып немесе маңызды жұмыс істеп жатсаңыз, алдымен оны аяқтаңыз.&lt;br /&gt;&lt;br /&gt;Жаңа нұсқаны қазір іске қосқыңыз келе ме?</translation>
     </message>
 </context>
 <context>
@@ -893,7 +893,7 @@
         <location filename="../../src/dailybuilds.cpp" line="374"/>
         <location filename="../../src/dailybuilds.cpp" line="543"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation type="unfinished"></translation>
+        <translation>GitHub сеансының мерзімі аяқталды, қайта кіріңіз</translation>
     </message>
 </context>
 <context>
@@ -1003,89 +1003,89 @@
     <message>
         <location filename="../qml/EncodingConfig.qml" line="29"/>
         <source>Encoding</source>
-        <translation type="unfinished"></translation>
+        <translation>Кодтау</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="30"/>
         <source>Configure the video and audio encoding shared by recording and streaming.</source>
-        <translation type="unfinished"></translation>
+        <translation>Жазу мен ағын таратуға ортақ бейне және аудио кодтауын баптаңыз.</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="49"/>
         <source>%1 (hardware)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (аппараттық)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="106"/>
         <source>Video</source>
-        <translation type="unfinished">Бейне</translation>
+        <translation>Бейне</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="124"/>
         <source>Video bitrate (kbps)</source>
-        <translation type="unfinished">Бейне битрейті (кбит/с)</translation>
+        <translation>Бейне бит жылдамдығы (кбит/с)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="141"/>
         <source>Keyframes interval (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>Негізгі кадрлар аралығы (мс)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="159"/>
         <source>Advanced video options</source>
-        <translation type="unfinished"></translation>
+        <translation>Бейненің қосымша параметрлері</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="171"/>
         <source>Video codec associations</source>
-        <translation type="unfinished"></translation>
+        <translation>Бейне кодектерінің сәйкестігі</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="221"/>
         <location filename="../qml/EncodingConfig.qml" line="394"/>
         <source>Configure the encoder</source>
-        <translation type="unfinished"></translation>
+        <translation>Кодтағышты баптау</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="229"/>
         <location filename="../qml/EncodingConfig.qml" line="402"/>
         <source>Configure the %1 encoder</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 кодтағышын баптау</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="243"/>
         <source>MJPEG quality: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>MJPEG сапасы: %1</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="265"/>
         <source>MJPEG quality</source>
-        <translation type="unfinished"></translation>
+        <translation>MJPEG сапасы</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="279"/>
         <source>Audio</source>
-        <translation type="unfinished">Аудио</translation>
+        <translation>Аудио</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="297"/>
         <source>Audio bitrate (kbps)</source>
-        <translation type="unfinished">Аудио битрейті (кбит/с)</translation>
+        <translation>Аудио бит жылдамдығы (кбит/с)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="314"/>
         <source>Audio sampling rate (Hz)</source>
-        <translation type="unfinished"></translation>
+        <translation>Аудио дискреттеу жиілігі (Гц)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="332"/>
         <source>Advanced audio options</source>
-        <translation type="unfinished"></translation>
+        <translation>Аудионың қосымша параметрлері</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="344"/>
         <source>Audio codec associations</source>
-        <translation type="unfinished"></translation>
+        <translation>Аудио кодектерінің сәйкестігі</translation>
     </message>
 </context>
 <context>
@@ -1093,12 +1093,12 @@
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="31"/>
         <source>Camera not found</source>
-        <translation type="unfinished"></translation>
+        <translation>Камера табылмады</translation>
     </message>
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="41"/>
         <source>It was not found any connected camera.&lt;br/&gt;Fallingback to the screen capture.</source>
-        <translation type="unfinished"></translation>
+        <translation>Қосылған камера табылмады.&lt;br/&gt;Экранды түсіруге ауыстырылуда.</translation>
     </message>
 </context>
 <context>
@@ -1131,17 +1131,17 @@
     <message>
         <location filename="../qml/GeneralConfig.qml" line="110"/>
         <source>Show current FPS in title bar</source>
-        <translation type="unfinished"></translation>
+        <translation>Тақырып жолағында ағымдағы FPS көрсету</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="123"/>
         <source>Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Тіл</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="140"/>
         <source>System default</source>
-        <translation type="unfinished"></translation>
+        <translation>Жүйелік әдепкі</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="182"/>
@@ -1184,12 +1184,12 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="107"/>
         <source>Cannot write %1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 жазу мүмкін емес: %2</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="137"/>
         <source>Download canceled</source>
-        <translation type="unfinished"></translation>
+        <translation>Жүктеп алу тоқтатылды</translation>
     </message>
 </context>
 <context>
@@ -1197,12 +1197,12 @@
     <message>
         <location filename="../../src/githubauth.cpp" line="188"/>
         <source>Missing GitHub client ID</source>
-        <translation type="unfinished"></translation>
+        <translation>GitHub клиентінің ID идентификаторы жоқ</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="220"/>
         <source>No valid refresh token</source>
-        <translation type="unfinished"></translation>
+        <translation>Жарамды жаңарту токені жоқ</translation>
     </message>
 </context>
 <context>
@@ -1210,12 +1210,12 @@
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="263"/>
         <source>Daily builds are not available for this platform</source>
-        <translation type="unfinished"></translation>
+        <translation>Бұл платформа үшін күнделікті құрастырылымдар қолжетімсіз</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="273"/>
         <source>You are not signed in</source>
-        <translation type="unfinished"></translation>
+        <translation>Жүйеге кірмегенсіз</translation>
     </message>
 </context>
 <context>
@@ -1303,22 +1303,22 @@
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="95"/>
         <source>Source %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 көзі</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="235"/>
         <source>Source</source>
-        <translation type="unfinished"></translation>
+        <translation>Көз</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="265"/>
         <source>Reset</source>
-        <translation type="unfinished">Қалпына келтіру</translation>
+        <translation>Қалпына келтіру</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="280"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Жабу</translation>
     </message>
 </context>
 <context>
@@ -1358,62 +1358,62 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="32"/>
         <source>Network camera advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Желілік камераның қосымша параметрлері</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="67"/>
         <source>Placeholder</source>
-        <translation type="unfinished"></translation>
+        <translation>Толтырғыш</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="76"/>
         <source>Image shown while there is no video. If it is empty, random noise is shown. The audio is silence.</source>
-        <translation type="unfinished"></translation>
+        <translation>Бейне жоқ кезде көрсетілетін сурет. Бос болса, кездейсоқ шу көрсетіледі. Аудио үнсіз болады.</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="91"/>
         <source>Image file</source>
-        <translation type="unfinished"></translation>
+        <translation>Сурет файлы</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="94"/>
         <source>Placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>Толтырғыш сурет</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="111"/>
         <source>Browse</source>
-        <translation type="unfinished"></translation>
+        <translation>Шолу</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="123"/>
         <source>Search an image to be used as placeholder</source>
-        <translation type="unfinished"></translation>
+        <translation>Толтырғыш ретінде қолданылатын суретті іздеу</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="128"/>
         <source>Clear</source>
-        <translation type="unfinished">Тазалау</translation>
+        <translation>Тазалау</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="140"/>
         <source>Remove the placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>Толтырғыш суретті жою</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="150"/>
         <source>Select the placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>Толтырғыш суретті таңдау</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="152"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>Сурет файлдары (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="153"/>
         <source>All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Барлық файлдар (*)</translation>
     </message>
 </context>
 <context>
@@ -1421,75 +1421,75 @@
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="58"/>
         <source>Remove</source>
-        <translation type="unfinished">Жою</translation>
+        <translation>Жою</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="71"/>
         <source>Use as virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Виртуалды камера ретінде пайдалану</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="78"/>
         <source>Use the network camera as a virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Желілік камераны виртуалды камера ретінде пайдалану</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="94"/>
         <source>HTTP port</source>
-        <translation type="unfinished"></translation>
+        <translation>HTTP порты</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="121"/>
         <source>RTSP port</source>
-        <translation type="unfinished"></translation>
+        <translation>RTSP порты</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="149"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="166"/>
         <source>Resource name</source>
-        <translation type="unfinished"></translation>
+        <translation>Ресурс атауы</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="189"/>
         <source>Enable authentication</source>
-        <translation type="unfinished"></translation>
+        <translation>Аутентификацияны қосу</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="206"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="219"/>
         <source>User</source>
-        <translation type="unfinished"></translation>
+        <translation>Пайдаланушы</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="237"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="250"/>
         <source>Password</source>
-        <translation type="unfinished"></translation>
+        <translation>Құпиясөз</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="271"/>
         <source>Streaming URL</source>
-        <translation type="unfinished">Трансляция URL мекенжайы</translation>
+        <translation>Ағын тарату URL мекенжайы</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="290"/>
         <source>Open URL in the webbrowser</source>
-        <translation type="unfinished"></translation>
+        <translation>URL мекенжайын веб-шолғышта ашу</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="297"/>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Көшіру</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="309"/>
         <source>Copy the URL to the clipboard</source>
-        <translation type="unfinished"></translation>
+        <translation>URL мекенжайын алмасу буферіне көшіру</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="317"/>
         <source>Advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Қосымша параметрлер</translation>
     </message>
 </context>
 <context>
@@ -1520,12 +1520,12 @@
     <message>
         <location filename="../qml/MainPanel.qml" line="32"/>
         <source>Canvas effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Кенеп әсерлері</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="33"/>
         <source>Source effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Көз әсерлері</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="35"/>
@@ -1545,7 +1545,7 @@
     <message>
         <location filename="../qml/MainPanel.qml" line="41"/>
         <source>Network Camera Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Желілік камера параметрлері</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="42"/>
@@ -1617,7 +1617,7 @@
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="153"/>
         <source>Open externally</source>
-        <translation type="unfinished"></translation>
+        <translation>Сыртқы қолданбада ашу</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="158"/>
@@ -1637,17 +1637,17 @@
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="486"/>
         <source>Confirm delete</source>
-        <translation type="unfinished">Жоюды растау</translation>
+        <translation>Жоюды растау</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="494"/>
         <source>Delete this picture permanently?</source>
-        <translation type="unfinished"></translation>
+        <translation>Бұл суретті біржола жоясыз ба?</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="501"/>
         <source>This action can&apos;t be undone.</source>
-        <translation type="unfinished">Бұл әрекетті болдырмау мүмкін емес.</translation>
+        <translation>Бұл әрекетті болдырмау мүмкін емес.</translation>
     </message>
 </context>
 <context>
@@ -1716,67 +1716,67 @@
         <location filename="../../../libAvKys/ExtraPlugins/Aging/src/aging.cpp" line="25"/>
         <source>Aging</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Aging)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Қартаю</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AnalogTV/src/analogtv.cpp" line="25"/>
         <source>Analog TV</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AnalogTV)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Аналогтық теледидар</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/src/audiometer.cpp" line="25"/>
         <source>Audio Level Meter</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioMeter)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Аудио деңгейінің өлшегіші</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/src/audiowarp.cpp" line="25"/>
         <source>Audio Radial Warp</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioWarp)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Аудио радиалды бұрмалануы</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cartoon/src/cartoon.cpp" line="25"/>
         <source>Cartoonify</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cartoon)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Мультфильмге айналдыру</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Charify/src/charify.cpp" line="27"/>
         <source>ASCII art</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Charify)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>ASCII суреті</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cinema/src/cinema.cpp" line="25"/>
         <source>Cinema</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cinema)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Кино</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorFilter/src/colorfilter.cpp" line="25"/>
         <source>Color Filter</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorFilter)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Түс сүзгісі</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorKey/src/colorkey.cpp" line="27"/>
         <source>Color Key</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorKey)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Түс кілті</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorReplace/src/colorreplace.cpp" line="25"/>
         <source>Replace Color</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorReplace)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Түсті алмастыру</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorTap/src/colortap.cpp" line="25"/>
         <source>Color from Palette</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorTap)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Палитрадан алынған түс</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorTransform/src/colortransform.cpp" line="25"/>
