@@ -150,12 +150,12 @@
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="28"/>
         <source>Audio Encoder Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Opties voor audio-encoder</translation>
     </message>
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="205"/>
         <source>Show advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Geavanceerde opties weergeven</translation>
     </message>
 </context>
 <context>
@@ -405,19 +405,19 @@
         <location filename="../qml/ColorSchemeAddEdit.qml" line="639"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="919"/>
         <source>Ok</source>
-        <translation type="unfinished"></translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="647"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="927"/>
         <source>Warning</source>
-        <translation type="unfinished"></translation>
+        <translation>Waarschuwing</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="655"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="935"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>Fout</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="680"/>
@@ -464,7 +464,7 @@
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="688"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="704"/>
@@ -730,109 +730,109 @@
     <message>
         <location filename="../qml/CompositionConfig.qml" line="28"/>
         <source>Composition</source>
-        <translation type="unfinished"></translation>
+        <translation>Compositie</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="29"/>
         <source>Configure the canvas, the output resolution, and the frame rate.</source>
-        <translation type="unfinished"></translation>
+        <translation>Configureer het canvas, de uitvoerresolutie en de beeldsnelheid.</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="130"/>
         <source>Orientation</source>
-        <translation type="unfinished">Oriëntatie</translation>
+        <translation>Oriëntatie</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="131"/>
         <source>Landscape</source>
-        <translation type="unfinished">Horizontaal</translation>
+        <translation>Liggend</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="131"/>
         <source>Portrait</source>
-        <translation type="unfinished">Verticaal</translation>
+        <translation>Staand</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="158"/>
         <location filename="../qml/CompositionConfig.qml" line="177"/>
         <source>Canvas resolution</source>
-        <translation type="unfinished">Canvasgrootte</translation>
+        <translation>Canvasresolutie</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="215"/>
         <source>Custom</source>
-        <translation type="unfinished">Aangepast</translation>
+        <translation>Aangepast</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="264"/>
         <source>%1×%2 @ %3 FPS</source>
-        <translation type="unfinished">%1×%2 @ %3 fps</translation>
+        <translation>%1×%2 @ %3 FPS</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="231"/>
         <location filename="../qml/CompositionConfig.qml" line="250"/>
         <source>Output resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>Uitvoerresolutie</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="219"/>
         <source>%1×%2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1×%2</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="270"/>
         <source>same as the canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>hetzelfde als het canvas</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="277"/>
         <source>Canvas color</source>
-        <translation type="unfinished">Canvaskleur</translation>
+        <translation>Canvaskleur</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="279"/>
         <source>Choose the canvas color</source>
-        <translation type="unfinished">Kies de canvaskleur</translation>
+        <translation>Kies de canvaskleur</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="293"/>
         <source>Advanced settings</source>
-        <translation type="unfinished">Geavanceerde instellingen</translation>
+        <translation>Geavanceerde instellingen</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="306"/>
         <source>Canvas size</source>
-        <translation type="unfinished">Canvasgrootte</translation>
+        <translation>Canvasgrootte</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="324"/>
         <source>Width</source>
-        <translation type="unfinished">Breedte</translation>
+        <translation>Breedte</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="353"/>
         <source>Height</source>
-        <translation type="unfinished">Hoogte</translation>
+        <translation>Hoogte</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="382"/>
         <source>Frame rate</source>
-        <translation type="unfinished">Framerate</translation>
+        <translation>Beeldsnelheid</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="406"/>
         <source>Canvas output buffers</source>
-        <translation type="unfinished"></translation>
+        <translation>Canvas-uitvoerbuffers</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="417"/>
         <source>Enable asynchronous read</source>
-        <translation type="unfinished"></translation>
+        <translation>Asynchroon lezen inschakelen</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="433"/>
         <source>Output buffers</source>
-        <translation type="unfinished">Uitvoerbuffers</translation>
+        <translation>Uitvoerbuffers</translation>
     </message>
 </context>
 <context>
@@ -859,32 +859,32 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="30"/>
         <source>Install the new version?</source>
-        <translation type="unfinished"></translation>
+        <translation>De nieuwe versie installeren?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="31"/>
         <source>Run the new version?</source>
-        <translation type="unfinished"></translation>
+        <translation>De nieuwe versie uitvoeren?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="54"/>
         <source>Android will ask you to confirm the installation, and Webcamoid will close when it starts. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Android vraagt je de installatie te bevestigen en Webcamoid wordt afgesloten zodra deze start. Als je aan het streamen of opnemen bent, of iets belangrijks doet, rond dat dan eerst af.&lt;br /&gt;&lt;br /&gt;Wil je de nieuwe versie nu installeren?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="56"/>
         <source>Webcamoid will close and the installer will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Webcamoid wordt afgesloten en het installatieprogramma wordt gestart. Als je aan het streamen of opnemen bent, of iets belangrijks doet, rond dat dan eerst af.&lt;br /&gt;&lt;br /&gt;Wil je de nieuwe versie nu installeren?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="58"/>
         <source>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Er wordt een Terminal-venster geopend om de nieuwe versie op je Mac te compileren en te installeren. Dit kan lang duren en mogelijk wordt om je beheerderswachtwoord gevraagd. Je kunt Webcamoid ondertussen blijven gebruiken. Zodra het compileren is voltooid, vraagt het installatieprogramma je om Webcamoid af te sluiten om de installatie af te ronden.&lt;br /&gt;&lt;br /&gt;Wil je nu beginnen?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="60"/>
         <source>Webcamoid will close and the new version will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to run the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Webcamoid wordt afgesloten en de nieuwe versie wordt gestart. Als je aan het streamen of opnemen bent, of iets belangrijks doet, rond dat dan eerst af.&lt;br /&gt;&lt;br /&gt;Wil je de nieuwe versie nu uitvoeren?</translation>
     </message>
 </context>
 <context>
@@ -893,7 +893,7 @@
         <location filename="../../src/dailybuilds.cpp" line="374"/>
         <location filename="../../src/dailybuilds.cpp" line="543"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation type="unfinished"></translation>
+        <translation>Je GitHub-sessie is verlopen. Meld je opnieuw aan.</translation>
     </message>
 </context>
 <context>
@@ -1003,89 +1003,89 @@
     <message>
         <location filename="../qml/EncodingConfig.qml" line="29"/>
         <source>Encoding</source>
-        <translation type="unfinished"></translation>
+        <translation>Codering</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="30"/>
         <source>Configure the video and audio encoding shared by recording and streaming.</source>
-        <translation type="unfinished"></translation>
+        <translation>Configureer de video- en audiocodering die voor opnamen en streams wordt gebruikt.</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="49"/>
         <source>%1 (hardware)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (hardware)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="106"/>
         <source>Video</source>
-        <translation type="unfinished">Video</translation>
+        <translation>Video</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="124"/>
         <source>Video bitrate (kbps)</source>
-        <translation type="unfinished">Videobitsnelheid (in kbps)</translation>
+        <translation>Videobitsnelheid (kbps)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="141"/>
         <source>Keyframes interval (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>Interval tussen keyframes (ms)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="159"/>
         <source>Advanced video options</source>
-        <translation type="unfinished"></translation>
+        <translation>Geavanceerde video-opties</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="171"/>
         <source>Video codec associations</source>
-        <translation type="unfinished"></translation>
+        <translation>Videocodeckoppelingen</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="221"/>
         <location filename="../qml/EncodingConfig.qml" line="394"/>
         <source>Configure the encoder</source>
-        <translation type="unfinished"></translation>
+        <translation>Configureer de encoder</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="229"/>
         <location filename="../qml/EncodingConfig.qml" line="402"/>
         <source>Configure the %1 encoder</source>
-        <translation type="unfinished"></translation>
+        <translation>Configureer de %1-encoder</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="243"/>
         <source>MJPEG quality: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>MJPEG-kwaliteit: %1</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="265"/>
         <source>MJPEG quality</source>
-        <translation type="unfinished"></translation>
+        <translation>MJPEG-kwaliteit</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="279"/>
         <source>Audio</source>
-        <translation type="unfinished">Audio</translation>
+        <translation>Audio</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="297"/>
         <source>Audio bitrate (kbps)</source>
-        <translation type="unfinished">Audiobitsnelheid (in kbps)</translation>
+        <translation>Audiobitsnelheid (kbps)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="314"/>
         <source>Audio sampling rate (Hz)</source>
-        <translation type="unfinished"></translation>
+        <translation>Audio-samplerate (Hz)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="332"/>
         <source>Advanced audio options</source>
-        <translation type="unfinished"></translation>
+        <translation>Geavanceerde audio-opties</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="344"/>
         <source>Audio codec associations</source>
-        <translation type="unfinished"></translation>
+        <translation>Audiocodeckoppelingen</translation>
     </message>
 </context>
 <context>
@@ -1156,12 +1156,12 @@
     <message>
         <location filename="../qml/GeneralConfig.qml" line="123"/>
         <source>Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Taal</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="140"/>
         <source>System default</source>
-        <translation type="unfinished"></translation>
+        <translation>Systeemstandaard</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="182"/>
@@ -1184,12 +1184,12 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="107"/>
         <source>Cannot write %1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Kan %1 niet schrijven: %2</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="137"/>
         <source>Download canceled</source>
-        <translation type="unfinished"></translation>
+        <translation>Download geannuleerd</translation>
     </message>
 </context>
 <context>
@@ -1197,12 +1197,12 @@
     <message>
         <location filename="../../src/githubauth.cpp" line="188"/>
         <source>Missing GitHub client ID</source>
-        <translation type="unfinished"></translation>
+        <translation>GitHub-client-ID ontbreekt</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="220"/>
         <source>No valid refresh token</source>
-        <translation type="unfinished"></translation>
+        <translation>Geen geldig vernieuwingstoken</translation>
     </message>
 </context>
 <context>
@@ -1210,12 +1210,12 @@
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="263"/>
         <source>Daily builds are not available for this platform</source>
-        <translation type="unfinished"></translation>
+        <translation>Dagelijkse builds zijn niet beschikbaar voor dit platform</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="273"/>
         <source>You are not signed in</source>
-        <translation type="unfinished"></translation>
+        <translation>Je bent niet aangemeld</translation>
     </message>
 </context>
 <context>
@@ -1313,7 +1313,7 @@
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="265"/>
         <source>Reset</source>
-        <translation type="unfinished">Standaardwaarden</translation>
+        <translation>Herstellen</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="280"/>
@@ -1358,62 +1358,62 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="32"/>
         <source>Network camera advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Geavanceerde opties voor netwerkcamera</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="67"/>
         <source>Placeholder</source>
-        <translation type="unfinished"></translation>
+        <translation>Tijdelijke afbeelding</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="76"/>
         <source>Image shown while there is no video. If it is empty, random noise is shown. The audio is silence.</source>
-        <translation type="unfinished"></translation>
+        <translation>Afbeelding die wordt getoond wanneer er geen video is. Als dit veld leeg is, wordt willekeurige ruis weergegeven. De audio is stil.</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="91"/>
         <source>Image file</source>
-        <translation type="unfinished"></translation>
+        <translation>Afbeeldingsbestand</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="94"/>
         <source>Placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>Tijdelijke afbeelding</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="111"/>
         <source>Browse</source>
-        <translation type="unfinished"></translation>
+        <translation>Bladeren</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="123"/>
         <source>Search an image to be used as placeholder</source>
-        <translation type="unfinished"></translation>
+        <translation>Zoek een afbeelding om als tijdelijke afbeelding te gebruiken</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="128"/>
         <source>Clear</source>
-        <translation type="unfinished">Wissen</translation>
+        <translation>Wissen</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="140"/>
         <source>Remove the placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>Verwijder de tijdelijke afbeelding</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="150"/>
         <source>Select the placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecteer de tijdelijke afbeelding</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="152"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>Afbeeldingsbestanden (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="153"/>
         <source>All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Alle bestanden (*)</translation>
     </message>
 </context>
 <context>
@@ -1421,75 +1421,75 @@
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="58"/>
         <source>Remove</source>
-        <translation type="unfinished">Verwijderen</translation>
+        <translation>Verwijderen</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="71"/>
         <source>Use as virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Als virtuele camera gebruiken</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="78"/>
         <source>Use the network camera as a virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>De netwerkcamera als virtuele camera gebruiken</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="94"/>
         <source>HTTP port</source>
-        <translation type="unfinished"></translation>
+        <translation>HTTP-poort</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="121"/>
         <source>RTSP port</source>
-        <translation type="unfinished"></translation>
+        <translation>RTSP-poort</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="149"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="166"/>
         <source>Resource name</source>
-        <translation type="unfinished"></translation>
+        <translation>Resourcenaam</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="189"/>
         <source>Enable authentication</source>
-        <translation type="unfinished"></translation>
+        <translation>Authenticatie inschakelen</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="206"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="219"/>
         <source>User</source>
-        <translation type="unfinished"></translation>
+        <translation>Gebruiker</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="237"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="250"/>
         <source>Password</source>
-        <translation type="unfinished"></translation>
+        <translation>Wachtwoord</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="271"/>
         <source>Streaming URL</source>
-        <translation type="unfinished">Stream-url</translation>
+        <translation>Stream-URL</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="290"/>
         <source>Open URL in the webbrowser</source>
-        <translation type="unfinished"></translation>
+        <translation>URL openen in de webbrowser</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="297"/>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopiëren</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="309"/>
         <source>Copy the URL to the clipboard</source>
-        <translation type="unfinished"></translation>
+        <translation>URL naar het klembord kopiëren</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="317"/>
         <source>Advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Geavanceerde opties</translation>
     </message>
 </context>
 <context>
@@ -1545,7 +1545,7 @@
     <message>
         <location filename="../qml/MainPanel.qml" line="41"/>
         <source>Network Camera Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Netwerkcamera-opties</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="42"/>
@@ -1716,343 +1716,343 @@
         <location filename="../../../libAvKys/ExtraPlugins/Aging/src/aging.cpp" line="25"/>
         <source>Aging</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Aging)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Veroudering</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AnalogTV/src/analogtv.cpp" line="25"/>
         <source>Analog TV</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AnalogTV)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Analoge tv</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/src/audiometer.cpp" line="25"/>
         <source>Audio Level Meter</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioMeter)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Audiovolumemeter</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/src/audiowarp.cpp" line="25"/>
         <source>Audio Radial Warp</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioWarp)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Radiale audiovervorming</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cartoon/src/cartoon.cpp" line="25"/>
         <source>Cartoonify</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cartoon)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Cartoon-effect</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Charify/src/charify.cpp" line="27"/>
         <source>ASCII art</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Charify)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>ASCII-kunst</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cinema/src/cinema.cpp" line="25"/>
         <source>Cinema</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cinema)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Cinema</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorFilter/src/colorfilter.cpp" line="25"/>
         <source>Color Filter</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorFilter)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Kleurfilter</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorKey/src/colorkey.cpp" line="27"/>
         <source>Color Key</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorKey)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Kleursleutel</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorReplace/src/colorreplace.cpp" line="25"/>
         <source>Replace Color</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorReplace)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Kleur vervangen</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorTap/src/colortap.cpp" line="25"/>
         <source>Color from Palette</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorTap)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Kleur uit palet</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorTransform/src/colortransform.cpp" line="25"/>
         <source>Color Matrix Transform</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorTransform)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Kleurmatrixtransformatie</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Convolve/src/convolve.cpp" line="25"/>
         <source>Convolve Matrix</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Convolve)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Convolutiematrix</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/src/cube.cpp" line="25"/>
         <source>Cube</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cube)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Kubus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DelayGrab/src/delaygrab.cpp" line="27"/>
         <source>Delay Grab</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/DelayGrab)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Vertraagde opname</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Denoise/src/denoise.cpp" line="25"/>
         <source>Denoise</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Denoise)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Ruisonderdrukking</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Dice/src/dice.cpp" line="25"/>
         <source>Dice</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Dice)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Dobbelsteen</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/src/discoball.cpp" line="25"/>
         <source>Disco Ball</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/DiscoBall)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Discobal</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Distort/src/distort.cpp" line="25"/>
         <source>Distort</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Distort)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Vervormen</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Dizzy/src/dizzy.cpp" line="25"/>
         <source>Stoned</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Dizzy)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Stoned</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Equalize/src/equalize.cpp" line="25"/>
         <source>Equalize</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Equalize)</extracomment>
-        <translation type="unfinished">Egaliseren</translation>
+        <translation>Egaliseren</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/src/facedetect.cpp" line="27"/>
         <source>Face Detection</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FaceDetect)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Gezichtsdetectie</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceTrack/src/facetrack.cpp" line="25"/>
         <source>Face Tracking</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FaceTrack)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Gezicht volgen</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FalseColor/src/falsecolor.cpp" line="25"/>
         <source>False Color</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FalseColor)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Valse kleuren</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/src/fire.cpp" line="27"/>
         <source>Fire</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Fire)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Vuur</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FrameOverlap/src/frameoverlap.cpp" line="25"/>
         <source>Kung Fu Master</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FrameOverlap)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Kungfumeester</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/src/freezeframe.cpp" line="27"/>
         <source>Freeze Frame</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FreezeFrame)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Beeld stilzetten</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/src/glitch.cpp" line="25"/>
         <source>Glitch</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Glitch)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Glitch</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Halftone/src/halftone.cpp" line="25"/>
         <source>Dithering</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Halftone)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Dithering</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Hypnotic/src/hypnotic.cpp" line="27"/>
         <source>Hypnotic</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Hypnotic)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Hypnotisch</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Implode/src/implode.cpp" line="25"/>
         <source>Implode</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Implode)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Imploderen</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/src/kaleidoscope.cpp" line="25"/>
         <source>Kaleidoscope</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Kaleidoscope)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Kaleidoscoop</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/src/lensdistortion.cpp" line="25"/>
         <source>Lens Distortion</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/LensDistortion)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Lensvervorming</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Life/src/life.cpp" line="25"/>
         <source>Life Game</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Life)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Levensspel</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LocalStreaming/ffmpeg/src/localstreamingffmpeg.cpp" line="25"/>
         <source>Local video streaming using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (LocalStreaming/Framework/FFmpegLocal)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Lokale videostreaming met FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Matrix/src/matrix.cpp" line="25"/>
         <source>Matrix</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Matrix)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Matrix</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/MatrixTransform/src/matrixtransform.cpp" line="25"/>
         <source>Matrix Transform</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/MatrixTransform)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Matrixtransformatie</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Nervous/src/nervous.cpp" line="25"/>
         <source>Nervous</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Nervous)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Nerveus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/OilPaint/src/oilpaint.cpp" line="25"/>
         <source>Oil Paint</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/OilPaint)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Olieverf</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Otsu/src/otsu.cpp" line="25"/>
         <source>Otsu threshold</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Otsu)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Otsu-drempelwaarde</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Photocopy/src/photocopy.cpp" line="25"/>
         <source>PhotoCopy</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/PhotoCopy)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Fotokopie</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Quark/src/quark.cpp" line="25"/>
         <source>Quark</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Quark)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Quark</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/src/radar.cpp" line="25"/>
         <source>Radar</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Radar)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Radar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radiactive/src/radiactive.cpp" line="27"/>
         <source>Radiactivity</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Radiactive)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Radioactiviteit</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Ripple/src/ripple.cpp" line="27"/>
         <source>Water</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Ripple)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Water</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Saturated/src/saturated.cpp" line="25"/>
         <source>Saturated Colors</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Saturated)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Verzadigde kleuren</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ScanLines/src/scanlines.cpp" line="25"/>
         <source>Scan Lines</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ScanLines)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Scanlijnen</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/src/shagadelic.cpp" line="25"/>
         <source>Psychedelic</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Shagadelic)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Psychedelisch</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Streaming/ffmpeg/src/videostreamingffmpeg.cpp" line="25"/>
         <source>FFmpeg video streaming</source>
         <extracomment>Name of the plugin or video effect (VideoStreaming/Framework/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>FFmpeg-videostreaming</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Swirl/src/swirl.cpp" line="25"/>
         <source>Swirl</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Swirl)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Werveling</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/src/temple.cpp" line="25"/>
         <source>Temple</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Temple)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Temple</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/src/tetromino.cpp" line="25"/>
         <source>Tetromino</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Tetromino)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tetromino</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Warhol/src/warhol.cpp" line="25"/>
         <source>Warhol</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Warhol)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Warhol</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Warp/src/warp.cpp" line="25"/>
         <source>Warp</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Warp)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Vervorming</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/src/wave.cpp" line="25"/>
         <source>Wave</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Wave)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Golf</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AdjustHSL/src/adjusthsl.cpp" line="25"/>
         <source>Adjust HSL</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AdjustHSL)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>HSL aanpassen</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AspectRatio/src/aspectratio.cpp" line="25"/>
         <source>Aspect ratio</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AspectRatio)</extracomment>
-        <translation type="unfinished">Beeldverhouding</translation>
+        <translation>Beeldverhouding</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/alsa/src/plugin.cpp" line="25"/>
@@ -2688,7 +2688,7 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="176"/>
         <source>You are not signed in</source>
-        <translation type="unfinished"></translation>
+        <translation>Je bent niet aangemeld</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="235"/>
@@ -2757,7 +2757,7 @@
         <location filename="../../src/githubdailybuilds.cpp" line="456"/>
         <location filename="../../src/githubdailybuilds.cpp" line="532"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation type="unfinished"></translation>
+        <translation>Je GitHub-sessie is verlopen. Meld je opnieuw aan.</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="465"/>
@@ -3545,7 +3545,7 @@
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="216"/>
         <source>Show advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Geavanceerde opties weergeven</translation>
     </message>
 </context>
 <context>
@@ -3581,7 +3581,7 @@
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="122"/>
         <source>Reset</source>
-        <translation type="unfinished">Standaardwaarden</translation>
+        <translation>Herstellen</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="127"/>
@@ -4053,12 +4053,12 @@
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="115"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>Afbeeldingsbestanden (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="116"/>
         <source>All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Alle bestanden (*)</translation>
     </message>
 </context>
 <context>
@@ -7077,7 +7077,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="130"/>
         <source>Dithering</source>
-        <translation type="unfinished"></translation>
+        <translation>Dithering</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="156"/>
