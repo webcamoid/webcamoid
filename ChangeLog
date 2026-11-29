@@ -1,3 +1,66 @@
+Webcamoid 10.0.0:
+
+- New features:
+  - Reworked the video composition: several video sources (cameras, screens, files, images, text and solid colors) can now be shown at the same time on a common canvas, composed on the GPU by a new OpenGL compositor that replaces the old CPU video mixer.
+  - Added a layout editor to move, resize, rotate and stack the sources on the canvas, with snapping to positions and angles, plus per-source opacity and aspect ratio mode.
+  - Added a Composition panel to set the canvas orientation, resolution and color, the output resolution (independent from the canvas), the frame rate, asynchronous read and the number of output buffers.
+  - Effects can now be applied to each source or to the whole canvas, and the effects chain can be rotated automatically (sequential or random, with a configurable interval).
+  - Added the daily builds update channel for sponsors: sign in with a GitHub account (Device Flow, no client secret needed), automatic detection of newer builds, and a verified download (size and checksum) that is installed or run on each platform after asking for confirmation. Older builds than the running one are never offered.
+  - Sign-in tokens are saved in the system keyring (Credential Manager in Windows, Keychain in macOS when the binary is signed, Secret Service in Linux/BSD) with no third party dependencies.
+  - Added shared encoding settings for recording, streaming and local streaming: generic codec selection with hardware encoders, per-encoder options, MJPEG quality, keyframe interval and audio sampling rate.
+  - Local streaming is now presented as a network camera: an ONVIF (Profile S) server with WS-Discovery, so it can be found by ONVIF clients, plus RTSP (RTP over UDP or TCP), MJPEG, and fragmented MP4 and WebM streams over HTTP, a web page to watch the streams from a browser, configurable ports, optional authentication, URL copying, and instructions to use it as a camera in Windows 10 and 11. The streams keep running with the placeholder image (or noise) and silence when there is no input.
+  - Added the Audio Level Meter, Audio Radial Warp, Cube, Disco Ball, Freeze Frame (still and loop modes), Glitch (with datamosh), Kaleidoscope, Lens Distortion, Radar, Temple and Tetromino effects.
+  - Stream keys, passwords and tokens are now masked in the streaming logs.
+  - Added a text source with styled text (font, colors, outline, shadow, border and background), speech, thought and shout balloons, and text read from a file that is reloaded when it changes.
+  - Added a solid color source with configurable alpha.
+  - Each video source can now have an associated audio input, and the audio dependent effects receive the audio from it or from the audio mix, warning when there is no video source or no audio input.
+  - Added an optional placeholder image for sources without video.
+  - Added video thumbnails to the media gallery (generated one at a time to limit the number of decoders), a confirmation before deleting pictures and the option to open them externally.
+  - Added a language selector and the option to show the current FPS in the title bar.
+  - Plugin names and descriptions can now be translated.
+
+- Changes:
+  - Moved 28 effects (ColorFilter, ColorKey, ColorReplace, ColorTap, ColorTransform, Convolve, DelayGrab, Denoise, Distort, Dizzy, Equalize, FaceDetect, FalseColor, FrameOverlap, Halftone, Implode, Life, MatrixTransform, Nervous, OilPaint, Photocopy, Quark, Ripple, Saturated, ScanLines, Shagadelic, Warp and Wave) from the base plugins to ExtraPlugins, ported to the OpenGL pipeline.
+  - Moved the Edge, Emboss, GrayScale, Invert, Pixelate and Vignette effects from ExtraPlugins to the base plugins, so they are available to everybody.
+  - Removed the Rotate, Opacity and FpsControl effects, replaced by the per-source rotation and opacity and the canvas frame rate.
+  - Ported the base effects (AdjustHSL, AspectRatio, Blur, ChangeHSL, Contrast, Crop, Edge, Emboss, Flip, Gamma, GrayScale, Invert, Normalize, Pixelate, SwapRB, Temperature, Vignette and Zoom) to the OpenGL pipeline.
+  - Changed the Fire effect defaults and added a turbulence option.
+  - Replaced the per-output video and audio format dialogs with the shared encoding settings.
+  - Audio and video packets sent to the outputs now share a single monotonic clock, improving synchronization.
+  - Simplified the virtual camera plugins: the frame conversion is now done by the base class.
+  - Windows binaries are now built with the MSYS2 CLANG64 environment and Mesa.
+
+- Removed:
+  - Removed the DirectShow virtual camera in Windows in favor of the network camera.
+  - Removed the libuvc video capture plugin.
+  - Removed the Android NDK Media source, encoder and muxer plugins.
+  - Removed the QtIFW installer output format and the 32 bits Windows build.
+
+- Bug fixes:
+  - Fixed shader precision and compilation errors in OpenGL ES (Android) in the Aging, Fire and Otsu effects.
+  - Fixed screen capture in Windows when the DXGI output duplication fails, falling back to QScreen::grabWindow().
+  - Fixed the settings entries not being updated when the UI language changes.
+
+- Improvements in the UI and user experience:
+  - Added a button to reset the options of each effect to their default values.
+  - Reduced the CPU/GPU usage of the face tracking effect by limiting how often the face detection runs.
+  - Added support for choosing a different camera when adding a source, falling back to screen capture when no camera is found.
+  - Added a confirmation before closing Webcamoid to run or install a new version, so no recording or streaming is interrupted by accident.
+  - Reduced the startup time by caching the results of the video encoders probing (set WEBCAMOID_NO_CODEC_CACHE to disable it).
+  - Added optional use of FFmpeg's libswscale for the video frame conversion.
+
+- Android:
+  - Added support for installing the updates from the daily builds channel.
+  - Android hardware encoders are now detected using the MediaCodec API.
+
+- Translations support:
+  - Updated the translations and added the English source file for translators.
+
+- Other changes:
+  - Daily build packages now include a .json file with the commit and build date.
+  - The macOS installer waits for Webcamoid to be closed before finishing the installation.
+  - Updated the CI scripts and dependencies.
+
 Webcamoid 9.4.0:
 
 - New features:

@@ -32,8 +32,8 @@ endif ()
 
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-set(VER_MAJ 9)
-set(VER_MIN 4)
+set(VER_MAJ 10)
+set(VER_MIN 0)
 set(VER_PAT 0)
 set(VERSION ${VER_MAJ}.${VER_MIN}.${VER_PAT})
 
