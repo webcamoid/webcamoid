@@ -6742,447 +6742,447 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="406"/>
         <source>Background shadow vertical offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Taustavarju vertikaalne nihe (pikslit)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="415"/>
         <source>Background shadow blur (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Taustavarju hägustamine (pikslit)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="427"/>
         <source>Balloon tail</source>
-        <translation type="unfinished"></translation>
+        <translation>Kõnemulli saba</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="432"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Puudub</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="433"/>
         <source>Pointer (speech)</source>
-        <translation type="unfinished"></translation>
+        <translation>Osuti (kõne)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="434"/>
         <source>Circles (thought)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ringid (mõte)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="442"/>
         <source>Direction (degrees, 90 = down)</source>
-        <translation type="unfinished"></translation>
+        <translation>Suund (kraadides, 90 = alla)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="452"/>
         <source>Length (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Pikkus (pikslit)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="462"/>
         <source>Width (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Laius (pikslit)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="478"/>
         <source>Enable outline</source>
-        <translation type="unfinished"></translation>
+        <translation>Luba kontuur</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="486"/>
         <source>Outline color</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontuuri värv</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="488"/>
         <source>Choose the outline color</source>
-        <translation type="unfinished"></translation>
+        <translation>Vali kontuuri värv</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="498"/>
         <source>Outline width (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontuuri laius (pikslit)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="513"/>
         <source>Enable shadow</source>
-        <translation type="unfinished"></translation>
+        <translation>Luba vari</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="523"/>
         <source>Choose the shadow color</source>
-        <translation type="unfinished"></translation>
+        <translation>Vali varju värv</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="533"/>
         <source>Horizontal offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Horisontaalne nihe (pikslit)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="542"/>
         <source>Vertical offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Vertikaalne nihe (pikslit)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="551"/>
         <source>Blur (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Hägustamine (pikslit)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="562"/>
         <source>Choose the text file</source>
-        <translation type="unfinished"></translation>
+        <translation>Vali tekstifail</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="564"/>
         <source>Text files</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekstifailid</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="565"/>
         <source>All Files</source>
-        <translation type="unfinished">Kõik failid</translation>
+        <translation>Kõik failid</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="83"/>
         <source>Still</source>
-        <translation type="unfinished"></translation>
+        <translation>Liikumatu kaader</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="87"/>
         <source>Loop</source>
-        <translation type="unfinished"></translation>
+        <translation>Kordus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="96"/>
         <source>Loop: while Freeze is off, the last seconds of video are kept in memory. When Freeze is on, they are played back and forth.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kordus: kui külmutamine on välja lülitatud, hoitakse viimaseid videosekundeid mälus. Kui külmutamine on sisse lülitatud, esitatakse neid edasi-tagasi.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="97"/>
         <source>Still: when Freeze is on, the current frame is kept on the output.</source>
-        <translation type="unfinished"></translation>
+        <translation>Liikumatu kaader: kui külmutamine on sisse lülitatud, hoitakse väljundis praegust kaadrit.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="106"/>
         <source>Freeze</source>
-        <translation type="unfinished"></translation>
+        <translation>Külmuta</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="118"/>
         <source>Duration: %1 s</source>
-        <translation type="unfinished"></translation>
+        <translation>Kestus: %1 s</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="138"/>
         <source>Loop maximum height</source>
-        <translation type="unfinished"></translation>
+        <translation>Korduse maksimaalne kõrgus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="167"/>
         <source>The loop is stored at this height or lower and scaled up when played. Estimated memory: %1 MiB (30 FPS, 16:9).</source>
-        <translation type="unfinished"></translation>
+        <translation>Kordus salvestatakse sellel kõrgusel või madalamal ja suurendatakse taasesitamisel. Hinnanguline mälukasutus: %1 MiB (30 FPS, 16:9).</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="30"/>
         <source>Distortion</source>
-        <translation type="unfinished"></translation>
+        <translation>Moonutus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="48"/>
         <source>Edge distortion</source>
-        <translation type="unfinished"></translation>
+        <translation>Servade moonutus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="84"/>
         <source>Horizontal center</source>
-        <translation type="unfinished"></translation>
+        <translation>Horisontaalne keskpunkt</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="102"/>
         <source>Vertical center</source>
-        <translation type="unfinished"></translation>
+        <translation>Vertikaalne keskpunkt</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="33"/>
         <source>Radar color</source>
-        <translation type="unfinished"></translation>
+        <translation>Radari värv</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="35"/>
         <source>Choose the radar color</source>
-        <translation type="unfinished"></translation>
+        <translation>Vali radari värv</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="54"/>
         <source>Glow intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>Helenduse intensiivsus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="72"/>
         <source>Sweep speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Pühkimiskiirus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="90"/>
         <source>Sweep width</source>
-        <translation type="unfinished"></translation>
+        <translation>Pühkimislaius</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="108"/>
         <source>Fade speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Kustumiskiirus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="126"/>
         <source>Keep color</source>
-        <translation type="unfinished"></translation>
+        <translation>Säilita värv</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="134"/>
         <source>Circular radar</source>
-        <translation type="unfinished"></translation>
+        <translation>Ringikujuline radar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="142"/>
         <source>Enable glow</source>
-        <translation type="unfinished"></translation>
+        <translation>Luba helendus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="150"/>
         <source>Enable grid</source>
-        <translation type="unfinished"></translation>
+        <translation>Luba ruudustik</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="158"/>
         <source>Grid opacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Ruudustiku läbipaistmatus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="34"/>
         <source>Glitch rate</source>
-        <translation type="unfinished"></translation>
+        <translation>Glitch'i sagedus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="70"/>
         <source>Block displacement</source>
-        <translation type="unfinished"></translation>
+        <translation>Plokkide nihe</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="88"/>
         <source>RGB split</source>
-        <translation type="unfinished"></translation>
+        <translation>RGB-eraldus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="106"/>
         <source>Line jitter</source>
-        <translation type="unfinished"></translation>
+        <translation>Joone värisemine</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="124"/>
         <source>Corruption</source>
-        <translation type="unfinished"></translation>
+        <translation>Rikutus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="160"/>
         <source>Datamosh</source>
-        <translation type="unfinished"></translation>
+        <translation>Datamosh</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="178"/>
         <source>Datamosh motion</source>
-        <translation type="unfinished"></translation>
+        <translation>Datamosh-liikumine</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="196"/>
         <source>Keyframe interval (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Võtmekaadri intervall (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="62"/>
         <source>Fill time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Täiteaeg (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="80"/>
         <source>Fall time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Langemisaeg (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="98"/>
         <source>Hold time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Hoideaeg (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="116"/>
         <source>Explosion time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Plahvatuse kestus (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="134"/>
         <source>Explosion power</source>
-        <translation type="unfinished"></translation>
+        <translation>Plahvatuse tugevus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="152"/>
         <source>Piece color</source>
-        <translation type="unfinished"></translation>
+        <translation>Tüki värv</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="170"/>
         <source>Border</source>
-        <translation type="unfinished"></translation>
+        <translation>Ääris</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="188"/>
         <source>Smart placement</source>
-        <translation type="unfinished"></translation>
+        <translation>Nutikas paigutus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="34"/>
         <source>Window frame</source>
-        <translation type="unfinished"></translation>
+        <translation>Akna raam</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="42"/>
         <source>Elephants in their own window</source>
-        <translation type="unfinished"></translation>
+        <translation>Elevandid omaette aknas</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="50"/>
         <source>Realistic elephant</source>
-        <translation type="unfinished"></translation>
+        <translation>Realistlik elevant</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="58"/>
         <source>Camera window size</source>
-        <translation type="unfinished"></translation>
+        <translation>Kaameraakna suurus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="76"/>
         <source>Elephants</source>
-        <translation type="unfinished"></translation>
+        <translation>Elevandid</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="94"/>
         <source>Elephant speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Elevandi kiirus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="112"/>
         <source>Elephant size</source>
-        <translation type="unfinished"></translation>
+        <translation>Elevandi suurus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="130"/>
         <source>Dithering</source>
-        <translation type="unfinished"></translation>
+        <translation>Dithering</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="156"/>
         <source>Stretch to the frame</source>
-        <translation type="unfinished"></translation>
+        <translation>Venita kaadrile</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="37"/>
         <source>Graph</source>
-        <translation type="unfinished"></translation>
+        <translation>Graafik</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="44"/>
         <source>Waveform</source>
-        <translation type="unfinished"></translation>
+        <translation>Lainekuju</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="48"/>
         <source>Spectrum</source>
-        <translation type="unfinished"></translation>
+        <translation>Spekter</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="59"/>
         <source>Radius (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Raadius (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="78"/>
         <source>Amplitude (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Amplituud (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="97"/>
         <source>Rotation (°)</source>
-        <translation type="unfinished"></translation>
+        <translation>Pööramine (°)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="116"/>
         <source>Symmetric</source>
-        <translation type="unfinished"></translation>
+        <translation>Sümmeetriline</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="127"/>
         <source>Gain (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Võimendus (dB)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="29"/>
         <source>Horizontal position (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Horisontaalne asukoht (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="48"/>
         <source>Vertical position (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Vertikaalne asukoht (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="67"/>
         <source>Ball size (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Palli suurus (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="86"/>
         <source>Mirror rows</source>
-        <translation type="unfinished"></translation>
+        <translation>Peegliread</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="105"/>
         <source>Spin speed (°/s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Pöörlemiskiirus (°/s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="124"/>
         <source>Lights</source>
-        <translation type="unfinished"></translation>
+        <translation>Tuled</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="143"/>
         <source>Light intensity (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Valguse intensiivsus (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="162"/>
         <source>Light spot size (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Valguspunkti suurus (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="181"/>
         <source>Strobe (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Stroboskoop (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="200"/>
         <source>Room darkness (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ruumi pimedus (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="219"/>
         <source>Video in the mirrors (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Video peeglites (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="238"/>
         <source>Sensitivity (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tundlikkus (dB)</translation>
     </message>
 </context>
 </TS>
