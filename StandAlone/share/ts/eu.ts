@@ -150,12 +150,12 @@
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="28"/>
         <source>Audio Encoder Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Audio-kodetzailearen aukerak</translation>
     </message>
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="205"/>
         <source>Show advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Erakutsi aukera aurreratuak</translation>
     </message>
 </context>
 <context>
@@ -405,19 +405,19 @@
         <location filename="../qml/ColorSchemeAddEdit.qml" line="639"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="919"/>
         <source>Ok</source>
-        <translation type="unfinished"></translation>
+        <translation>Ados</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="647"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="927"/>
         <source>Warning</source>
-        <translation type="unfinished"></translation>
+        <translation>Abisua</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="655"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="935"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>Errorea</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="680"/>
@@ -464,7 +464,7 @@
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="688"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Egoera</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="704"/>
@@ -730,33 +730,33 @@
     <message>
         <location filename="../qml/CompositionConfig.qml" line="28"/>
         <source>Composition</source>
-        <translation type="unfinished"></translation>
+        <translation>Konposizioa</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="29"/>
         <source>Configure the canvas, the output resolution, and the frame rate.</source>
-        <translation type="unfinished"></translation>
+        <translation>Konfiguratu oihala, irteerako bereizmena eta fotograma-abiadura.</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="130"/>
         <source>Orientation</source>
-        <translation type="unfinished"></translation>
+        <translation>Orientazioa</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="131"/>
         <source>Landscape</source>
-        <translation type="unfinished"></translation>
+        <translation>Horizontala</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="131"/>
         <source>Portrait</source>
-        <translation type="unfinished"></translation>
+        <translation>Bertikala</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="158"/>
         <location filename="../qml/CompositionConfig.qml" line="177"/>
         <source>Canvas resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>Oihalaren bereizmena</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="215"/>
@@ -766,33 +766,33 @@
     <message>
         <location filename="../qml/CompositionConfig.qml" line="264"/>
         <source>%1×%2 @ %3 FPS</source>
-        <translation type="unfinished"></translation>
+        <translation>%1×%2 @ %3 FPS</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="231"/>
         <location filename="../qml/CompositionConfig.qml" line="250"/>
         <source>Output resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>Irteerako bereizmena</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="219"/>
         <source>%1×%2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1×%2</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="270"/>
         <source>same as the canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>oihalaren berdina</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="277"/>
         <source>Canvas color</source>
-        <translation type="unfinished"></translation>
+        <translation>Oihalaren kolorea</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="279"/>
         <source>Choose the canvas color</source>
-        <translation type="unfinished"></translation>
+        <translation>Aukeratu oihalaren kolorea</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="293"/>
@@ -802,7 +802,7 @@
     <message>
         <location filename="../qml/CompositionConfig.qml" line="306"/>
         <source>Canvas size</source>
-        <translation type="unfinished"></translation>
+        <translation>Oihalaren tamaina</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="324"/>
@@ -822,17 +822,17 @@
     <message>
         <location filename="../qml/CompositionConfig.qml" line="406"/>
         <source>Canvas output buffers</source>
-        <translation type="unfinished"></translation>
+        <translation>Oihalaren irteerako buffer-ak</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="417"/>
         <source>Enable asynchronous read</source>
-        <translation type="unfinished"></translation>
+        <translation>Gaitu irakurketa asinkronoa</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="433"/>
         <source>Output buffers</source>
-        <translation type="unfinished"></translation>
+        <translation>Irteerako buffer-ak</translation>
     </message>
 </context>
 <context>
