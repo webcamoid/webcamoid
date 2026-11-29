@@ -3403,12 +3403,12 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="121"/>
         <source>%1% of %2</source>
-        <translation>May bagong daily build (commit %1). I-download ito ngayon?</translation>
+        <translation>%1% ng %2</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="178"/>
         <source>A new daily build is available (commit %1). Download it now?</source>
-        <translation>Dina-download at bine-verify ang bagong build. Maaari mo pa ring gamitin ang Webcamoid habang ginagawa ito.</translation>
+        <translation>May bagong daily build (commit %1). I-download ito ngayon?</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="180"/>
@@ -6887,302 +6887,302 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="30"/>
         <source>Distortion</source>
-        <translation type="unfinished"></translation>
+        <translation>Pagbaluktot</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="48"/>
         <source>Edge distortion</source>
-        <translation type="unfinished"></translation>
+        <translation>Pagbaluktot sa gilid</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="84"/>
         <source>Horizontal center</source>
-        <translation type="unfinished"></translation>
+        <translation>Pahalang na gitna</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="102"/>
         <source>Vertical center</source>
-        <translation type="unfinished"></translation>
+        <translation>Patayong gitna</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="33"/>
         <source>Radar color</source>
-        <translation type="unfinished"></translation>
+        <translation>Kulay ng radar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="35"/>
         <source>Choose the radar color</source>
-        <translation type="unfinished"></translation>
+        <translation>Pumili ng kulay ng radar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="54"/>
         <source>Glow intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>Tindi ng glow</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="72"/>
         <source>Sweep speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Bilis ng sweep</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="90"/>
         <source>Sweep width</source>
-        <translation type="unfinished"></translation>
+        <translation>Lapad ng sweep</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="108"/>
         <source>Fade speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Bilis ng fade</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="126"/>
         <source>Keep color</source>
-        <translation type="unfinished"></translation>
+        <translation>Panatilihin ang kulay</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="134"/>
         <source>Circular radar</source>
-        <translation type="unfinished"></translation>
+        <translation>Pabilog na radar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="142"/>
         <source>Enable glow</source>
-        <translation type="unfinished"></translation>
+        <translation>Paganahin ang glow</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="150"/>
         <source>Enable grid</source>
-        <translation type="unfinished"></translation>
+        <translation>Paganahin ang grid</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="158"/>
         <source>Grid opacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Opacity ng grid</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="34"/>
         <source>Glitch rate</source>
-        <translation type="unfinished"></translation>
+        <translation>Dalas ng glitch</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="70"/>
         <source>Block displacement</source>
-        <translation type="unfinished"></translation>
+        <translation>Paglipat ng block</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="88"/>
         <source>RGB split</source>
-        <translation type="unfinished"></translation>
+        <translation>Paghihiwalay ng RGB</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="106"/>
         <source>Line jitter</source>
-        <translation type="unfinished"></translation>
+        <translation>Panginginig ng linya</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="124"/>
         <source>Corruption</source>
-        <translation type="unfinished"></translation>
+        <translation>Pagkasira</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="160"/>
         <source>Datamosh</source>
-        <translation type="unfinished"></translation>
+        <translation>Datamosh</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="178"/>
         <source>Datamosh motion</source>
-        <translation type="unfinished"></translation>
+        <translation>Galaw ng datamosh</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="196"/>
         <source>Keyframe interval (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Agwat ng keyframe (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="62"/>
         <source>Fill time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Oras ng pagpuno (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="80"/>
         <source>Fall time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Oras ng pagbagsak (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="98"/>
         <source>Hold time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Oras ng pagpapanatili (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="116"/>
         <source>Explosion time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Oras ng pagsabog (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="134"/>
         <source>Explosion power</source>
-        <translation type="unfinished"></translation>
+        <translation>Lakas ng pagsabog</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="152"/>
         <source>Piece color</source>
-        <translation type="unfinished"></translation>
+        <translation>Kulay ng piraso</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="170"/>
         <source>Border</source>
-        <translation type="unfinished"></translation>
+        <translation>Border</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="188"/>
         <source>Smart placement</source>
-        <translation type="unfinished"></translation>
+        <translation>Matalinong paglalagay</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="34"/>
         <source>Window frame</source>
-        <translation type="unfinished"></translation>
+        <translation>Frame ng window</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="42"/>
         <source>Elephants in their own window</source>
-        <translation type="unfinished"></translation>
+        <translation>Mga elepante sa sarili nilang window</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="50"/>
         <source>Realistic elephant</source>
-        <translation type="unfinished"></translation>
+        <translation>Makatotohanang elepante</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="58"/>
         <source>Camera window size</source>
-        <translation type="unfinished"></translation>
+        <translation>Laki ng window ng camera</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="76"/>
         <source>Elephants</source>
-        <translation type="unfinished"></translation>
+        <translation>Mga elepante</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="94"/>
         <source>Elephant speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Bilis ng elepante</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="112"/>
         <source>Elephant size</source>
-        <translation type="unfinished"></translation>
+        <translation>Laki ng elepante</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="130"/>
         <source>Dithering</source>
-        <translation type="unfinished"></translation>
+        <translation>Dithering</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="156"/>
         <source>Stretch to the frame</source>
-        <translation type="unfinished"></translation>
+        <translation>I-stretch upang umangkop sa frame</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="37"/>
         <source>Graph</source>
-        <translation type="unfinished"></translation>
+        <translation>Graph</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="44"/>
         <source>Waveform</source>
-        <translation type="unfinished"></translation>
+        <translation>Waveform</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="48"/>
         <source>Spectrum</source>
-        <translation type="unfinished"></translation>
+        <translation>Spectrum</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="59"/>
         <source>Radius (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Radius (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="78"/>
         <source>Amplitude (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Amplitude (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="97"/>
         <source>Rotation (°)</source>
-        <translation type="unfinished"></translation>
+        <translation>Pag-ikot (°)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="116"/>
         <source>Symmetric</source>
-        <translation type="unfinished"></translation>
+        <translation>Simetriko</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="127"/>
         <source>Gain (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Gain (dB)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="29"/>
         <source>Horizontal position (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Pahalang na posisyon (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="48"/>
         <source>Vertical position (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Patayong posisyon (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="67"/>
         <source>Ball size (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Laki ng bola (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="86"/>
         <source>Mirror rows</source>
-        <translation type="unfinished"></translation>
+        <translation>Mga hilera ng salamin</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="105"/>
         <source>Spin speed (°/s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Bilis ng pag-ikot (°/s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="124"/>
         <source>Lights</source>
-        <translation type="unfinished"></translation>
+        <translation>Mga ilaw</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="143"/>
         <source>Light intensity (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tindi ng ilaw (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="162"/>
         <source>Light spot size (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Laki ng spot ng ilaw (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="181"/>
         <source>Strobe (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Strobe (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="200"/>
         <source>Room darkness (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Dilím ng silid (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="219"/>
         <source>Video in the mirrors (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Video sa mga salamin (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="238"/>
         <source>Sensitivity (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Sensitivity (dB)</translation>
     </message>
 </context>
 </TS>
