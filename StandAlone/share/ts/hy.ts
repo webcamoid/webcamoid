@@ -3214,7 +3214,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation>Ամենավերջին մշակման հավաքածուները՝ ամեն օր թարմացվող։ Դեռ հովանավոր չե՞ք։ Բացելու համար <a href="sponsor">դարձեք հովանավոր</a>։</translation>
+        <translation>Ամենավերջին մշակման հավաքածուները՝ ամեն օր թարմացվող։ Դեռ հովանավոր չե՞ք։ Բացելու համար &lt;a href="sponsor"&gt;դարձեք հովանավոր&lt;/a&gt;։</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
@@ -3270,7 +3270,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="405"/>
         <source>Signed in as &lt;b&gt;%1&lt;/b&gt;</source>
-        <translation>Մուտք եք գործել որպես <b>%1</b></translation>
+        <translation>Մուտք եք գործել որպես &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="412"/>
@@ -3285,7 +3285,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation>Համոզվեք, որ հովանավորում եք նախագիծը և ընդունել եք մասնավոր պահոց մուտք գործելու հրավերը։ <a href="sponsor">Դարձեք հովանավոր</a></translation>
+        <translation>Համոզվեք, որ հովանավորում եք նախագիծը և ընդունել եք մասնավոր պահոց մուտք գործելու հրավերը։ &lt;a href="sponsor"&gt;Դարձեք հովանավոր&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>
@@ -3360,7 +3360,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="599"/>
         <source>&lt;b&gt;Last checked&lt;/b&gt;: %1</source>
-        <translation><b>Վերջին ստուգումը</b>՝ %1</translation>
+        <translation>&lt;b&gt;Վերջին ստուգումը&lt;/b&gt;՝ %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="605"/>
@@ -3563,7 +3563,7 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation>Այս տեսանյութի աղբյուրը կապված չէ ձայնային մուտքի հետ։ Էֆեկտն օգտագործելու համար կապակցեք <a href="source">աղբյուրը</a> ձայնային մուտքի հետ։</translation>
+        <translation>Այս տեսանյութի աղբյուրը կապված չէ ձայնային մուտքի հետ։ Էֆեկտն օգտագործելու համար կապակցեք &lt;a href="source"&gt;աղբյուրը&lt;/a&gt; ձայնային մուտքի հետ։</translation>
     </message>
 </context>
 <context>
@@ -4244,17 +4244,17 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="60"/>
         <source>&lt;b&gt;Windows 11&lt;/b&gt;: Go to Settings &gt; Bluetooth &amp; devices &gt; Cameras. It will start searching for the local network cameras, select Search for cameras, then select Webcamoid&apos;s network camera.</source>
-        <translation><b>Windows 11</b>․ անցեք Կարգավորումներ > Bluetooth և սարքեր > Տեսախցիկներ։ Կսկսվի տեղական ցանցի տեսախցիկների որոնումը։ Ընտրեք Տեսախցիկների որոնում, ապա՝ Webcamoid-ի ցանցային տեսախցիկը։</translation>
+        <translation>&lt;b&gt;Windows 11&lt;/b&gt;․ անցեք Կարգավորումներ > Bluetooth և սարքեր > Տեսախցիկներ։ Կսկսվի տեղական ցանցի տեսախցիկների որոնումը։ Ընտրեք Տեսախցիկների որոնում, ապա՝ Webcamoid-ի ցանցային տեսախցիկը։</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="66"/>
         <source>&lt;b&gt;Windows 10&lt;/b&gt;: Go to Settings &gt; Devices &gt; Bluetooth &amp; other devices. Select Add Bluetooth or other device. In the Add a device popup, select Everything else. Wait for discovery to complete, then select Webcamoid&apos;s network camera.</source>
-        <translation><b>Windows 10</b>․ անցեք Կարգավորումներ > Սարքեր > Bluetooth և այլ սարքեր։ Ընտրեք Ավելացնել Bluetooth կամ այլ սարք։ Բացված պատուհանում ընտրեք Այլ ամեն ինչ։ Սպասեք որոնման ավարտին, ապա ընտրեք Webcamoid-ի ցանցային տեսախցիկը։</translation>
+        <translation>&lt;b&gt;Windows 10&lt;/b&gt;․ անցեք Կարգավորումներ > Սարքեր > Bluetooth և այլ սարքեր։ Ընտրեք Ավելացնել Bluetooth կամ այլ սարք։ Բացված պատուհանում ընտրեք Այլ ամեն ինչ։ Սպասեք որոնման ավարտին, ապա ընտրեք Webcamoid-ի ցանցային տեսախցիկը։</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation>Լրացուցիչ տեղեկությունների համար կարդացեք <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras">Microsoft-ի ցանցային տեսախցիկների փաստաթղթերը</a></translation>
+        <translation>Լրացուցիչ տեղեկությունների համար կարդացեք &lt;a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras"&gt;Microsoft-ի ցանցային տեսախցիկների փաստաթղթերը&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -6306,17 +6306,17 @@
     <message>
         <location filename="../qml/main.qml" line="183"/>
         <source>Creating &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation>Ստեղծվում է <b>%1</b> վիրտուալ տեսախցիկը</translation>
+        <translation>Ստեղծվում է &lt;b&gt;%1&lt;/b&gt; վիրտուալ տեսախցիկը</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="193"/>
         <source>Editing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation>Խմբագրվում է <b>%1</b> վիրտուալ տեսախցիկը</translation>
+        <translation>Խմբագրվում է &lt;b&gt;%1&lt;/b&gt; վիրտուալ տեսախցիկը</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="203"/>
         <source>Removing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation>Հեռացվում է <b>%1</b> վիրտուալ տեսախցիկը</translation>
+        <translation>Հեռացվում է &lt;b&gt;%1&lt;/b&gt; վիրտուալ տեսախցիկը</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="386"/>
