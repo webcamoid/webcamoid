@@ -150,12 +150,12 @@
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="28"/>
         <source>Audio Encoder Options</source>
-        <translation type="unfinished"></translation>
+        <translation>অডিঅ' এনক'ডাৰৰ বিকল্পসমূহ</translation>
     </message>
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="205"/>
         <source>Show advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>উন্নত বিকল্পসমূহ দেখুৱাওক</translation>
     </message>
 </context>
 <context>
@@ -405,19 +405,19 @@
         <location filename="../qml/ColorSchemeAddEdit.qml" line="639"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="919"/>
         <source>Ok</source>
-        <translation type="unfinished"></translation>
+        <translation>ঠিক আছে</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="647"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="927"/>
         <source>Warning</source>
-        <translation type="unfinished"></translation>
+        <translation>সতৰ্কবাণী</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="655"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="935"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>ত্ৰুটি</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="680"/>
@@ -464,7 +464,7 @@
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="688"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>অৱস্থা</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="704"/>
@@ -730,109 +730,109 @@
     <message>
         <location filename="../qml/CompositionConfig.qml" line="28"/>
         <source>Composition</source>
-        <translation type="unfinished"></translation>
+        <translation>সংযোজন</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="29"/>
         <source>Configure the canvas, the output resolution, and the frame rate.</source>
-        <translation type="unfinished"></translation>
+        <translation>কেনভাছ, আউটপুটৰ ৰিজ'লিউচন আৰু ফ্ৰেমৰেট বিন্যাস কৰক।</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="130"/>
         <source>Orientation</source>
-        <translation type="unfinished"></translation>
+        <translation>দিশ</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="131"/>
         <source>Landscape</source>
-        <translation type="unfinished"></translation>
+        <translation>আনুভূমিক</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="131"/>
         <source>Portrait</source>
-        <translation type="unfinished"></translation>
+        <translation>উলম্ব</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="158"/>
         <location filename="../qml/CompositionConfig.qml" line="177"/>
         <source>Canvas resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>কেনভাছৰ ৰিজ'লিউচন</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="215"/>
         <source>Custom</source>
-        <translation type="unfinished">কাষ্টম</translation>
+        <translation>নিজা</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="264"/>
         <source>%1×%2 @ %3 FPS</source>
-        <translation type="unfinished"></translation>
+        <translation>%1×%2 @ %3 FPS</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="231"/>
         <location filename="../qml/CompositionConfig.qml" line="250"/>
         <source>Output resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>আউটপুটৰ ৰিজ'লিউচন</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="219"/>
         <source>%1×%2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1×%2</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="270"/>
         <source>same as the canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>কেনভাছৰ সৈতে একে</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="277"/>
         <source>Canvas color</source>
-        <translation type="unfinished"></translation>
+        <translation>কেনভাছৰ ৰং</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="279"/>
         <source>Choose the canvas color</source>
-        <translation type="unfinished"></translation>
+        <translation>কেনভাছৰ ৰং বাছনি কৰক</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="293"/>
         <source>Advanced settings</source>
-        <translation type="unfinished">উন্নত ছেটিংছ</translation>
+        <translation>উন্নত ছেটিংসমূহ</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="306"/>
         <source>Canvas size</source>
-        <translation type="unfinished"></translation>
+        <translation>কেনভাছৰ আকাৰ</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="324"/>
         <source>Width</source>
-        <translation type="unfinished">প্ৰস্থ</translation>
+        <translation>প্ৰস্থ</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="353"/>
         <source>Height</source>
-        <translation type="unfinished">উচ্চতা</translation>
+        <translation>উচ্চতা</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="382"/>
         <source>Frame rate</source>
-        <translation type="unfinished">ফ্ৰেমৰ হাৰ</translation>
+        <translation>ফ্ৰেমৰেট</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="406"/>
         <source>Canvas output buffers</source>
-        <translation type="unfinished"></translation>
+        <translation>কেনভাছৰ আউটপুট বাফাৰসমূহ</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="417"/>
         <source>Enable asynchronous read</source>
-        <translation type="unfinished"></translation>
+        <translation>এছিংক্ৰ'নাছ ৰিড সক্ৰিয় কৰক</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="433"/>
         <source>Output buffers</source>
-        <translation type="unfinished"></translation>
+        <translation>আউটপুট বাফাৰসমূহ</translation>
     </message>
 </context>
 <context>
@@ -859,32 +859,32 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="30"/>
         <source>Install the new version?</source>
-        <translation type="unfinished"></translation>
+        <translation>নতুন সংস্কৰণটো ইনষ্টল কৰিবনে?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="31"/>
         <source>Run the new version?</source>
-        <translation type="unfinished"></translation>
+        <translation>নতুন সংস্কৰণটো চলাবনে?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="54"/>
         <source>Android will ask you to confirm the installation, and Webcamoid will close when it starts. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Android-এ ইনষ্টলেচন নিশ্চিত কৰিবলৈ ক'ব, আৰু আৰম্ভ হ'লে Webcamoid বন্ধ হ'ব। যদি আপুনি ষ্ট্ৰীমিং, ৰেকৰ্ডিং বা আন কোনো গুৰুত্বপূৰ্ণ কাম কৰি আছে, প্ৰথমে সেয়া শেষ কৰক।&lt;br /&gt;&lt;br /&gt;এতিয়াই নতুন সংস্কৰণটো ইনষ্টল কৰিবনে?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="56"/>
         <source>Webcamoid will close and the installer will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Webcamoid বন্ধ হ'ব আৰু ইনষ্টলাৰ আৰম্ভ হ'ব। যদি আপুনি ষ্ট্ৰীমিং, ৰেকৰ্ডিং বা আন কোনো গুৰুত্বপূৰ্ণ কাম কৰি আছে, প্ৰথমে সেয়া শেষ কৰক।&lt;br /&gt;&lt;br /&gt;এতিয়াই নতুন সংস্কৰণটো ইনষ্টল কৰিবনে?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="58"/>
         <source>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</source>
-        <translation type="unfinished"></translation>
+        <translation>আপোনাৰ Mac-ত নতুন সংস্কৰণটো কম্পাইল আৰু ইনষ্টল কৰিবলৈ এটা Terminal উইণ্ড' খোল খাব। ইয়াৰ বাবে বহু সময় লাগিব পাৰে আৰু প্ৰশাসকৰ পাছৱৰ্ড বিচাৰিব পাৰে। এই সময়ছোৱাত আপুনি Webcamoid ব্যৱহাৰ কৰি থাকিব পাৰিব: কম্পাইল শেষ হ'লে ইনষ্টলাৰে ইনষ্টলেচন সম্পূৰ্ণ কৰিবলৈ Webcamoid বন্ধ কৰিবলৈ ক'ব।&lt;br /&gt;&lt;br /&gt;এতিয়াই আৰম্ভ কৰিবনে?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="60"/>
         <source>Webcamoid will close and the new version will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to run the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Webcamoid বন্ধ হ'ব আৰু নতুন সংস্কৰণটো আৰম্ভ হ'ব। যদি আপুনি ষ্ট্ৰীমিং, ৰেকৰ্ডিং বা আন কোনো গুৰুত্বপূৰ্ণ কাম কৰি আছে, প্ৰথমে সেয়া শেষ কৰক।&lt;br /&gt;&lt;br /&gt;এতিয়াই নতুন সংস্কৰণটো চলাবনে?</translation>
     </message>
 </context>
 <context>
@@ -893,7 +893,7 @@
         <location filename="../../src/dailybuilds.cpp" line="374"/>
         <location filename="../../src/dailybuilds.cpp" line="543"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation type="unfinished"></translation>
+        <translation>আপোনাৰ GitHub ছেছনৰ ম্যাদ উকলিল, অনুগ্ৰহ কৰি পুনৰ ছাইন ইন কৰক</translation>
     </message>
 </context>
 <context>
@@ -1003,89 +1003,89 @@
     <message>
         <location filename="../qml/EncodingConfig.qml" line="29"/>
         <source>Encoding</source>
-        <translation type="unfinished"></translation>
+        <translation>এনক'ডিং</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="30"/>
         <source>Configure the video and audio encoding shared by recording and streaming.</source>
-        <translation type="unfinished"></translation>
+        <translation>ৰেকৰ্ডিং আৰু ষ্ট্ৰীমিঙত ব্যৱহৃত ভিডিঅ' আৰু অডিঅ' এনক'ডিং বিন্যাস কৰক।</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="49"/>
         <source>%1 (hardware)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (হাৰ্ডৱেৰ)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="106"/>
         <source>Video</source>
-        <translation type="unfinished">ভিডিঅ&apos;</translation>
+        <translation>ভিডিঅ'</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="124"/>
         <source>Video bitrate (kbps)</source>
-        <translation type="unfinished">ভিডিঅ&apos; বিটৰেট (kbps)</translation>
+        <translation>ভিডিঅ' বিটৰেট (kbps)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="141"/>
         <source>Keyframes interval (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>কীফ্ৰেমৰ ব্যৱধান (ms)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="159"/>
         <source>Advanced video options</source>
-        <translation type="unfinished"></translation>
+        <translation>উন্নত ভিডিঅ' বিকল্পসমূহ</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="171"/>
         <source>Video codec associations</source>
-        <translation type="unfinished"></translation>
+        <translation>ভিডিঅ' ক'ডেকৰ সংযোগসমূহ</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="221"/>
         <location filename="../qml/EncodingConfig.qml" line="394"/>
         <source>Configure the encoder</source>
-        <translation type="unfinished"></translation>
+        <translation>এনক'ডাৰ বিন্যাস কৰক</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="229"/>
         <location filename="../qml/EncodingConfig.qml" line="402"/>
         <source>Configure the %1 encoder</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 এনক'ডাৰ বিন্যাস কৰক</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="243"/>
         <source>MJPEG quality: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>MJPEG-ৰ গুণমান: %1</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="265"/>
         <source>MJPEG quality</source>
-        <translation type="unfinished"></translation>
+        <translation>MJPEG-ৰ গুণমান</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="279"/>
         <source>Audio</source>
-        <translation type="unfinished">অডিঅ&apos;</translation>
+        <translation>অডিঅ'</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="297"/>
         <source>Audio bitrate (kbps)</source>
-        <translation type="unfinished">অডিঅ&apos; বিটৰেট (kbps)</translation>
+        <translation>অডিঅ' বিটৰেট (kbps)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="314"/>
         <source>Audio sampling rate (Hz)</source>
-        <translation type="unfinished"></translation>
+        <translation>অডিঅ' ছেম্পলিং ৰেট (Hz)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="332"/>
         <source>Advanced audio options</source>
-        <translation type="unfinished"></translation>
+        <translation>উন্নত অডিঅ' বিকল্পসমূহ</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="344"/>
         <source>Audio codec associations</source>
-        <translation type="unfinished"></translation>
+        <translation>অডিঅ' ক'ডেকৰ সংযোগসমূহ</translation>
     </message>
 </context>
 <context>
@@ -1093,12 +1093,12 @@
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="31"/>
         <source>Camera not found</source>
-        <translation type="unfinished"></translation>
+        <translation>কেমেৰা পোৱা নগ'ল</translation>
     </message>
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="41"/>
         <source>It was not found any connected camera.&lt;br/&gt;Fallingback to the screen capture.</source>
-        <translation type="unfinished"></translation>
+        <translation>কোনো সংযুক্ত কেমেৰা পোৱা নগ'ল।&lt;br/&gt;স্ক্ৰীণ কেপচাৰ ব্যৱহাৰ কৰা হ'ব।</translation>
     </message>
 </context>
 <context>
@@ -1131,17 +1131,17 @@
     <message>
         <location filename="../qml/GeneralConfig.qml" line="110"/>
         <source>Show current FPS in title bar</source>
-        <translation type="unfinished"></translation>
+        <translation>শিৰোনাম বাৰত বৰ্তমান FPS দেখুৱাওক</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="123"/>
         <source>Language</source>
-        <translation type="unfinished"></translation>
+        <translation>ভাষা</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="140"/>
         <source>System default</source>
-        <translation type="unfinished"></translation>
+        <translation>চিস্টেমৰ ডিফ'ল্ট</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="182"/>
@@ -1184,12 +1184,12 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="107"/>
         <source>Cannot write %1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 লিখিব নোৱাৰি: %2</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="137"/>
         <source>Download canceled</source>
-        <translation type="unfinished"></translation>
+        <translation>ডাউনল'ড বাতিল কৰা হ'ল</translation>
     </message>
 </context>
 <context>
@@ -1197,12 +1197,12 @@
     <message>
         <location filename="../../src/githubauth.cpp" line="188"/>
         <source>Missing GitHub client ID</source>
-        <translation type="unfinished"></translation>
+        <translation>GitHub ক্লায়েণ্ট ID অনুপস্থিত</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="220"/>
         <source>No valid refresh token</source>
-        <translation type="unfinished"></translation>
+        <translation>কোনো বৈধ refresh token নাই</translation>
     </message>
 </context>
 <context>
@@ -1210,12 +1210,12 @@
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="263"/>
         <source>Daily builds are not available for this platform</source>
-        <translation type="unfinished"></translation>
+        <translation>এই প্লেটফৰ্মৰ বাবে দৈনিক বিল্ড উপলব্ধ নহয়</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="273"/>
         <source>You are not signed in</source>
-        <translation type="unfinished"></translation>
+        <translation>আপুনি ছাইন ইন কৰা নাই</translation>
     </message>
 </context>
 <context>
@@ -1303,22 +1303,22 @@
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="95"/>
         <source>Source %1</source>
-        <translation type="unfinished"></translation>
+        <translation>উৎস %1</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="235"/>
         <source>Source</source>
-        <translation type="unfinished"></translation>
+        <translation>উৎস</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="265"/>
         <source>Reset</source>
-        <translation type="unfinished">ৰিচেট কৰক</translation>
+        <translation>পুনৰ ছেট কৰক</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="280"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>বন্ধ কৰক</translation>
     </message>
 </context>
 <context>
@@ -1358,22 +1358,22 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="32"/>
         <source>Network camera advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>নেটৱৰ্ক কেমেৰাৰ উন্নত বিকল্পসমূহ</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="67"/>
         <source>Placeholder</source>
-        <translation type="unfinished"></translation>
+        <translation>স্থানধাৰক</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="76"/>
         <source>Image shown while there is no video. If it is empty, random noise is shown. The audio is silence.</source>
-        <translation type="unfinished"></translation>
+        <translation>ভিডিঅ' নথকা সময়ত দেখুওৱা ছবি। খালী থাকিলে যাদৃচ্ছিক নয়েজ দেখুওৱা হয়। অডিঅ' নীৰৱ থাকে।</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="91"/>
         <source>Image file</source>
-        <translation type="unfinished"></translation>
+        <translation>ছবিৰ ফাইল</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="94"/>
