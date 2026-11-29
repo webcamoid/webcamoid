@@ -869,22 +869,22 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="54"/>
         <source>Android will ask you to confirm the installation, and Webcamoid will close when it starts. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation>Android will ask you to confirm the installation, and Webcamoid will close when it starts. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</translation>
+        <translation>Android  ask you  ырастоо  орнотуу, жана Webcamoid  жабуу when it starts. If you болуп саналат агым берүү, жаздыруу же doing something маанилүү, аяктоо it first.&lt;br /&gt;&lt;br /&gt;Do you want  орнотуу  жаңы версия now?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="56"/>
         <source>Webcamoid will close and the installer will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation>Webcamoid will close and the installer will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</translation>
+        <translation>Webcamoid  жабуу жана  орноткуч  start. If you болуп саналат агым берүү, жаздыруу же doing something маанилүү, аяктоо it first.&lt;br /&gt;&lt;br /&gt;Do you want  орнотуу  жаңы версия now?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="58"/>
         <source>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</source>
-        <translation>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</translation>
+        <translation>A Terminal терезе  ачуу  compile жана орнотуу  жаңы версия үстүндө your Mac. This мүмкүн take  long убакыт жана may ask үчүн your administrator password. You мүмкүн сактоо аркылуу Webcamoid бул учурда: when  компиляция аяктайт,  орноткуч  ask you  жабуу it  аяктоо  installation.&lt;br /&gt;&lt;br /&gt;Do you want  баштоо now?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="60"/>
         <source>Webcamoid will close and the new version will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to run the new version now?</source>
-        <translation>Webcamoid will close and the new version will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to run the new version now?</translation>
+        <translation>Webcamoid  жабуу жана  жаңы версия  start. If you болуп саналат агым берүү, жаздыруу же doing something маанилүү, аяктоо it first.&lt;br /&gt;&lt;br /&gt;Do you want  иштетүү  жаңы версия now?</translation>
     </message>
 </context>
 <context>
@@ -893,7 +893,7 @@
         <location filename="../../src/dailybuilds.cpp" line="374"/>
         <location filename="../../src/dailybuilds.cpp" line="543"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation>Your GitHub session expired, please sign in again</translation>
+        <translation>Your GitHub сеанс мөөнөтү бүттү, please sign ичинде кайра</translation>
     </message>
 </context>
 <context>
@@ -1008,7 +1008,7 @@
     <message>
         <location filename="../qml/EncodingConfig.qml" line="30"/>
         <source>Configure the video and audio encoding shared by recording and streaming.</source>
-        <translation>Configure the video and audio encoding shared by recording and streaming.</translation>
+        <translation>Configure  видео жана аудио encoding shared аркылуу жаздыруу жана streaming.</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="49"/>
@@ -1028,39 +1028,39 @@
     <message>
         <location filename="../qml/EncodingConfig.qml" line="141"/>
         <source>Keyframes interval (ms)</source>
-        <translation>Keyframes interval (ms)</translation>
+        <translation>Keyframes аралык (ms)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="159"/>
         <source>Advanced video options</source>
-        <translation>Advanced video options</translation>
+        <translation>Advanced видео параметрлер</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="171"/>
         <source>Video codec associations</source>
-        <translation>Video codec associations</translation>
+        <translation>Video кодек associations</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="221"/>
         <location filename="../qml/EncodingConfig.qml" line="394"/>
         <source>Configure the encoder</source>
-        <translation>Configure the encoder</translation>
+        <translation>Configure  коддогуч</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="229"/>
         <location filename="../qml/EncodingConfig.qml" line="402"/>
         <source>Configure the %1 encoder</source>
-        <translation>Configure the %1 encoder</translation>
+        <translation>Configure  %1 коддогуч</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="243"/>
         <source>MJPEG quality: %1</source>
-        <translation>MJPEG quality: %1</translation>
+        <translation>MJPEG сапат: %1</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="265"/>
         <source>MJPEG quality</source>
-        <translation>MJPEG quality</translation>
+        <translation>MJPEG сапат</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="279"/>
@@ -1075,17 +1075,17 @@
     <message>
         <location filename="../qml/EncodingConfig.qml" line="314"/>
         <source>Audio sampling rate (Hz)</source>
-        <translation>Audio sampling rate (Hz)</translation>
+        <translation>Audio sampling ылдамдык (Hz)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="332"/>
         <source>Advanced audio options</source>
-        <translation>Advanced audio options</translation>
+        <translation>Advanced аудио параметрлер</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="344"/>
         <source>Audio codec associations</source>
-        <translation>Audio codec associations</translation>
+        <translation>Audio кодек associations</translation>
     </message>
 </context>
 <context>
@@ -1098,7 +1098,7 @@
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="41"/>
         <source>It was not found any connected camera.&lt;br/&gt;Fallingback to the screen capture.</source>
-        <translation>It was not found any connected camera.&lt;br/&gt;Fallingback to the screen capture.</translation>
+        <translation>It was эмес found any connected camera.&lt;br/&gt;Fallingback   экран capture.</translation>
     </message>
 </context>
 <context>
@@ -1210,7 +1210,7 @@
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="263"/>
         <source>Daily builds are not available for this platform</source>
-        <translation>Daily builds are not available for this platform</translation>
+        <translation>Daily builds болуп саналат эмес жеткиликтүү үчүн this platform</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="273"/>
@@ -1358,7 +1358,7 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="32"/>
         <source>Network camera advanced options</source>
-        <translation>Network camera advanced options</translation>
+        <translation>Network камера өркүндөтүлгөн параметрлер</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="67"/>
@@ -1368,7 +1368,7 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="76"/>
         <source>Image shown while there is no video. If it is empty, random noise is shown. The audio is silence.</source>
-        <translation>Image shown while there is no video. If it is empty, random noise is shown. The audio is silence.</translation>
+        <translation>Image shown while there болуп саналат жок video. If it болуп саналат бош, кокусунан noise болуп саналат shown. The аудио болуп саналат silence.</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="91"/>
@@ -1388,7 +1388,7 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="123"/>
         <source>Search an image to be used as placeholder</source>
-        <translation>Search an image to be used as placeholder</translation>
+        <translation>Search  сүрөт  be used as placeholder</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="128"/>
@@ -1398,22 +1398,22 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="140"/>
         <source>Remove the placeholder image</source>
-        <translation>Remove the placeholder image</translation>
+        <translation>Remove  placeholder сүрөт</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="150"/>
         <source>Select the placeholder image</source>
-        <translation>Select the placeholder image</translation>
+        <translation>Select  placeholder сүрөт</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="152"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
+        <translation>Image файлдар (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="153"/>
         <source>All files (*)</source>
-        <translation>All files (*)</translation>
+        <translation>All файлдар (*)</translation>
     </message>
 </context>
 <context>
@@ -1426,12 +1426,12 @@
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="71"/>
         <source>Use as virtual camera</source>
-        <translation>Use as virtual camera</translation>
+        <translation>Use as виртуалдык камера</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="78"/>
         <source>Use the network camera as a virtual camera</source>
-        <translation>Use the network camera as a virtual camera</translation>
+        <translation>Use  тармак камера as  виртуалдык камера</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="94"/>
@@ -1920,7 +1920,7 @@
         <location filename="../../../libAvKys/ExtraPlugins/LocalStreaming/ffmpeg/src/localstreamingffmpeg.cpp" line="25"/>
         <source>Local video streaming using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (LocalStreaming/Framework/FFmpegLocal)</extracomment>
-        <translation>Local video streaming using FFmpeg</translation>
+        <translation>Local видео агым берүү аркылуу FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Matrix/src/matrix.cpp" line="25"/>
@@ -2004,7 +2004,7 @@
         <location filename="../../../libAvKys/ExtraPlugins/Streaming/ffmpeg/src/videostreamingffmpeg.cpp" line="25"/>
         <source>FFmpeg video streaming</source>
         <extracomment>Name of the plugin or video effect (VideoStreaming/Framework/FFmpeg)</extracomment>
-        <translation>FFmpeg video streaming</translation>
+        <translation>FFmpeg видео агым берүү</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Swirl/src/swirl.cpp" line="25"/>
@@ -2058,49 +2058,49 @@
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/alsa/src/plugin.cpp" line="25"/>
         <source>Capture audio using ALSA</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/ALSA)</extracomment>
-        <translation>Capture audio using ALSA</translation>
+        <translation>Capture аудио аркылуу ALSA</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/androidaudio/src/plugin.cpp" line="25"/>
         <source>Play and capture audio using Android JNI Audio API</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/AndroidJNI)</extracomment>
-        <translation>Play and capture audio using Android JNI Audio API</translation>
+        <translation>Play жана тартуу аудио аркылуу Android JNI Audio API</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/audiodevice.cpp" line="25"/>
         <source>Capture audio from system devices</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice)</extracomment>
-        <translation>Capture audio from system devices</translation>
+        <translation>Capture аудио дан система түзмөктөр</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/ndkaudio/src/plugin.cpp" line="25"/>
         <source>Play and capture audio using Android NDK Audio API</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/NDKAudio)</extracomment>
-        <translation>Play and capture audio using Android NDK Audio API</translation>
+        <translation>Play жана тартуу аудио аркылуу Android NDK Audio API</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/pipewire/src/plugin.cpp" line="27"/>
         <source>Capture audio using PipeWire</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PipeWire)</extracomment>
-        <translation>Capture audio using PipeWire</translation>
+        <translation>Capture аудио аркылуу PipeWire</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/portaudio/src/plugin.cpp" line="25"/>
         <source>Capture audio using PortAudio</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PortAudio)</extracomment>
-        <translation>Capture audio using PortAudio</translation>
+        <translation>Capture аудио аркылуу PortAudio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/pulseaudio/src/plugin.cpp" line="25"/>
         <source>Capture audio using PulseAudio</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PulseAudio)</extracomment>
-        <translation>Capture audio using PulseAudio</translation>
+        <translation>Capture аудио аркылуу PulseAudio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/wasapi/src/plugin.cpp" line="25"/>
         <source>Capture audio using WASAPI</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/WASAPI)</extracomment>
-        <translation>Capture audio using WASAPI</translation>
+        <translation>Capture аудио аркылуу WASAPI</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Blur/src/blur.cpp" line="25"/>
@@ -2118,25 +2118,25 @@
         <location filename="../../../libAvKys/Plugins/Codecs/Audio/Encoders/ffmpeg/src/audioencoderffmpeg.cpp" line="25"/>
         <source>FFmpeg audio encoders</source>
         <extracomment>Name of the plugin or video effect (AudioEncoder/Framework/FFmpeg)</extracomment>
-        <translation>FFmpeg audio encoders</translation>
+        <translation>FFmpeg аудио коддогучтар</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Format/Muxers/ffmpeg/src/videomuxerffmpeg.cpp" line="25"/>
         <source>FFmpeg video muxer</source>
         <extracomment>Name of the plugin or video effect (VideoMuxer/Framework/FFmpeg)</extracomment>
-        <translation>FFmpeg video muxer</translation>
+        <translation>FFmpeg видео muxer</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Video/Encoders/ffmpeg/src/videoencoderffmpeg.cpp" line="25"/>
         <source>FFmpeg video encoders</source>
         <extracomment>Name of the plugin or video effect (VideoEncoder/Framework/FFmpeg)</extracomment>
-        <translation>FFmpeg video encoders</translation>
+        <translation>FFmpeg видео коддогучтар</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/src/colorsrc.cpp" line="25"/>
         <source>Use a solid color as a source</source>
         <extracomment>Name of the plugin or video effect (VideoSource/ColorSrc)</extracomment>
-        <translation>Use a solid color as a source</translation>
+        <translation>Use  бир өңдүү түс as  булак</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Contrast/src/contrast.cpp" line="25"/>
@@ -2154,37 +2154,37 @@
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/desktopcapture.cpp" line="25"/>
         <source>Capture video frames from the screen</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture)</extracomment>
-        <translation>Capture video frames from the screen</translation>
+        <translation>Capture видео кадрлар дан  экран</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/ffmpeg/src/plugin.cpp" line="27"/>
         <source>Capture screen using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/FFmpeg)</extracomment>
-        <translation>Capture screen using FFmpeg</translation>
+        <translation>Capture экран аркылуу FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/pipewire/src/plugin.cpp" line="28"/>
         <source>Capture screen using PipeWire framework</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/PipeWire)</extracomment>
-        <translation>Capture screen using PipeWire framework</translation>
+        <translation>Capture экран аркылуу PipeWire framework</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/qtscreen/src/plugin.cpp" line="25"/>
         <source>Capture screen using Qt framework</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/QtScreen)</extracomment>
-        <translation>Capture screen using Qt framework</translation>
+        <translation>Capture экран аркылуу Qt framework</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/wlroots/src/plugin.cpp" line="29"/>
         <source>Capture screen on wlroots-based Wayland compositors using wlr-screencopy protocol</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/wlroots)</extracomment>
-        <translation>Capture screen on wlroots-based Wayland compositors using wlr-screencopy protocol</translation>
+        <translation>Capture экран үстүндө wlroots-based Wayland compositors аркылуу wlr-screencopy protocol</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/xlib/src/plugin.cpp" line="31"/>
         <source>Capture screen using Xlib</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/Xlib)</extracomment>
-        <translation>Capture screen using Xlib</translation>
+        <translation>Capture экран аркылуу Xlib</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Edge/src/edge.cpp" line="25"/>
@@ -2202,7 +2202,7 @@
         <location filename="../../../libAvKys/Plugins/FillAudioGaps/src/fillaudiogaps.cpp" line="25"/>
         <source>Fill audio frames with the missing samples</source>
         <extracomment>Name of the plugin or video effect (AudioFilter/FillAudioGaps)</extracomment>
-        <translation>Fill audio frames with the missing samples</translation>
+        <translation>Fill аудио кадрлар менен  жетишпеген үлгүлөр</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Flip/src/flip.cpp" line="25"/>
@@ -2226,7 +2226,7 @@
         <location filename="../../../libAvKys/Plugins/ImageSrc/src/imagesrc.cpp" line="25"/>
         <source>Use a static picture as a source</source>
         <extracomment>Name of the plugin or video effect (VideoSource/ImageSrc)</extracomment>
-        <translation>Use a static picture as a source</translation>
+        <translation>Use  кыймылсыз сүрөт as  булак</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Invert/src/invert.cpp" line="25"/>
@@ -2238,13 +2238,13 @@
         <location filename="../../../libAvKys/Plugins/MultiSrc/src/ffmpeg/src/plugin.cpp" line="25"/>
         <source>Capture video and audio from a file using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (MultimediaSource/MultiSrc/Impl/FFmpeg)</extracomment>
-        <translation>Capture video and audio from a file using FFmpeg</translation>
+        <translation>Capture видео жана аудио дан  файл аркылуу FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/MultiSrc/src/multisrc.cpp" line="25"/>
         <source>Capture video and audio from a file</source>
         <extracomment>Name of the plugin or video effect (MultimediaSource/MultiSrc)</extracomment>
-        <translation>Capture video and audio from a file</translation>
+        <translation>Capture видео жана аудио дан  файл</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Normalize/src/normalize.cpp" line="25"/>
@@ -2256,7 +2256,7 @@
         <location filename="../../../libAvKys/Plugins/PacketSync/src/packetsync.cpp" line="25"/>
         <source>Sort audio and video packets in time</source>
         <extracomment>Name of the plugin or video effect (Utils/PacketSync)</extracomment>
-        <translation>Sort audio and video packets in time</translation>
+        <translation>Sort аудио жана видео пакеттер ичинде убакыт</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Pixelate/src/pixelate.cpp" line="25"/>
@@ -2268,55 +2268,55 @@
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="25"/>
         <source>AVX optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/AVX)</extracomment>
-        <translation>AVX optimizations for the core library</translation>
+        <translation>AVX оптималдаштыруулар үчүн  негизги китепкана</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="27"/>
         <source>AVX2 optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/AVX2)</extracomment>
-        <translation>AVX2 optimizations for the core library</translation>
+        <translation>AVX2 оптималдаштыруулар үчүн  негизги китепкана</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="29"/>
         <source>MMX optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/MMX)</extracomment>
-        <translation>MMX optimizations for the core library</translation>
+        <translation>MMX оптималдаштыруулар үчүн  негизги китепкана</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="31"/>
         <source>NEON optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/NEON)</extracomment>
-        <translation>NEON optimizations for the core library</translation>
+        <translation>NEON оптималдаштыруулар үчүн  негизги китепкана</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="33"/>
         <source>RISC-V Vector Extension optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/RVV)</extracomment>
-        <translation>RISC-V Vector Extension optimizations for the core library</translation>
+        <translation>RISC-V Vector Extension оптималдаштыруулар үчүн  негизги китепкана</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="35"/>
         <source>SSE optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE)</extracomment>
-        <translation>SSE optimizations for the core library</translation>
+        <translation>SSE оптималдаштыруулар үчүн  негизги китепкана</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="37"/>
         <source>SSE2 optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE2)</extracomment>
-        <translation>SSE2 optimizations for the core library</translation>
+        <translation>SSE2 оптималдаштыруулар үчүн  негизги китепкана</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="39"/>
         <source>SSE4.1 optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE4.1)</extracomment>
-        <translation>SSE4.1 optimizations for the core library</translation>
+        <translation>SSE4.1 оптималдаштыруулар үчүн  негизги китепкана</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="41"/>
         <source>SVE optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SVE)</extracomment>
-        <translation>SVE optimizations for the core library</translation>
+        <translation>SVE оптималдаштыруулар үчүн  негизги китепкана</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SwapRB/src/swaprb.cpp" line="25"/>
@@ -2334,67 +2334,67 @@
         <location filename="../../../libAvKys/Plugins/TextSrc/src/textsrc.cpp" line="27"/>
         <source>Use styled text as a source</source>
         <extracomment>Name of the plugin or video effect (VideoSource/TextSrc)</extracomment>
-        <translation>Use styled text as a source</translation>
+        <translation>Use стилделген текст as  булак</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/androidcamera/src/plugin.cpp" line="25"/>
         <source>Capture video using Android JNI Camera API</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/AndroidJNI)</extracomment>
-        <translation>Capture video using Android JNI Camera API</translation>
+        <translation>Capture видео аркылуу Android JNI Camera API</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/dshow/src/plugin.cpp" line="25"/>
         <source>Capture video using DirectShow</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/DirectShow)</extracomment>
-        <translation>Capture video using DirectShow</translation>
+        <translation>Capture видео аркылуу DirectShow</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/mediafoundation/src/plugin.cpp" line="25"/>
         <source>Capture video using Microsoft Media Foundation</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/MicrosoftMediaFoundation)</extracomment>
-        <translation>Capture video using Microsoft Media Foundation</translation>
+        <translation>Capture видео аркылуу Microsoft Media Foundation</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/ndkcamera/src/plugin.cpp" line="25"/>
         <source>Capture video using Android NDK Camera API</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/AndroidNDK)</extracomment>
-        <translation>Capture video using Android NDK Camera API</translation>
+        <translation>Capture видео аркылуу Android NDK Camera API</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/pipewire/src/plugin.cpp" line="27"/>
         <source>Capture video using PipeWire</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/PipeWire)</extracomment>
-        <translation>Capture video using PipeWire</translation>
+        <translation>Capture видео аркылуу PipeWire</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/qtcamera/src/plugin.cpp" line="25"/>
         <source>Capture camera using Qt framework</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/QtCamera)</extracomment>
-        <translation>Capture camera using Qt framework</translation>
+        <translation>Capture камера аркылуу Qt framework</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/v4l2sys/src/plugin.cpp" line="25"/>
         <source>Capture video using V4L2</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/V4L2)</extracomment>
-        <translation>Capture video using V4L2</translation>
+        <translation>Capture видео аркылуу V4L2</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/v4l2sys/src/plugin.cpp" line="27"/>
         <source>Capture video using V4L2 with wrapper library</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/libV4L2)</extracomment>
-        <translation>Capture video using V4L2 with wrapper library</translation>
+        <translation>Capture видео аркылуу V4L2 менен wrapper китепкана</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/convert/ffmpeg/src/plugin.cpp" line="25"/>
         <source>Convert video frames using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Convert/FFmpeg)</extracomment>
-        <translation>Convert video frames using FFmpeg</translation>
+        <translation>Convert видео кадрлар аркылуу FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/videocapture.cpp" line="25"/>
         <source>Capture video from a camera</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture)</extracomment>
-        <translation>Capture video from a camera</translation>
+        <translation>Capture видео дан  камера</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Vignette/src/vignette.cpp" line="25"/>
@@ -2406,19 +2406,19 @@
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/akvcam/src/plugin.cpp" line="25"/>
         <source>Create a virtual camera using akvcam driver</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera/Impl/AkVCam)</extracomment>
-        <translation>Create a virtual camera using akvcam driver</translation>
+        <translation>Create  виртуалдык камера аркылуу akvcam driver</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/v4l2lb/src/plugin.cpp" line="25"/>
         <source>Create a virtual camera using v4l2loopback driver</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera/Impl/v4l2loopback)</extracomment>
-        <translation>Create a virtual camera using v4l2loopback driver</translation>
+        <translation>Create  виртуалдык камера аркылуу v4l2loopback driver</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/virtualcamera.cpp" line="27"/>
         <source>Create a virtual camera to share with other programs</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera)</extracomment>
-        <translation>Create a virtual camera to share with other programs</translation>
+        <translation>Create  виртуалдык камера  бөлүшүү менен other программалар</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/src/zoom.cpp" line="25"/>
@@ -2655,7 +2655,7 @@
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="184"/>
         <source>Cannot create %1</source>
-        <translation>Cannot create %1</translation>
+        <translation>Cannot түзүү %1</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="200"/>
@@ -2668,12 +2668,12 @@
         <location filename="../../src/dailybuildinstaller.cpp" line="276"/>
         <location filename="../../src/dailybuildinstaller.cpp" line="293"/>
         <source>Cannot start the installer %1</source>
-        <translation>Cannot start the installer %1</translation>
+        <translation>Cannot баштоо  орноткуч %1</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="236"/>
         <source>Cannot share %1 with the installer</source>
-        <translation>Cannot share %1 with the installer</translation>
+        <translation>Cannot бөлүшүү %1 менен  орноткуч</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="303"/>
@@ -2683,7 +2683,7 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="169"/>
         <source>Invalid download address</source>
-        <translation>Invalid download address</translation>
+        <translation>Invalid жүктөп алуу дарек</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="176"/>
@@ -2693,12 +2693,12 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="235"/>
         <source>Cannot write the downloaded file: %1</source>
-        <translation>Cannot write the downloaded file: %1</translation>
+        <translation>Cannot write  жүктөлгөн файл: %1</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="242"/>
         <source>The file is too large</source>
-        <translation>The file is too large</translation>
+        <translation>The файл болуп саналат too large</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="268"/>
@@ -2708,72 +2708,72 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="275"/>
         <source>Refusing an insecure redirection</source>
-        <translation>Refusing an insecure redirection</translation>
+        <translation>Refusing  insecure redirection</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="288"/>
         <source>Your account has no access to this build</source>
-        <translation>Your account has no access to this build</translation>
+        <translation>Your аккаунт has жок жетүү  this түзүлүш</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="301"/>
         <source>The downloaded file has an unexpected size</source>
-        <translation>The downloaded file has an unexpected size</translation>
+        <translation>The жүктөлгөн файл has  unexpected өлчөм</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="311"/>
         <source>The downloaded file is corrupt (checksum mismatch)</source>
-        <translation>The downloaded file is corrupt (checksum mismatch)</translation>
+        <translation>The жүктөлгөн файл болуп саналат бузулган (текшерүү суммасы дал келбөө)</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="323"/>
         <source>Cannot save the file as %1</source>
-        <translation>Cannot save the file as %1</translation>
+        <translation>Cannot save  файл as %1</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="333"/>
         <location filename="../../src/githubauth.cpp" line="389"/>
         <source>The code expired, please try again</source>
-        <translation>The code expired, please try again</translation>
+        <translation>The код мөөнөтү бүттү, please try кайра</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="369"/>
         <location filename="../../src/githubauth.cpp" line="418"/>
         <location filename="../../src/githubdailybuilds.cpp" line="420"/>
         <source>Invalid response from GitHub</source>
-        <translation>Invalid response from GitHub</translation>
+        <translation>Invalid жооп дан GitHub</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="392"/>
         <source>Authorization was denied</source>
-        <translation>Authorization was denied</translation>
+        <translation>Authorization was четке кагылды</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="427"/>
         <source>The daily build for this platform is not available right now</source>
-        <translation>The daily build for this platform is not available right now</translation>
+        <translation>The күнүмдүк түзүлүш үчүн this platform болуп саналат эмес жеткиликтүү right now</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="456"/>
         <location filename="../../src/githubdailybuilds.cpp" line="532"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation>Your GitHub session expired, please sign in again</translation>
+        <translation>Your GitHub сеанс мөөнөтү бүттү, please sign ичинде кайра</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="465"/>
         <source>GitHub rate limit reached, try again later</source>
-        <translation>GitHub rate limit reached, try again later</translation>
+        <translation>GitHub ылдамдык limit reached, try кайра later</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="468"/>
         <location filename="../../src/githubdailybuilds.cpp" line="476"/>
         <source>Your account has no access to the daily builds</source>
-        <translation>Your account has no access to the daily builds</translation>
+        <translation>Your аккаунт has жок жетүү   күнүмдүк builds</translation>
     </message>
     <message>
         <location filename="../../src/dailybuilds.cpp" line="416"/>
         <source>Allow Webcamoid to install apps in the Android settings that just opened, then try again.</source>
-        <translation>Allow Webcamoid to install apps in the Android settings that just opened, then try again.</translation>
+        <translation>Allow Webcamoid  орнотуу колдонмолор ичинде  Android жөндөөлөр that just opened, then try again.</translation>
     </message>
 </context>
 <context>
@@ -3134,7 +3134,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="123"/>
         <source>Built on %1</source>
-        <translation>Built on %1</translation>
+        <translation>Built үстүндө %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="127"/>
@@ -3159,7 +3159,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="153"/>
         <source>A newer daily build was skipped</source>
-        <translation>A newer daily build was skipped</translation>
+        <translation>A newer күнүмдүк түзүлүш was skipped</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="154"/>
@@ -3169,12 +3169,12 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="157"/>
         <source>You have the latest daily build</source>
-        <translation>You have the latest daily build</translation>
+        <translation>You have  акыркы күнүмдүк түзүлүш</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="160"/>
         <source>You are using a build newer than the daily build</source>
-        <translation>You are using a build newer than the daily build</translation>
+        <translation>You болуп саналат аркылуу  түзүлүш newer than  күнүмдүк түзүлүш</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="162"/>
@@ -3199,7 +3199,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="230"/>
         <source>Recommended for most people. Available to everyone.</source>
-        <translation>Recommended for most people. Available to everyone.</translation>
+        <translation>Recommended үчүн most people. Available  everyone.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="247"/>
@@ -3214,7 +3214,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</translation>
+        <translation>Latest development builds, updated every day. Not  демөөрчү yet? &lt; href=&quot;демөөрчү&quot;&gt;Become  демөөрчү&lt;/&gt;  unlock them.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
@@ -3224,7 +3224,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="313"/>
         <source>Sign in with the GitHub account you sponsor with to download the daily builds.</source>
-        <translation>Sign in with the GitHub account you sponsor with to download the daily builds.</translation>
+        <translation>Sign ичинде менен  GitHub аккаунт you демөөрчү менен  жүктөп алуу  күнүмдүк builds.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="317"/>
@@ -3239,12 +3239,12 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="332"/>
         <source>Open GitHub and enter this code to sign in:</source>
-        <translation>Open GitHub and enter this code to sign in:</translation>
+        <translation>Open GitHub жана enter this код  sign ичинде:</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="356"/>
         <source>Copy code</source>
-        <translation>Copy code</translation>
+        <translation>Copy код</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="365"/>
@@ -3254,7 +3254,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="384"/>
         <source>Waiting for authorization... the code expires in %1</source>
-        <translation>Waiting for authorization... the code expires in %1</translation>
+        <translation>Waiting үчүн authorization...  код мөөнөтү бүтөт ичинде %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="390"/>
@@ -3270,7 +3270,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="405"/>
         <source>Signed in as &lt;b&gt;%1&lt;/b&gt;</source>
-        <translation>Signed in as &lt;b&gt;%1&lt;/b&gt;</translation>
+        <translation>Signed ичинде as &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="412"/>
@@ -3280,12 +3280,12 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="419"/>
         <source>This system has no secure storage for credentials, so your session will not be saved. You will have to sign in again the next time you check for updates after restarting Webcamoid.</source>
-        <translation>This system has no secure storage for credentials, so your session will not be saved. You will have to sign in again the next time you check for updates after restarting Webcamoid.</translation>
+        <translation>This система has жок коопсуз сактагыч үчүн эсептик дайындар, so your сеанс  эмес be saved. You  have  sign ичинде кайра  next убакыт you текшерүү үчүн жаңыртылат after restarting Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</translation>
+        <translation>Make sure you болуп саналат демөөрчүлүк кылуу  долбоор жана that you кабыл алынган  чакырык   купуя repository. &lt; href=&quot;демөөрчү&quot;&gt;Become  демөөрчү&lt;/&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>
@@ -3295,32 +3295,32 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="464"/>
         <source>Checking for the latest daily build...</source>
-        <translation>Checking for the latest daily build...</translation>
+        <translation>Checking үчүн  акыркы күнүмдүк build...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="514"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation>Download complete and verified. Android will ask you to confirm the installation.</translation>
+        <translation>Download аяктады жана verified. Android  ask you  ырастоо  installation.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="516"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation>Download complete and verified. Webcamoid will close to run the installer.</translation>
+        <translation>Download аяктады жана verified. Webcamoid  жабуу  иштетүү  installer.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="518"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</translation>
+        <translation>Download аяктады жана verified. The жаңы версия  be compiled жана installed дан  Terminal терезе, you мүмкүн сактоо аркылуу Webcamoid meanwhile.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="520"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation>Download complete and verified. Webcamoid will close to run the new version.</translation>
+        <translation>Download аяктады жана verified. Webcamoid  жабуу  иштетүү  жаңы version.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="528"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</translation>
+        <translation>The орноткуч болуп саналат running ичинде Terminal. When  компиляция аяктайт, it  ask you  жабуу Webcamoid  аяктоо  installation.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="538"/>
@@ -3373,7 +3373,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="42"/>
         <source>New daily build available!</source>
-        <translation>New daily build available!</translation>
+        <translation>New күнүмдүк түзүлүш жеткиликтүү!</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="32"/>
@@ -3383,17 +3383,17 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="36"/>
         <source>Downloading the new daily build</source>
-        <translation>Downloading the new daily build</translation>
+        <translation>Downloading  жаңы күнүмдүк түзүлүш</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="38"/>
         <source>New daily build ready</source>
-        <translation>New daily build ready</translation>
+        <translation>New күнүмдүк түзүлүш ready</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="40"/>
         <source>The download failed</source>
-        <translation>The download failed</translation>
+        <translation>The жүктөп алуу failed</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="116"/>
@@ -3403,12 +3403,12 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="121"/>
         <source>%1% of %2</source>
-        <translation>%1% of %2</translation>
+        <translation>%1%  %2</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="178"/>
         <source>A new daily build is available (commit %1). Download it now?</source>
-        <translation>A new daily build is available (commit %1). Download it now?</translation>
+        <translation>A жаңы күнүмдүк түзүлүш болуп саналат жеткиликтүү (commit %1). Download it now?</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="180"/>
@@ -3418,32 +3418,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="188"/>
         <source>Downloading and verifying the new build. You can keep using Webcamoid meanwhile.</source>
-        <translation>Downloading and verifying the new build. You can keep using Webcamoid meanwhile.</translation>
+        <translation>Downloading жана verifying  жаңы build. You мүмкүн сактоо аркылуу Webcamoid meanwhile.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="209"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation>Download complete and verified. Android will ask you to confirm the installation.</translation>
+        <translation>Download аяктады жана verified. Android  ask you  ырастоо  installation.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="211"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation>Download complete and verified. Webcamoid will close to run the installer.</translation>
+        <translation>Download аяктады жана verified. Webcamoid  жабуу  иштетүү  installer.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="213"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</translation>
+        <translation>Download аяктады жана verified. The жаңы версия  be compiled жана installed дан  Terminal терезе, you мүмкүн сактоо аркылуу Webcamoid meanwhile.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="215"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation>Download complete and verified. Webcamoid will close to run the new version.</translation>
+        <translation>Download аяктады жана verified. Webcamoid  жабуу  иштетүү  жаңы version.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="224"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</translation>
+        <translation>The орноткуч болуп саналат running ичинде Terminal. When  компиляция аяктайт, it  ask you  жабуу Webcamoid  аяктоо  installation.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="252"/>
@@ -3553,17 +3553,17 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="98"/>
         <source>There is no active video source, this effect needs a video source playing to receive audio.</source>
-        <translation>There is no active video source, this effect needs a video source playing to receive audio.</translation>
+        <translation>There болуп саналат жок активдүү видео булак, this эффект needs  видео булак ойнотулууда  receive audio.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="100"/>
         <source>There are no audio inputs, please add an audio input for this effect to work.</source>
-        <translation>There are no audio inputs, please add an audio input for this effect to work.</translation>
+        <translation>There болуп саналат жок аудио киргизүүлөр, please кошуу  аудио киргизүү үчүн this эффект  work.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</translation>
+        <translation>This видео булак болуп саналат эмес байланышкан   аудио киргизүү, please associate  &lt; href=&quot;булак&quot;&gt;булак&lt;/&gt;   аудио киргизүү үчүн this эффект  work.</translation>
     </message>
 </context>
 <context>
@@ -3586,7 +3586,7 @@
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="127"/>
         <source>Reset %1 to default values</source>
-        <translation>Reset %1 to default values</translation>
+        <translation>Reset %1  демейки маанилер</translation>
     </message>
 </context>
 <context>
@@ -3624,13 +3624,13 @@
         <location filename="../qml/VideoEffectsList.qml" line="284"/>
         <source>Rotate effects</source>
         <extracomment>Change the applied effect periodically, one at a time.</extracomment>
-        <translation>Rotate effects</translation>
+        <translation>Rotate эффекттер</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="306"/>
         <source>Interval (seconds)</source>
         <extracomment>Time between each effect change.</extracomment>
-        <translation>Interval (seconds)</translation>
+        <translation>Interval (секунд)</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="332"/>
@@ -3656,7 +3656,7 @@
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="30"/>
         <source>Select the camera to add</source>
-        <translation>Select the camera to add</translation>
+        <translation>Select  камера  кошуу</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="55"/>
@@ -3669,37 +3669,37 @@
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="97"/>
         <source>Rename text source</source>
-        <translation>Rename text source</translation>
+        <translation>Rename текст булак</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="103"/>
         <source>Leave empty to use the color</source>
-        <translation>Leave empty to use the color</translation>
+        <translation>Leave бош  колдонуу  түс</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="104"/>
         <source>Rename color source</source>
-        <translation>Rename color source</translation>
+        <translation>Rename түс булак</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="108"/>
         <source>Edit media file source</source>
-        <translation>Edit media file source</translation>
+        <translation>Edit медиа файл булак</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="112"/>
         <source>Edit media URL source</source>
-        <translation>Edit media URL source</translation>
+        <translation>Edit медиа URL булак</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="116"/>
         <source>Add media file source</source>
-        <translation>Add media file source</translation>
+        <translation>Add медиа файл булак</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="117"/>
         <source>Add media URL source</source>
-        <translation>Add media URL source</translation>
+        <translation>Add медиа URL булак</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="151"/>
@@ -3712,7 +3712,7 @@
         <location filename="../qml/VideoInputAddEdit.qml" line="157"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="204"/>
         <source>Source title</source>
-        <translation>Source title</translation>
+        <translation>Source аталыш</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="167"/>
@@ -3727,7 +3727,7 @@
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="178"/>
         <source>Search file to use as source</source>
-        <translation>Search file to use as source</translation>
+        <translation>Search файл  колдонуу as булак</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="214"/>
@@ -3738,12 +3738,12 @@
         <location filename="../qml/VideoInputAddEdit.qml" line="96"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="249"/>
         <source>Leave empty to use the text</source>
-        <translation>Leave empty to use the text</translation>
+        <translation>Leave бош  колдонуу  текст</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="309"/>
         <source>Choose the file to add as source</source>
-        <translation>Choose the file to add as source</translation>
+        <translation>Choose  файл  кошуу as булак</translation>
     </message>
 </context>
 <context>
@@ -3782,7 +3782,7 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="82"/>
         <source>%1 (not available)</source>
-        <translation>%1 (not available)</translation>
+        <translation>%1 (эмес жеткиликтүү)</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="136"/>
@@ -3802,7 +3802,7 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="166"/>
         <source>Manage source effects</source>
-        <translation>Manage source effects</translation>
+        <translation>Manage булак эффекттер</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="178"/>
@@ -3812,7 +3812,7 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="196"/>
         <source>Source opacity</source>
-        <translation>Source opacity</translation>
+        <translation>Source тунуктук</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="207"/>
@@ -3832,12 +3832,12 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="211"/>
         <source>Keep by expanding</source>
-        <translation>Keep by expanding</translation>
+        <translation>Keep аркылуу expanding</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="255"/>
         <source>Associated audio device</source>
-        <translation>Associated audio device</translation>
+        <translation>Associated аудио түзмөк</translation>
     </message>
 </context>
 <context>
@@ -3925,7 +3925,7 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="205"/>
         <source>Manage canvas effects</source>
-        <translation>Manage canvas effects</translation>
+        <translation>Manage canvas эффекттер</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="197"/>
@@ -4053,12 +4053,12 @@
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="115"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
+        <translation>Image файлдар (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="116"/>
         <source>All files (*)</source>
-        <translation>All files (*)</translation>
+        <translation>All файлдар (*)</translation>
     </message>
 </context>
 <context>
@@ -4086,7 +4086,7 @@
     <message>
         <location filename="../qml/VideoOutputs.qml" line="138"/>
         <source>Add network camera</source>
-        <translation>Add network camera</translation>
+        <translation>Add тармак камера</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputs.qml" line="197"/>
@@ -4104,7 +4104,7 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="32"/>
         <source>Configure the video recording format and codecs.</source>
-        <translation>Configure the video recording format and codecs.</translation>
+        <translation>Configure  видео жаздыруу формат жана codecs.</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="100"/>
@@ -4234,27 +4234,27 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="32"/>
         <source>Using as virtual camera</source>
-        <translation>Using as virtual camera</translation>
+        <translation>Using as виртуалдык камера</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="54"/>
         <source>In Windows, you can use the network camera as any other system camera, for doing so, follow the next steps.</source>
-        <translation>In Windows, you can use the network camera as any other system camera, for doing so, follow the next steps.</translation>
+        <translation>In Windows, you мүмкүн колдонуу  тармак камера as any other система камера, үчүн doing so, аткаруу  next steps.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="60"/>
         <source>&lt;b&gt;Windows 11&lt;/b&gt;: Go to Settings &gt; Bluetooth &amp; devices &gt; Cameras. It will start searching for the local network cameras, select Search for cameras, then select Webcamoid&apos;s network camera.</source>
-        <translation>&lt;b&gt;Windows 11&lt;/b&gt;: Go to Settings &gt; Bluetooth &amp; devices &gt; Cameras. It will start searching for the local network cameras, select Search for cameras, then select Webcamoid&apos;s network camera.</translation>
+        <translation>&lt;b&gt;Windows 11&lt;/b&gt;: Go  Settings &gt; Bluetooth &amp; түзмөктөр &gt; Cameras. It  баштоо изделүүдө үчүн  жергиликтүү тармак cameras, тандоо Search үчүн cameras, then тандоо Webcamoid&apos;s тармак camera.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="66"/>
         <source>&lt;b&gt;Windows 10&lt;/b&gt;: Go to Settings &gt; Devices &gt; Bluetooth &amp; other devices. Select Add Bluetooth or other device. In the Add a device popup, select Everything else. Wait for discovery to complete, then select Webcamoid&apos;s network camera.</source>
-        <translation>&lt;b&gt;Windows 10&lt;/b&gt;: Go to Settings &gt; Devices &gt; Bluetooth &amp; other devices. Select Add Bluetooth or other device. In the Add a device popup, select Everything else. Wait for discovery to complete, then select Webcamoid&apos;s network camera.</translation>
+        <translation>&lt;b&gt;Windows 10&lt;/b&gt;: Go  Settings &gt; Devices &gt; Bluetooth &amp; other devices. Select Add Bluetooth же other device. In  Add  түзмөк popup, тандоо Everything else. Wait үчүн табуу  аяктады, then тандоо Webcamoid&apos;s тармак camera.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</translation>
+        <translation>For көбүрөөк маалымат you мүмкүн окуу &lt; href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/агым/network-cameras&quot;&gt;Microsoft&apos;s тармак cameras документтери&lt;/&gt;</translation>
     </message>
 </context>
 <context>
@@ -4999,18 +4999,18 @@
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="86"/>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="146"/>
         <source>Minimum level (dB)</source>
-        <translation>Minimum level (dB)</translation>
+        <translation>Minimum деңгээл (dB)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="105"/>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="167"/>
         <source>Fall time (ms)</source>
-        <translation>Fall time (ms)</translation>
+        <translation>Fall убакыт (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="124"/>
         <source>Peak hold time (ms)</source>
-        <translation>Peak hold time (ms)</translation>
+        <translation>Peak кармоо убакыт (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Crop/share/qml/main.qml" line="118"/>
@@ -5284,17 +5284,17 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="473"/>
         <source>Pixel grid width</source>
-        <translation>Pixel grid width</translation>
+        <translation>Pixel тор туурасы</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="490"/>
         <source>Pixel grid height</source>
-        <translation>Pixel grid height</translation>
+        <translation>Pixel тор бийиктиги</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="533"/>
         <source>Adjust the size and position of the face marker area.</source>
-        <translation>Adjust the size and position of the face marker area.</translation>
+        <translation>Adjust  өлчөм жана жайгашуу   жүз көрсөткүч area.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="639"/>
@@ -5304,12 +5304,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="644"/>
         <source>Keep the marker in its last position for some time after the face is lost, to avoid showing the face when the detector misses it. Set to 0 to disable.</source>
-        <translation>Keep the marker in its last position for some time after the face is lost, to avoid showing the face when the detector misses it. Set to 0 to disable.</translation>
+        <translation>Keep  көрсөткүч ичинде its акыркы жайгашуу үчүн some убакыт after  жүз болуп саналат жоголгон,  avoid showing  жүз when  аныктагыч байкабай калат it. Set  0  disable.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="652"/>
         <source>Hold time (ms)</source>
-        <translation>Hold time (ms)</translation>
+        <translation>Hold убакыт (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="255"/>
@@ -6291,7 +6291,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/share/qml/main.qml" line="151"/>
         <source>Choose the backgroud color</source>
-        <translation>Choose the backgroud color</translation>
+        <translation>Choose  backgroud түс</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="70"/>
@@ -6306,17 +6306,17 @@
     <message>
         <location filename="../qml/main.qml" line="183"/>
         <source>Creating &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation>Creating &lt;b&gt;%1&lt;/b&gt; virtual camera</translation>
+        <translation>Creating &lt;b&gt;%1&lt;/b&gt; виртуалдык камера</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="193"/>
         <source>Editing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation>Editing &lt;b&gt;%1&lt;/b&gt; virtual camera</translation>
+        <translation>Editing &lt;b&gt;%1&lt;/b&gt; виртуалдык камера</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="203"/>
         <source>Removing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation>Removing &lt;b&gt;%1&lt;/b&gt; virtual camera</translation>
+        <translation>Removing &lt;b&gt;%1&lt;/b&gt; виртуалдык камера</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="386"/>
@@ -6527,7 +6527,7 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="79"/>
         <source>Text from</source>
-        <translation>Text from</translation>
+        <translation>Text дан</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="81"/>
@@ -6547,17 +6547,17 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="114"/>
         <source>Text file path</source>
-        <translation>Text file path</translation>
+        <translation>Text файл жол</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="115"/>
         <source>Search the text file to use</source>
-        <translation>Search the text file to use</translation>
+        <translation>Search  текст файл  колдонуу</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="134"/>
         <source>The text updates automatically when the file changes.</source>
-        <translation>The text updates automatically when the file changes.</translation>
+        <translation>The текст жаңыртылат автоматтык түрдө when  файл changes.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="148"/>
@@ -6592,12 +6592,12 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="197"/>
         <source>Letter spacing (pixels)</source>
-        <translation>Letter spacing (pixels)</translation>
+        <translation>Letter аралык (пиксел)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="205"/>
         <source>Line spacing (%)</source>
-        <translation>Line spacing (%)</translation>
+        <translation>Line аралык (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="214"/>
@@ -6647,12 +6647,12 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="269"/>
         <source>Word wrap</source>
-        <translation>Word wrap</translation>
+        <translation>Word сапка бөлүү</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="277"/>
         <source>Padding (pixels)</source>
-        <translation>Padding (pixels)</translation>
+        <translation>Padding (пиксел)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="288"/>
@@ -6667,7 +6667,7 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="293"/>
         <source>Choose the text color</source>
-        <translation>Choose the text color</translation>
+        <translation>Choose  текст түс</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="305"/>
@@ -6677,7 +6677,7 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="319"/>
         <source>Background fits the text</source>
-        <translation>Background fits the text</translation>
+        <translation>Background ылайык келет  текст</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="327"/>
@@ -6687,12 +6687,12 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="331"/>
         <source>Cloud (thought)</source>
-        <translation>Cloud (thought)</translation>
+        <translation>Cloud (ой)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="332"/>
         <source>Burst (shout)</source>
-        <translation>Burst (shout)</translation>
+        <translation>Burst (кыйкырык)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="339"/>
@@ -6702,52 +6702,52 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="348"/>
         <source>Enable border</source>
-        <translation>Enable border</translation>
+        <translation>Enable чек ара</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="356"/>
         <source>Border color</source>
-        <translation>Border color</translation>
+        <translation>Border түс</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="358"/>
         <source>Choose the border color</source>
-        <translation>Choose the border color</translation>
+        <translation>Choose  чек ара түс</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="368"/>
         <source>Border width (pixels)</source>
-        <translation>Border width (pixels)</translation>
+        <translation>Border туурасы (пиксел)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="377"/>
         <source>Enable background shadow</source>
-        <translation>Enable background shadow</translation>
+        <translation>Enable фон көлөкө</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="385"/>
         <source>Background shadow color</source>
-        <translation>Background shadow color</translation>
+        <translation>Background көлөкө түс</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="387"/>
         <source>Choose the background shadow color</source>
-        <translation>Choose the background shadow color</translation>
+        <translation>Choose  фон көлөкө түс</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="397"/>
         <source>Background shadow horizontal offset (pixels)</source>
-        <translation>Background shadow horizontal offset (pixels)</translation>
+        <translation>Background көлөкө туурасынан offset (пиксел)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="406"/>
         <source>Background shadow vertical offset (pixels)</source>
-        <translation>Background shadow vertical offset (pixels)</translation>
+        <translation>Background көлөкө тигинен offset (пиксел)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="415"/>
         <source>Background shadow blur (pixels)</source>
-        <translation>Background shadow blur (pixels)</translation>
+        <translation>Background көлөкө бүдөмүктүк (пиксел)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="427"/>
@@ -6762,82 +6762,82 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="433"/>
         <source>Pointer (speech)</source>
-        <translation>Pointer (speech)</translation>
+        <translation>Pointer (сүйлөө)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="434"/>
         <source>Circles (thought)</source>
-        <translation>Circles (thought)</translation>
+        <translation>Circles (ой)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="442"/>
         <source>Direction (degrees, 90 = down)</source>
-        <translation>Direction (degrees, 90 = down)</translation>
+        <translation>Direction (градус, 90 = down)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="452"/>
         <source>Length (pixels)</source>
-        <translation>Length (pixels)</translation>
+        <translation>Length (пиксел)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="462"/>
         <source>Width (pixels)</source>
-        <translation>Width (pixels)</translation>
+        <translation>Width (пиксел)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="478"/>
         <source>Enable outline</source>
-        <translation>Enable outline</translation>
+        <translation>Enable контур</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="486"/>
         <source>Outline color</source>
-        <translation>Outline color</translation>
+        <translation>Outline түс</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="488"/>
         <source>Choose the outline color</source>
-        <translation>Choose the outline color</translation>
+        <translation>Choose  контур түс</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="498"/>
         <source>Outline width (pixels)</source>
-        <translation>Outline width (pixels)</translation>
+        <translation>Outline туурасы (пиксел)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="513"/>
         <source>Enable shadow</source>
-        <translation>Enable shadow</translation>
+        <translation>Enable көлөкө</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="523"/>
         <source>Choose the shadow color</source>
-        <translation>Choose the shadow color</translation>
+        <translation>Choose  көлөкө түс</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="533"/>
         <source>Horizontal offset (pixels)</source>
-        <translation>Horizontal offset (pixels)</translation>
+        <translation>Horizontal offset (пиксел)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="542"/>
         <source>Vertical offset (pixels)</source>
-        <translation>Vertical offset (pixels)</translation>
+        <translation>Vertical offset (пиксел)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="551"/>
         <source>Blur (pixels)</source>
-        <translation>Blur (pixels)</translation>
+        <translation>Blur (пиксел)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="562"/>
         <source>Choose the text file</source>
-        <translation>Choose the text file</translation>
+        <translation>Choose  текст файл</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="564"/>
         <source>Text files</source>
-        <translation>Text files</translation>
+        <translation>Text файлдар</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="565"/>
@@ -6857,12 +6857,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="96"/>
         <source>Loop: while Freeze is off, the last seconds of video are kept in memory. When Freeze is on, they are played back and forth.</source>
-        <translation>Loop: while Freeze is off, the last seconds of video are kept in memory. When Freeze is on, they are played back and forth.</translation>
+        <translation>Loop: while Freeze болуп саналат off,  акыркы секунд  видео болуп саналат kept ичинде memory. When Freeze болуп саналат үстүндө, they болуп саналат ойнотулат back жана forth.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="97"/>
         <source>Still: when Freeze is on, the current frame is kept on the output.</source>
-        <translation>Still: when Freeze is on, the current frame is kept on the output.</translation>
+        <translation>Still: when Freeze болуп саналат үстүндө,  current кадр болуп саналат kept үстүндө  output.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="106"/>
@@ -6877,12 +6877,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="138"/>
         <source>Loop maximum height</source>
-        <translation>Loop maximum height</translation>
+        <translation>Loop максималдуу бийиктиги</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="167"/>
         <source>The loop is stored at this height or lower and scaled up when played. Estimated memory: %1 MiB (30 FPS, 16:9).</source>
-        <translation>The loop is stored at this height or lower and scaled up when played. Estimated memory: %1 MiB (30 FPS, 16:9).</translation>
+        <translation>The цикл болуп саналат сакталат at this бийиктиги же lower жана масштабдалат up when played. Estimated эстутум: %1 MiB (30 FPS, 16:9).</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="30"/>
@@ -6892,27 +6892,27 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="48"/>
         <source>Edge distortion</source>
-        <translation>Edge distortion</translation>
+        <translation>Edge бурмалоо</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="84"/>
         <source>Horizontal center</source>
-        <translation>Horizontal center</translation>
+        <translation>Horizontal борбор</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="102"/>
         <source>Vertical center</source>
-        <translation>Vertical center</translation>
+        <translation>Vertical борбор</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="33"/>
         <source>Radar color</source>
-        <translation>Radar color</translation>
+        <translation>Radar түс</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="35"/>
         <source>Choose the radar color</source>
-        <translation>Choose the radar color</translation>
+        <translation>Choose  радар түс</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="54"/>
@@ -6922,62 +6922,62 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="72"/>
         <source>Sweep speed</source>
-        <translation>Sweep speed</translation>
+        <translation>Sweep ылдамдык</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="90"/>
         <source>Sweep width</source>
-        <translation>Sweep width</translation>
+        <translation>Sweep туурасы</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="108"/>
         <source>Fade speed</source>
-        <translation>Fade speed</translation>
+        <translation>Fade ылдамдык</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="126"/>
         <source>Keep color</source>
-        <translation>Keep color</translation>
+        <translation>Keep түс</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="134"/>
         <source>Circular radar</source>
-        <translation>Circular radar</translation>
+        <translation>Circular радар</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="142"/>
         <source>Enable glow</source>
-        <translation>Enable glow</translation>
+        <translation>Enable жаркыроо</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="150"/>
         <source>Enable grid</source>
-        <translation>Enable grid</translation>
+        <translation>Enable тор</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="158"/>
         <source>Grid opacity</source>
-        <translation>Grid opacity</translation>
+        <translation>Grid тунуктук</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="34"/>
         <source>Glitch rate</source>
-        <translation>Glitch rate</translation>
+        <translation>Glitch ылдамдык</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="70"/>
         <source>Block displacement</source>
-        <translation>Block displacement</translation>
+        <translation>Block жылыш</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="88"/>
         <source>RGB split</source>
-        <translation>RGB split</translation>
+        <translation>RGB бөлүү</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="106"/>
         <source>Line jitter</source>
-        <translation>Line jitter</translation>
+        <translation>Line титирөө</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="124"/>
@@ -6992,42 +6992,42 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="178"/>
         <source>Datamosh motion</source>
-        <translation>Datamosh motion</translation>
+        <translation>Datamosh кыймыл</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="196"/>
         <source>Keyframe interval (s)</source>
-        <translation>Keyframe interval (s)</translation>
+        <translation>Keyframe аралык (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="62"/>
         <source>Fill time (s)</source>
-        <translation>Fill time (s)</translation>
+        <translation>Fill убакыт (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="80"/>
         <source>Fall time (s)</source>
-        <translation>Fall time (s)</translation>
+        <translation>Fall убакыт (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="98"/>
         <source>Hold time (s)</source>
-        <translation>Hold time (s)</translation>
+        <translation>Hold убакыт (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="116"/>
         <source>Explosion time (s)</source>
-        <translation>Explosion time (s)</translation>
+        <translation>Explosion убакыт (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="134"/>
         <source>Explosion power</source>
-        <translation>Explosion power</translation>
+        <translation>Explosion күч</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="152"/>
         <source>Piece color</source>
-        <translation>Piece color</translation>
+        <translation>Piece түс</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="170"/>
@@ -7037,27 +7037,27 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="188"/>
         <source>Smart placement</source>
-        <translation>Smart placement</translation>
+        <translation>Smart жайгаштыруу</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="34"/>
         <source>Window frame</source>
-        <translation>Window frame</translation>
+        <translation>Window кадр</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="42"/>
         <source>Elephants in their own window</source>
-        <translation>Elephants in their own window</translation>
+        <translation>Elephants ичинде their own терезе</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="50"/>
         <source>Realistic elephant</source>
-        <translation>Realistic elephant</translation>
+        <translation>Realistic пил</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="58"/>
         <source>Camera window size</source>
-        <translation>Camera window size</translation>
+        <translation>Camera терезе өлчөм</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="76"/>
@@ -7067,12 +7067,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="94"/>
         <source>Elephant speed</source>
-        <translation>Elephant speed</translation>
+        <translation>Elephant ылдамдык</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="112"/>
         <source>Elephant size</source>
-        <translation>Elephant size</translation>
+        <translation>Elephant өлчөм</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="130"/>
@@ -7082,7 +7082,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="156"/>
         <source>Stretch to the frame</source>
-        <translation>Stretch to the frame</translation>
+        <translation>Stretch   кадр</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="37"/>
@@ -7127,27 +7127,27 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="29"/>
         <source>Horizontal position (%)</source>
-        <translation>Horizontal position (%)</translation>
+        <translation>Horizontal жайгашуу (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="48"/>
         <source>Vertical position (%)</source>
-        <translation>Vertical position (%)</translation>
+        <translation>Vertical жайгашуу (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="67"/>
         <source>Ball size (%)</source>
-        <translation>Ball size (%)</translation>
+        <translation>Ball өлчөм (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="86"/>
         <source>Mirror rows</source>
-        <translation>Mirror rows</translation>
+        <translation>Mirror саптар</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="105"/>
         <source>Spin speed (°/s)</source>
-        <translation>Spin speed (°/s)</translation>
+        <translation>Spin ылдамдык (°/s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="124"/>
@@ -7162,7 +7162,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="162"/>
         <source>Light spot size (%)</source>
-        <translation>Light spot size (%)</translation>
+        <translation>Light spot өлчөм (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="181"/>
@@ -7172,12 +7172,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="200"/>
         <source>Room darkness (%)</source>
-        <translation>Room darkness (%)</translation>
+        <translation>Room караңгылык (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="219"/>
         <source>Video in the mirrors (%)</source>
-        <translation>Video in the mirrors (%)</translation>
+        <translation>Video ичинде  күзгүлөр (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="238"/>
