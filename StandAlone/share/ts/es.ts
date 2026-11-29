@@ -6882,7 +6882,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="167"/>
         <source>The loop is stored at this height or lower and scaled up when played. Estimated memory: %1 MiB (30 FPS, 16:9).</source>
-        <translation>El bucle se almacena a esta altura o inferior y se amplía al reproducirse. Memoria estimada: 1 MiB (30 FPS, 16:9).</translation>
+        <translation>El bucle se almacena a esta altura o inferior y se amplía al reproducirse. Memoria estimada: %1 MiB (30 FPS, 16:9).</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="30"/>
