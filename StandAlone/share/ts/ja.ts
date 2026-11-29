@@ -150,12 +150,12 @@
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="28"/>
         <source>Audio Encoder Options</source>
-        <translation type="unfinished"></translation>
+        <translation>音声エンコーダーのオプション</translation>
     </message>
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="205"/>
         <source>Show advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>詳細オプションを表示</translation>
     </message>
 </context>
 <context>
@@ -405,19 +405,19 @@
         <location filename="../qml/ColorSchemeAddEdit.qml" line="639"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="919"/>
         <source>Ok</source>
-        <translation type="unfinished"></translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="647"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="927"/>
         <source>Warning</source>
-        <translation type="unfinished"></translation>
+        <translation>警告</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="655"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="935"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="680"/>
@@ -464,7 +464,7 @@
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="688"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>状態</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="704"/>
@@ -730,109 +730,109 @@
     <message>
         <location filename="../qml/CompositionConfig.qml" line="28"/>
         <source>Composition</source>
-        <translation type="unfinished"></translation>
+        <translation>合成</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="29"/>
         <source>Configure the canvas, the output resolution, and the frame rate.</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンバス、出力解像度、フレームレートを設定します。</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="130"/>
         <source>Orientation</source>
-        <translation type="unfinished"></translation>
+        <translation>向き</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="131"/>
         <source>Landscape</source>
-        <translation type="unfinished"></translation>
+        <translation>横向き</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="131"/>
         <source>Portrait</source>
-        <translation type="unfinished"></translation>
+        <translation>縦向き</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="158"/>
         <location filename="../qml/CompositionConfig.qml" line="177"/>
         <source>Canvas resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンバスの解像度</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="215"/>
         <source>Custom</source>
-        <translation type="unfinished">カスタム</translation>
+        <translation>カスタム</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="264"/>
         <source>%1×%2 @ %3 FPS</source>
-        <translation type="unfinished"></translation>
+        <translation>%1×%2 @ %3 FPS</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="231"/>
         <location filename="../qml/CompositionConfig.qml" line="250"/>
         <source>Output resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>出力解像度</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="219"/>
         <source>%1×%2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1×%2</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="270"/>
         <source>same as the canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンバスと同じ</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="277"/>
         <source>Canvas color</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンバスの色</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="279"/>
         <source>Choose the canvas color</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンバスの色を選択</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="293"/>
         <source>Advanced settings</source>
-        <translation type="unfinished">詳細設定</translation>
+        <translation>詳細設定</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="306"/>
         <source>Canvas size</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンバスのサイズ</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="324"/>
         <source>Width</source>
-        <translation type="unfinished">幅</translation>
+        <translation>幅</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="353"/>
         <source>Height</source>
-        <translation type="unfinished">高さ</translation>
+        <translation>高さ</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="382"/>
         <source>Frame rate</source>
-        <translation type="unfinished">フレームレート</translation>
+        <translation>フレームレート</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="406"/>
         <source>Canvas output buffers</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンバス出力バッファー</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="417"/>
         <source>Enable asynchronous read</source>
-        <translation type="unfinished"></translation>
+        <translation>非同期読み取りを有効にする</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="433"/>
         <source>Output buffers</source>
-        <translation type="unfinished"></translation>
+        <translation>出力バッファー</translation>
     </message>
 </context>
 <context>
@@ -859,32 +859,32 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="30"/>
         <source>Install the new version?</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいバージョンをインストールしますか？</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="31"/>
         <source>Run the new version?</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいバージョンを起動しますか？</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="54"/>
         <source>Android will ask you to confirm the installation, and Webcamoid will close when it starts. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Androidでインストールの確認が求められます。インストールが始まるとWebcamoidは終了します。配信、録画中、または重要な作業中の場合は、先に終了してください。&amp;lt;br /&amp;gt;&amp;lt;br /&amp;gt;今すぐ新しいバージョンをインストールしますか？</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="56"/>
         <source>Webcamoid will close and the installer will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Webcamoidは終了し、インストーラーが起動します。配信、録画中、または重要な作業中の場合は、先に終了してください。&amp;lt;br /&amp;gt;&amp;lt;br /&amp;gt;今すぐ新しいバージョンをインストールしますか？</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="58"/>
         <source>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Macで新しいバージョンをコンパイルしてインストールするため、ターミナルウィンドウが開きます。時間がかかる場合があり、管理者パスワードの入力を求められることがあります。その間もWebcamoidを使用できます。コンパイルが終わると、インストールを完了するためにWebcamoidを終了するよう求められます。&amp;lt;br /&amp;gt;&amp;lt;br /&amp;gt;今すぐ開始しますか？</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="60"/>
         <source>Webcamoid will close and the new version will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to run the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Webcamoidは終了し、新しいバージョンが起動します。配信、録画中、または重要な作業中の場合は、先に終了してください。&amp;lt;br /&amp;gt;&amp;lt;br /&amp;gt;今すぐ新しいバージョンを起動しますか？</translation>
     </message>
 </context>
 <context>
@@ -893,7 +893,7 @@
         <location filename="../../src/dailybuilds.cpp" line="374"/>
         <location filename="../../src/dailybuilds.cpp" line="543"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation type="unfinished"></translation>
+        <translation>GitHubのセッションの有効期限が切れました。もう一度サインインしてください</translation>
     </message>
 </context>
 <context>
@@ -1003,7 +1003,7 @@
     <message>
         <location filename="../qml/EncodingConfig.qml" line="29"/>
         <source>Encoding</source>
-        <translation type="unfinished"></translation>
+        <translation>エンコード</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="30"/>
