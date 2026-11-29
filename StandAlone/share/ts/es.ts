@@ -405,19 +405,19 @@
         <location filename="../qml/ColorSchemeAddEdit.qml" line="639"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="919"/>
         <source>Ok</source>
-        <translation type="unfinished"></translation>
+        <translation>Aceptar</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="647"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="927"/>
         <source>Warning</source>
-        <translation type="unfinished"></translation>
+        <translation>Advertencia</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="655"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="935"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>Error</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="680"/>
@@ -464,7 +464,7 @@
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="688"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Estado</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="704"/>
@@ -777,7 +777,7 @@
     <message>
         <location filename="../qml/CompositionConfig.qml" line="219"/>
         <source>%1×%2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1×%2</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="270"/>
@@ -859,32 +859,32 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="30"/>
         <source>Install the new version?</source>
-        <translation type="unfinished"></translation>
+        <translation>¿Instalar la nueva versión?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="31"/>
         <source>Run the new version?</source>
-        <translation type="unfinished"></translation>
+        <translation>¿Ejecutar la nueva versión?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="54"/>
         <source>Android will ask you to confirm the installation, and Webcamoid will close when it starts. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Android le pedirá que confirme la instalación y Webcamoid se cerrará cuando esta comience. Si está transmitiendo, grabando o haciendo algo importante, termínelo primero.&lt;br /&gt;&lt;br /&gt;¿Desea instalar la nueva versión ahora?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="56"/>
         <source>Webcamoid will close and the installer will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Webcamoid se cerrará y se iniciará el instalador. Si está transmitiendo, grabando o haciendo algo importante, termínelo primero.&lt;br /&gt;&lt;br /&gt;¿Desea instalar la nueva versión ahora?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="58"/>
         <source>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Se abrirá una ventana de Terminal para compilar e instalar la nueva versión en su Mac. Esto puede llevar bastante tiempo y es posible que se le solicite la contraseña de administrador. Mientras tanto, puede seguir usando Webcamoid. Cuando termine la compilación, el instalador le pedirá que cierre la aplicación para completar la instalación.&lt;br /&gt;&lt;br /&gt;¿Desea comenzar ahora?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="60"/>
         <source>Webcamoid will close and the new version will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to run the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Webcamoid se cerrará y se iniciará la nueva versión. Si está transmitiendo, grabando o haciendo algo importante, termínelo primero.&lt;br /&gt;&lt;br /&gt;¿Desea ejecutar la nueva versión ahora?</translation>
     </message>
 </context>
 <context>
@@ -893,7 +893,7 @@
         <location filename="../../src/dailybuilds.cpp" line="374"/>
         <location filename="../../src/dailybuilds.cpp" line="543"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation type="unfinished"></translation>
+        <translation>Su sesión de GitHub ha caducado. Vuelva a iniciar sesión.</translation>
     </message>
 </context>
 <context>
@@ -1184,12 +1184,12 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="107"/>
         <source>Cannot write %1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>No se puede escribir %1: %2</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="137"/>
         <source>Download canceled</source>
-        <translation type="unfinished"></translation>
+        <translation>Descarga cancelada</translation>
     </message>
 </context>
 <context>
@@ -1197,12 +1197,12 @@
     <message>
         <location filename="../../src/githubauth.cpp" line="188"/>
         <source>Missing GitHub client ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Falta el ID de cliente de GitHub</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="220"/>
         <source>No valid refresh token</source>
-        <translation type="unfinished"></translation>
+        <translation>No hay un token de actualización válido</translation>
     </message>
 </context>
 <context>
@@ -1210,12 +1210,12 @@
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="263"/>
         <source>Daily builds are not available for this platform</source>
-        <translation type="unfinished"></translation>
+        <translation>Las versiones diarias no están disponibles para esta plataforma</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="273"/>
         <source>You are not signed in</source>
-        <translation type="unfinished"></translation>
+        <translation>No ha iniciado sesión</translation>
     </message>
 </context>
 <context>
@@ -1716,715 +1716,715 @@
         <location filename="../../../libAvKys/ExtraPlugins/Aging/src/aging.cpp" line="25"/>
         <source>Aging</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Aging)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Envejecimiento</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AnalogTV/src/analogtv.cpp" line="25"/>
         <source>Analog TV</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AnalogTV)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Televisión analógica</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/src/audiometer.cpp" line="25"/>
         <source>Audio Level Meter</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioMeter)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Medidor de nivel de audio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/src/audiowarp.cpp" line="25"/>
         <source>Audio Radial Warp</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioWarp)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Distorsión radial de audio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cartoon/src/cartoon.cpp" line="25"/>
         <source>Cartoonify</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cartoon)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Efecto de caricatura</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Charify/src/charify.cpp" line="27"/>
         <source>ASCII art</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Charify)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Arte ASCII</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cinema/src/cinema.cpp" line="25"/>
         <source>Cinema</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cinema)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Cine</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorFilter/src/colorfilter.cpp" line="25"/>
         <source>Color Filter</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorFilter)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Filtro de color</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorKey/src/colorkey.cpp" line="27"/>
         <source>Color Key</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorKey)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Clave de color</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorReplace/src/colorreplace.cpp" line="25"/>
         <source>Replace Color</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorReplace)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Reemplazar color</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorTap/src/colortap.cpp" line="25"/>
         <source>Color from Palette</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorTap)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Color de una paleta</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorTransform/src/colortransform.cpp" line="25"/>
         <source>Color Matrix Transform</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorTransform)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Transformación de matriz de color</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Convolve/src/convolve.cpp" line="25"/>
         <source>Convolve Matrix</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Convolve)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Matriz de convolución</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/src/cube.cpp" line="25"/>
         <source>Cube</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cube)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Cubo</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DelayGrab/src/delaygrab.cpp" line="27"/>
         <source>Delay Grab</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/DelayGrab)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Captura retardada</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Denoise/src/denoise.cpp" line="25"/>
         <source>Denoise</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Denoise)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Reducción de ruido</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Dice/src/dice.cpp" line="25"/>
         <source>Dice</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Dice)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Dados</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/src/discoball.cpp" line="25"/>
         <source>Disco Ball</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/DiscoBall)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Bola de discoteca</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Distort/src/distort.cpp" line="25"/>
         <source>Distort</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Distort)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Distorsionar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Dizzy/src/dizzy.cpp" line="25"/>
         <source>Stoned</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Dizzy)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Drogado</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Equalize/src/equalize.cpp" line="25"/>
         <source>Equalize</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Equalize)</extracomment>
-        <translation type="unfinished">Ecualizar</translation>
+        <translation>Ecualizar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/src/facedetect.cpp" line="27"/>
         <source>Face Detection</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FaceDetect)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Detección de rostros</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceTrack/src/facetrack.cpp" line="25"/>
         <source>Face Tracking</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FaceTrack)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Seguimiento de rostros</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FalseColor/src/falsecolor.cpp" line="25"/>
         <source>False Color</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FalseColor)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Falso color</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/src/fire.cpp" line="27"/>
         <source>Fire</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Fire)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Fuego</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FrameOverlap/src/frameoverlap.cpp" line="25"/>
         <source>Kung Fu Master</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FrameOverlap)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Maestro de kung-fu</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/src/freezeframe.cpp" line="27"/>
         <source>Freeze Frame</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FreezeFrame)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Congelar fotograma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/src/glitch.cpp" line="25"/>
         <source>Glitch</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Glitch)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Glitch</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Halftone/src/halftone.cpp" line="25"/>
         <source>Dithering</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Halftone)</extracomment>
-        <translation type="unfinished">Difuminado</translation>
+        <translation>Tramado</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Hypnotic/src/hypnotic.cpp" line="27"/>
         <source>Hypnotic</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Hypnotic)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Hipnótico</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Implode/src/implode.cpp" line="25"/>
         <source>Implode</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Implode)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Implosionar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/src/kaleidoscope.cpp" line="25"/>
         <source>Kaleidoscope</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Kaleidoscope)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Caleidoscopio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/src/lensdistortion.cpp" line="25"/>
         <source>Lens Distortion</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/LensDistortion)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Distorsión de lente</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Life/src/life.cpp" line="25"/>
         <source>Life Game</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Life)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Juego de la vida</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LocalStreaming/ffmpeg/src/localstreamingffmpeg.cpp" line="25"/>
         <source>Local video streaming using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (LocalStreaming/Framework/FFmpegLocal)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Transmisión local de video mediante FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Matrix/src/matrix.cpp" line="25"/>
         <source>Matrix</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Matrix)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Matriz</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/MatrixTransform/src/matrixtransform.cpp" line="25"/>
         <source>Matrix Transform</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/MatrixTransform)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Transformación de matriz</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Nervous/src/nervous.cpp" line="25"/>
         <source>Nervous</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Nervous)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Nervioso</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/OilPaint/src/oilpaint.cpp" line="25"/>
         <source>Oil Paint</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/OilPaint)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Pintura al óleo</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Otsu/src/otsu.cpp" line="25"/>
         <source>Otsu threshold</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Otsu)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Umbral de Otsu</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Photocopy/src/photocopy.cpp" line="25"/>
         <source>PhotoCopy</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/PhotoCopy)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Fotocopia</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Quark/src/quark.cpp" line="25"/>
         <source>Quark</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Quark)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Quark</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/src/radar.cpp" line="25"/>
         <source>Radar</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Radar)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Radar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radiactive/src/radiactive.cpp" line="27"/>
         <source>Radiactivity</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Radiactive)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Radiactividad</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Ripple/src/ripple.cpp" line="27"/>
         <source>Water</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Ripple)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Agua</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Saturated/src/saturated.cpp" line="25"/>
         <source>Saturated Colors</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Saturated)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Colores saturados</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ScanLines/src/scanlines.cpp" line="25"/>
         <source>Scan Lines</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ScanLines)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Líneas de barrido</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/src/shagadelic.cpp" line="25"/>
         <source>Psychedelic</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Shagadelic)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Psicodélico</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Streaming/ffmpeg/src/videostreamingffmpeg.cpp" line="25"/>
         <source>FFmpeg video streaming</source>
         <extracomment>Name of the plugin or video effect (VideoStreaming/Framework/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Transmisión de video mediante FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Swirl/src/swirl.cpp" line="25"/>
         <source>Swirl</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Swirl)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Remolino</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/src/temple.cpp" line="25"/>
         <source>Temple</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Temple)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Templo</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/src/tetromino.cpp" line="25"/>
         <source>Tetromino</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Tetromino)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tetrominó</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Warhol/src/warhol.cpp" line="25"/>
         <source>Warhol</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Warhol)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Warhol</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Warp/src/warp.cpp" line="25"/>
         <source>Warp</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Warp)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Deformación</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/src/wave.cpp" line="25"/>
         <source>Wave</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Wave)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Onda</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AdjustHSL/src/adjusthsl.cpp" line="25"/>
         <source>Adjust HSL</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AdjustHSL)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Ajustar HSL</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AspectRatio/src/aspectratio.cpp" line="25"/>
         <source>Aspect ratio</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AspectRatio)</extracomment>
-        <translation type="unfinished">Relación de aspecto</translation>
+        <translation>Relación de aspecto</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/alsa/src/plugin.cpp" line="25"/>
         <source>Capture audio using ALSA</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/ALSA)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar audio mediante ALSA</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/androidaudio/src/plugin.cpp" line="25"/>
         <source>Play and capture audio using Android JNI Audio API</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/AndroidJNI)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Reproducir y capturar audio mediante la API Android JNI Audio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/audiodevice.cpp" line="25"/>
         <source>Capture audio from system devices</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar audio de los dispositivos del sistema</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/ndkaudio/src/plugin.cpp" line="25"/>
         <source>Play and capture audio using Android NDK Audio API</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/NDKAudio)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Reproducir y capturar audio mediante la API Android NDK Audio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/pipewire/src/plugin.cpp" line="27"/>
         <source>Capture audio using PipeWire</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PipeWire)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar audio mediante PipeWire</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/portaudio/src/plugin.cpp" line="25"/>
         <source>Capture audio using PortAudio</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PortAudio)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar audio mediante PortAudio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/pulseaudio/src/plugin.cpp" line="25"/>
         <source>Capture audio using PulseAudio</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PulseAudio)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar audio mediante PulseAudio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/wasapi/src/plugin.cpp" line="25"/>
         <source>Capture audio using WASAPI</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/WASAPI)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar audio mediante WASAPI</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Blur/src/blur.cpp" line="25"/>
         <source>Blur</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Blur)</extracomment>
-        <translation type="unfinished">Desenfoque</translation>
+        <translation>Desenfocar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ChangeHSL/src/changehsl.cpp" line="25"/>
         <source>HSL Transform</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ChangeHSL)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Transformación HSL</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Audio/Encoders/ffmpeg/src/audioencoderffmpeg.cpp" line="25"/>
         <source>FFmpeg audio encoders</source>
         <extracomment>Name of the plugin or video effect (AudioEncoder/Framework/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Codificadores de audio FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Format/Muxers/ffmpeg/src/videomuxerffmpeg.cpp" line="25"/>
         <source>FFmpeg video muxer</source>
         <extracomment>Name of the plugin or video effect (VideoMuxer/Framework/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Multiplexor de video FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Video/Encoders/ffmpeg/src/videoencoderffmpeg.cpp" line="25"/>
         <source>FFmpeg video encoders</source>
         <extracomment>Name of the plugin or video effect (VideoEncoder/Framework/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Codificadores de video FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/src/colorsrc.cpp" line="25"/>
         <source>Use a solid color as a source</source>
         <extracomment>Name of the plugin or video effect (VideoSource/ColorSrc)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Usar un color sólido como fuente</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Contrast/src/contrast.cpp" line="25"/>
         <source>Contrast</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Contrast)</extracomment>
-        <translation type="unfinished">Contraste</translation>
+        <translation>Contraste</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Crop/src/crop.cpp" line="25"/>
         <source>Crop</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Crop)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Recortar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/desktopcapture.cpp" line="25"/>
         <source>Capture video frames from the screen</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar fotogramas de video de la pantalla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/ffmpeg/src/plugin.cpp" line="27"/>
         <source>Capture screen using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar la pantalla mediante FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/pipewire/src/plugin.cpp" line="28"/>
         <source>Capture screen using PipeWire framework</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/PipeWire)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar la pantalla mediante el framework PipeWire</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/qtscreen/src/plugin.cpp" line="25"/>
         <source>Capture screen using Qt framework</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/QtScreen)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar la pantalla mediante el framework Qt</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/wlroots/src/plugin.cpp" line="29"/>
         <source>Capture screen on wlroots-based Wayland compositors using wlr-screencopy protocol</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/wlroots)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar la pantalla en compositores Wayland basados en wlroots mediante el protocolo wlr-screencopy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/xlib/src/plugin.cpp" line="31"/>
         <source>Capture screen using Xlib</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/Xlib)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar la pantalla mediante Xlib</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Edge/src/edge.cpp" line="25"/>
         <source>Edge Detection</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Edge)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Detección de bordes</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Emboss/src/emboss.cpp" line="25"/>
         <source>Emboss</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Emboss)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Relieve</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/FillAudioGaps/src/fillaudiogaps.cpp" line="25"/>
         <source>Fill audio frames with the missing samples</source>
         <extracomment>Name of the plugin or video effect (AudioFilter/FillAudioGaps)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Completar los samples faltantes de los fotogramas de audio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Flip/src/flip.cpp" line="25"/>
         <source>Flip</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Flip)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Voltear</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Gamma/src/gamma.cpp" line="25"/>
         <source>Gamma</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Gamma)</extracomment>
-        <translation type="unfinished">Gamma</translation>
+        <translation>Gamma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/GrayScale/src/grayscale.cpp" line="25"/>
         <source>Black &amp; White</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/GrayScale)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Blanco y negro</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ImageSrc/src/imagesrc.cpp" line="25"/>
         <source>Use a static picture as a source</source>
         <extracomment>Name of the plugin or video effect (VideoSource/ImageSrc)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Usar una imagen estática como fuente</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Invert/src/invert.cpp" line="25"/>
         <source>Invert</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Invert)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Invertir</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/MultiSrc/src/ffmpeg/src/plugin.cpp" line="25"/>
         <source>Capture video and audio from a file using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (MultimediaSource/MultiSrc/Impl/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar video y audio de un archivo mediante FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/MultiSrc/src/multisrc.cpp" line="25"/>
         <source>Capture video and audio from a file</source>
         <extracomment>Name of the plugin or video effect (MultimediaSource/MultiSrc)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar video y audio de un archivo</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Normalize/src/normalize.cpp" line="25"/>
         <source>Normalize</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Normalize)</extracomment>
-        <translation type="unfinished">Normalizar</translation>
+        <translation>Normalizar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/PacketSync/src/packetsync.cpp" line="25"/>
         <source>Sort audio and video packets in time</source>
         <extracomment>Name of the plugin or video effect (Utils/PacketSync)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Ordenar temporalmente los paquetes de audio y video</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Pixelate/src/pixelate.cpp" line="25"/>
         <source>Pixelate</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Pixelate)</extracomment>
-        <translation type="unfinished">Pixelado</translation>
+        <translation>Pixelar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="25"/>
         <source>AVX optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/AVX)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizaciones AVX para la biblioteca principal</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="27"/>
         <source>AVX2 optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/AVX2)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizaciones AVX2 para la biblioteca principal</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="29"/>
         <source>MMX optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/MMX)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizaciones MMX para la biblioteca principal</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="31"/>
         <source>NEON optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/NEON)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizaciones NEON para la biblioteca principal</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="33"/>
         <source>RISC-V Vector Extension optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/RVV)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizaciones RISC-V Vector Extension para la biblioteca principal</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="35"/>
         <source>SSE optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizaciones SSE para la biblioteca principal</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="37"/>
         <source>SSE2 optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE2)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizaciones SSE2 para la biblioteca principal</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="39"/>
         <source>SSE4.1 optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE4.1)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizaciones SSE4.1 para la biblioteca principal</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="41"/>
         <source>SVE optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SVE)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizaciones SVE para la biblioteca principal</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SwapRB/src/swaprb.cpp" line="25"/>
         <source>Swap red and blue</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/SwapRB)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Intercambiar rojo y azul</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Temperature/src/temperature.cpp" line="25"/>
         <source>Temperature</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Temperature)</extracomment>
-        <translation type="unfinished">Temperatura</translation>
+        <translation>Temperatura</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/src/textsrc.cpp" line="27"/>
         <source>Use styled text as a source</source>
         <extracomment>Name of the plugin or video effect (VideoSource/TextSrc)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Usar texto con formato como fuente</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/androidcamera/src/plugin.cpp" line="25"/>
         <source>Capture video using Android JNI Camera API</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/AndroidJNI)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar video mediante la API Android JNI Camera</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/dshow/src/plugin.cpp" line="25"/>
         <source>Capture video using DirectShow</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/DirectShow)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar video mediante DirectShow</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/mediafoundation/src/plugin.cpp" line="25"/>
         <source>Capture video using Microsoft Media Foundation</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/MicrosoftMediaFoundation)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar video mediante Microsoft Media Foundation</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/ndkcamera/src/plugin.cpp" line="25"/>
         <source>Capture video using Android NDK Camera API</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/AndroidNDK)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar video mediante la API Android NDK Camera</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/pipewire/src/plugin.cpp" line="27"/>
         <source>Capture video using PipeWire</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/PipeWire)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar video mediante PipeWire</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/qtcamera/src/plugin.cpp" line="25"/>
         <source>Capture camera using Qt framework</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/QtCamera)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar video mediante el framework Qt</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/v4l2sys/src/plugin.cpp" line="25"/>
         <source>Capture video using V4L2</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/V4L2)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar video mediante V4L2</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/v4l2sys/src/plugin.cpp" line="27"/>
         <source>Capture video using V4L2 with wrapper library</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/libV4L2)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar video mediante V4L2 con biblioteca wrapper</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/convert/ffmpeg/src/plugin.cpp" line="25"/>
         <source>Convert video frames using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Convert/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Convertir fotogramas de video mediante FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/videocapture.cpp" line="25"/>
         <source>Capture video from a camera</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar video de una cámara</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Vignette/src/vignette.cpp" line="25"/>
         <source>Vignette</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Vignette)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Viñeta</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/akvcam/src/plugin.cpp" line="25"/>
         <source>Create a virtual camera using akvcam driver</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera/Impl/AkVCam)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Crear una cámara virtual mediante el controlador akvcam</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/v4l2lb/src/plugin.cpp" line="25"/>
         <source>Create a virtual camera using v4l2loopback driver</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera/Impl/v4l2loopback)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Crear una cámara virtual mediante el controlador v4l2loopback</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/virtualcamera.cpp" line="27"/>
         <source>Create a virtual camera to share with other programs</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Crear una cámara virtual para compartirla con otros programas</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/src/zoom.cpp" line="25"/>
         <source>Zoom</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Zoom)</extracomment>
-        <translation type="unfinished">Zoom</translation>
+        <translation>Zoom</translation>
     </message>
 </context>
 <context>
@@ -2655,12 +2655,12 @@
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="184"/>
         <source>Cannot create %1</source>
-        <translation type="unfinished"></translation>
+        <translation>No se puede crear %1</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="200"/>
         <source>Cannot make %1 executable</source>
-        <translation type="unfinished"></translation>
+        <translation>No se puede hacer que %1 sea ejecutable</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="213"/>
@@ -2668,112 +2668,112 @@
         <location filename="../../src/dailybuildinstaller.cpp" line="276"/>
         <location filename="../../src/dailybuildinstaller.cpp" line="293"/>
         <source>Cannot start the installer %1</source>
-        <translation type="unfinished"></translation>
+        <translation>No se puede iniciar el instalador %1</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="236"/>
         <source>Cannot share %1 with the installer</source>
-        <translation type="unfinished"></translation>
+        <translation>No se puede compartir %1 con el instalador</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="303"/>
         <source>Cannot find %1</source>
-        <translation type="unfinished"></translation>
+        <translation>No se puede encontrar %1</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="169"/>
         <source>Invalid download address</source>
-        <translation type="unfinished"></translation>
+        <translation>Dirección de descarga no válida</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="176"/>
         <source>You are not signed in</source>
-        <translation type="unfinished"></translation>
+        <translation>No ha iniciado sesión</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="235"/>
         <source>Cannot write the downloaded file: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>No se puede escribir el archivo descargado: %1</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="242"/>
         <source>The file is too large</source>
-        <translation type="unfinished"></translation>
+        <translation>El archivo es demasiado grande</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="268"/>
         <source>Invalid redirection</source>
-        <translation type="unfinished"></translation>
+        <translation>Redirección no válida</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="275"/>
         <source>Refusing an insecure redirection</source>
-        <translation type="unfinished"></translation>
+        <translation>Se rechaza una redirección no segura</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="288"/>
         <source>Your account has no access to this build</source>
-        <translation type="unfinished"></translation>
+        <translation>Su cuenta no tiene acceso a esta compilación</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="301"/>
         <source>The downloaded file has an unexpected size</source>
-        <translation type="unfinished"></translation>
+        <translation>El archivo descargado tiene un tamaño inesperado</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="311"/>
         <source>The downloaded file is corrupt (checksum mismatch)</source>
-        <translation type="unfinished"></translation>
+        <translation>El archivo descargado está dañado (la suma de comprobación no coincide)</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="323"/>
         <source>Cannot save the file as %1</source>
-        <translation type="unfinished"></translation>
+        <translation>No se puede guardar el archivo como %1</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="333"/>
         <location filename="../../src/githubauth.cpp" line="389"/>
         <source>The code expired, please try again</source>
-        <translation type="unfinished"></translation>
+        <translation>El código ha caducado, vuelva a intentarlo</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="369"/>
         <location filename="../../src/githubauth.cpp" line="418"/>
         <location filename="../../src/githubdailybuilds.cpp" line="420"/>
         <source>Invalid response from GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Respuesta no válida de GitHub</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="392"/>
         <source>Authorization was denied</source>
-        <translation type="unfinished"></translation>
+        <translation>Se denegó la autorización</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="427"/>
         <source>The daily build for this platform is not available right now</source>
-        <translation type="unfinished"></translation>
+        <translation>La compilación diaria para esta plataforma no está disponible en este momento</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="456"/>
         <location filename="../../src/githubdailybuilds.cpp" line="532"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation type="unfinished"></translation>
+        <translation>Su sesión de GitHub ha caducado. Vuelva a iniciar sesión.</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="465"/>
         <source>GitHub rate limit reached, try again later</source>
-        <translation type="unfinished"></translation>
+        <translation>Se alcanzó el límite de solicitudes de GitHub. Inténtelo de nuevo más tarde.</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="468"/>
         <location filename="../../src/githubdailybuilds.cpp" line="476"/>
         <source>Your account has no access to the daily builds</source>
-        <translation type="unfinished"></translation>
+        <translation>Su cuenta no tiene acceso a las compilaciones diarias</translation>
     </message>
     <message>
         <location filename="../../src/dailybuilds.cpp" line="416"/>
         <source>Allow Webcamoid to install apps in the Android settings that just opened, then try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Permita que Webcamoid instale aplicaciones en los ajustes de Android que se acaban de abrir y vuelva a intentarlo.</translation>
     </message>
 </context>
 <context>
@@ -3129,243 +3129,243 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="118"/>
         <source>%1 MB</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="123"/>
         <source>Built on %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Compilado el %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="127"/>
         <source>commit %1</source>
-        <translation type="unfinished"></translation>
+        <translation>commit %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="144"/>
         <source>Downloading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Descargando...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="148"/>
         <source>Update ready to install</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualización lista para instalar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="149"/>
         <source>Download ready</source>
-        <translation type="unfinished">Descarga realizada</translation>
+        <translation>Descarga lista</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="153"/>
         <source>A newer daily build was skipped</source>
-        <translation type="unfinished"></translation>
+        <translation>Se omitió una compilación diaria más reciente</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="154"/>
         <source>New daily build available</source>
-        <translation type="unfinished"></translation>
+        <translation>Nueva compilación diaria disponible</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="157"/>
         <source>You have the latest daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Tiene la última compilación diaria</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="160"/>
         <source>You are using a build newer than the daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Está usando una compilación más reciente que la compilación diaria</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="162"/>
         <source>Latest daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Última compilación diaria</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="169"/>
         <source>Never</source>
-        <translation type="unfinished">Nunca</translation>
+        <translation>Nunca</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="213"/>
         <source>Update channel</source>
-        <translation type="unfinished"></translation>
+        <translation>Canal de actualización</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="222"/>
         <source>Stable releases</source>
-        <translation type="unfinished"></translation>
+        <translation>Versiones estables</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="230"/>
         <source>Recommended for most people. Available to everyone.</source>
-        <translation type="unfinished"></translation>
+        <translation>Recomendadas para la mayoría de los usuarios. Disponibles para todos.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="247"/>
         <source>Daily builds</source>
-        <translation type="unfinished"></translation>
+        <translation>Compilaciones diarias</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="280"/>
         <source>Sponsors</source>
-        <translation type="unfinished"></translation>
+        <translation>Patrocinadores</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation type="unfinished"></translation>
+        <translation>Las últimas compilaciones de desarrollo, actualizadas a diario. ¿Aún no es patrocinador? &lt;a href=&quot;sponsor&quot;&gt;Conviértase en patrocinador&lt;/a&gt; para desbloquearlas.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
         <source>GitHub account</source>
-        <translation type="unfinished"></translation>
+        <translation>Cuenta de GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="313"/>
         <source>Sign in with the GitHub account you sponsor with to download the daily builds.</source>
-        <translation type="unfinished"></translation>
+        <translation>Inicie sesión con la cuenta de GitHub con la que patrocina el proyecto para descargar las compilaciones diarias.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="317"/>
         <source>Sign in with GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Iniciar sesión con GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="331"/>
         <source>Contacting GitHub...</source>
-        <translation type="unfinished"></translation>
+        <translation>Contactando con GitHub...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="332"/>
         <source>Open GitHub and enter this code to sign in:</source>
-        <translation type="unfinished"></translation>
+        <translation>Abra GitHub e introduzca este código para iniciar sesión:</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="356"/>
         <source>Copy code</source>
-        <translation type="unfinished"></translation>
+        <translation>Copiar código</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="365"/>
         <source>Open GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="384"/>
         <source>Waiting for authorization... the code expires in %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Esperando autorización... el código caduca en %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="390"/>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="504"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="404"/>
         <source>Signed in with GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Sesión iniciada con GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="405"/>
         <source>Signed in as &lt;b&gt;%1&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Sesión iniciada como &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="412"/>
         <source>Sign out</source>
-        <translation type="unfinished"></translation>
+        <translation>Cerrar sesión</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="419"/>
         <source>This system has no secure storage for credentials, so your session will not be saved. You will have to sign in again the next time you check for updates after restarting Webcamoid.</source>
-        <translation type="unfinished"></translation>
+        <translation>Este sistema no dispone de un almacenamiento seguro para credenciales, por lo que su sesión no se guardará. Tendrá que volver a iniciar sesión la próxima vez que busque actualizaciones después de reiniciar Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Asegúrese de patrocinar el proyecto y de haber aceptado la invitación al repositorio privado. &lt;a href=&quot;sponsor&quot;&gt;Conviértase en patrocinador&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>
         <source>Daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Compilación diaria</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="464"/>
         <source>Checking for the latest daily build...</source>
-        <translation type="unfinished"></translation>
+        <translation>Buscando la última compilación diaria...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="514"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Descarga completada y verificada. Android le pedirá que confirme la instalación.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="516"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Descarga completada y verificada. Webcamoid se cerrará para ejecutar el instalador.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="518"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Descarga completada y verificada. La nueva versión se compilará e instalará desde una ventana de Terminal; mientras tanto, puede seguir usando Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="520"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation type="unfinished"></translation>
+        <translation>Descarga completada y verificada. Webcamoid se cerrará para ejecutar la nueva versión.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="528"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>El instalador se está ejecutando en Terminal. Cuando termine la compilación, le pedirá que cierre Webcamoid para completar la instalación.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="538"/>
         <source>Run again</source>
-        <translation type="unfinished"></translation>
+        <translation>Ejecutar de nuevo</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="540"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="541"/>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>Ejecutar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="551"/>
         <source>Show in folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar en la carpeta</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="564"/>
         <source>Download</source>
-        <translation type="unfinished"></translation>
+        <translation>Descargar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="573"/>
         <source>Open downloads page</source>
-        <translation type="unfinished"></translation>
+        <translation>Abrir la página de descargas</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="580"/>
         <source>Skip this build</source>
-        <translation type="unfinished"></translation>
+        <translation>Omitir esta compilación</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="599"/>
         <source>&lt;b&gt;Last checked&lt;/b&gt;: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Última comprobación&lt;/b&gt;: %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="605"/>
         <source>Check now</source>
-        <translation type="unfinished"></translation>
+        <translation>Comprobar ahora</translation>
     </message>
 </context>
 <context>
@@ -3373,7 +3373,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="42"/>
         <source>New daily build available!</source>
-        <translation type="unfinished"></translation>
+        <translation>¡Nueva compilación diaria disponible!</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="32"/>
@@ -3383,32 +3383,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="36"/>
         <source>Downloading the new daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Descargando la nueva compilación diaria</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="38"/>
         <source>New daily build ready</source>
-        <translation type="unfinished"></translation>
+        <translation>Nueva compilación diaria lista</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="40"/>
         <source>The download failed</source>
-        <translation type="unfinished"></translation>
+        <translation>La descarga falló</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="116"/>
         <source>%1 MB</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="121"/>
         <source>%1% of %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1% de %2</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="178"/>
         <source>A new daily build is available (commit %1). Download it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Hay una nueva compilación diaria disponible (commit %1). ¿Desea descargarla ahora?</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="180"/>
@@ -3418,32 +3418,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="188"/>
         <source>Downloading and verifying the new build. You can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Descargando y verificando la nueva compilación. Mientras tanto, puede seguir usando Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="209"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Descarga completada y verificada. Android le pedirá que confirme la instalación.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="211"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Descarga completada y verificada. Webcamoid se cerrará para ejecutar el instalador.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="213"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Descarga completada y verificada. La nueva versión se compilará e instalará desde una ventana de Terminal; mientras tanto, puede seguir usando Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="215"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation type="unfinished"></translation>
+        <translation>Descarga completada y verificada. Webcamoid se cerrará para ejecutar la nueva versión.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="224"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>El instalador se está ejecutando en Terminal. Cuando termine la compilación, le pedirá que cierre Webcamoid para completar la instalación.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="252"/>
@@ -3453,52 +3453,52 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="276"/>
         <source>Hide</source>
-        <translation type="unfinished"></translation>
+        <translation>Ocultar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="279"/>
         <source>Run again</source>
-        <translation type="unfinished"></translation>
+        <translation>Ejecutar de nuevo</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="284"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Instalar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="285"/>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>Ejecutar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="287"/>
         <source>Try again</source>
-        <translation type="unfinished"></translation>
+        <translation>Reintentar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="289"/>
         <source>Yes</source>
-        <translation type="unfinished"></translation>
+        <translation>Sí</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="325"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="327"/>
         <source>Later</source>
-        <translation type="unfinished"></translation>
+        <translation>Más tarde</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="329"/>
         <source>Close</source>
-        <translation type="unfinished">Cerrar</translation>
+        <translation>Cerrar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="331"/>
         <source>No</source>
-        <translation type="unfinished"></translation>
+        <translation>No</translation>
     </message>
 </context>
 <context>
@@ -3553,17 +3553,17 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="98"/>
         <source>There is no active video source, this effect needs a video source playing to receive audio.</source>
-        <translation type="unfinished"></translation>
+        <translation>No hay ninguna fuente de video activa. Este efecto necesita que se esté reproduciendo una fuente de video para recibir audio.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="100"/>
         <source>There are no audio inputs, please add an audio input for this effect to work.</source>
-        <translation type="unfinished"></translation>
+        <translation>No hay entradas de audio. Añada una entrada de audio para que este efecto funcione.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation type="unfinished"></translation>
+        <translation>Esta fuente de video no está asociada a una entrada de audio. Asocie la &lt;a href=&quot;source&quot;&gt;fuente&lt;/a&gt; a una entrada de audio para que este efecto funcione.</translation>
     </message>
 </context>
 <context>
@@ -3674,12 +3674,12 @@
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="103"/>
         <source>Leave empty to use the color</source>
-        <translation type="unfinished"></translation>
+        <translation>Dejar vacío para usar el color</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="104"/>
         <source>Rename color source</source>
-        <translation type="unfinished"></translation>
+        <translation>Renombrar fuente de color</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="108"/>
@@ -3777,12 +3777,12 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="69"/>
         <source>None</source>
-        <translation type="unfinished">Ninguno</translation>
+        <translation>Ninguno</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="82"/>
         <source>%1 (not available)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (no disponible)</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="136"/>
@@ -3837,7 +3837,7 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="255"/>
         <source>Associated audio device</source>
-        <translation type="unfinished"></translation>
+        <translation>Dispositivo de audio asociado</translation>
     </message>
 </context>
 <context>
@@ -3870,7 +3870,7 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="113"/>
         <source>Color</source>
-        <translation type="unfinished">Color</translation>
+        <translation>Color</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="115"/>
@@ -3920,7 +3920,7 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="189"/>
         <source>Add color</source>
-        <translation type="unfinished">Añadir color</translation>
+        <translation>Añadir color</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="205"/>
@@ -4820,7 +4820,7 @@
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/share/qml/main.qml" line="53"/>
         <source>Choose the color</source>
-        <translation type="unfinished"></translation>
+        <translation>Elegir el color</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/share/qml/main.qml" line="63"/>
@@ -5872,7 +5872,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="37"/>
         <source>Position</source>
-        <translation type="unfinished"></translation>
+        <translation>Posición</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="52"/>
@@ -5891,24 +5891,24 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="67"/>
         <source>Size (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tamaño (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="86"/>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="146"/>
         <source>Minimum level (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Nivel mínimo (dB)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="105"/>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="167"/>
         <source>Fall time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tiempo de caída (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="124"/>
         <source>Peak hold time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tiempo de retención de pico (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Crop/share/qml/main.qml" line="118"/>
@@ -6882,7 +6882,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="167"/>
         <source>The loop is stored at this height or lower and scaled up when played. Estimated memory: %1 MiB (30 FPS, 16:9).</source>
-        <translation>El bucle se almacena a esta altura o inferior y se amplía al reproducirse. Memoria estimada: 1 MiB (30 FPS, 16:9).</translation>
+        <translation>El bucle se almacena a esta altura o inferior y se amplía al reproducirse. Memoria estimada: %1 MiB (30 FPS, 16:9).</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="30"/>
@@ -6987,12 +6987,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="160"/>
         <source>Datamosh</source>
-        <translation type="unfinished">Datamosh</translation>
+        <translation>Datamosh</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="178"/>
         <source>Datamosh motion</source>
-        <translation type="unfinished">Moción de datamosh</translation>
+        <translation>Movimiento de datamosh</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="196"/>
@@ -7087,102 +7087,102 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="37"/>
         <source>Graph</source>
-        <translation type="unfinished"></translation>
+        <translation>Gráfico</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="44"/>
         <source>Waveform</source>
-        <translation type="unfinished"></translation>
+        <translation>Forma de onda</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="48"/>
         <source>Spectrum</source>
-        <translation type="unfinished"></translation>
+        <translation>Espectro</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="59"/>
         <source>Radius (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Radio (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="78"/>
         <source>Amplitude (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Amplitud (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="97"/>
         <source>Rotation (°)</source>
-        <translation type="unfinished"></translation>
+        <translation>Rotación (°)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="116"/>
         <source>Symmetric</source>
-        <translation type="unfinished"></translation>
+        <translation>Simétrico</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="127"/>
         <source>Gain (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ganancia (dB)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="29"/>
         <source>Horizontal position (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Posición horizontal (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="48"/>
         <source>Vertical position (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Posición vertical (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="67"/>
         <source>Ball size (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tamaño de la bola (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="86"/>
         <source>Mirror rows</source>
-        <translation type="unfinished"></translation>
+        <translation>Filas de espejos</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="105"/>
         <source>Spin speed (°/s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Velocidad de giro (°/s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="124"/>
         <source>Lights</source>
-        <translation type="unfinished"></translation>
+        <translation>Luces</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="143"/>
         <source>Light intensity (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Intensidad de la luz (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="162"/>
         <source>Light spot size (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tamaño del punto de luz (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="181"/>
         <source>Strobe (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Estroboscopio (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="200"/>
         <source>Room darkness (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Oscuridad de la sala (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="219"/>
         <source>Video in the mirrors (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Video en los espejos (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="238"/>
         <source>Sensitivity (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Sensibilidad (dB)</translation>
     </message>
 </context>
 </TS>
