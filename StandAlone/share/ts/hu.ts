@@ -1378,42 +1378,42 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="94"/>
         <source>Placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>Helyőrző kép</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="111"/>
         <source>Browse</source>
-        <translation type="unfinished"></translation>
+        <translation>Tallózás</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="123"/>
         <source>Search an image to be used as placeholder</source>
-        <translation type="unfinished"></translation>
+        <translation>Helyőrzőként használható kép keresése</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="128"/>
         <source>Clear</source>
-        <translation type="unfinished">Törlés</translation>
+        <translation>Törlés</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="140"/>
         <source>Remove the placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>Helyőrző kép eltávolítása</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="150"/>
         <source>Select the placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>Helyőrző kép kiválasztása</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="152"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>Képfájlok (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="153"/>
         <source>All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Minden fájl (*)</translation>
     </message>
 </context>
 <context>
@@ -1421,75 +1421,75 @@
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="58"/>
         <source>Remove</source>
-        <translation type="unfinished">Eltávolítás</translation>
+        <translation>Eltávolítás</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="71"/>
         <source>Use as virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Használat virtuális kameraként</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="78"/>
         <source>Use the network camera as a virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>A hálózati kamera használata virtuális kameraként</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="94"/>
         <source>HTTP port</source>
-        <translation type="unfinished"></translation>
+        <translation>HTTP-port</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="121"/>
         <source>RTSP port</source>
-        <translation type="unfinished"></translation>
+        <translation>RTSP-port</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="149"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="166"/>
         <source>Resource name</source>
-        <translation type="unfinished"></translation>
+        <translation>Erőforrás neve</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="189"/>
         <source>Enable authentication</source>
-        <translation type="unfinished"></translation>
+        <translation>Hitelesítés engedélyezése</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="206"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="219"/>
         <source>User</source>
-        <translation type="unfinished"></translation>
+        <translation>Felhasználó</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="237"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="250"/>
         <source>Password</source>
-        <translation type="unfinished"></translation>
+        <translation>Jelszó</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="271"/>
         <source>Streaming URL</source>
-        <translation type="unfinished">Streamelési URL</translation>
+        <translation>Közvetítési URL</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="290"/>
         <source>Open URL in the webbrowser</source>
-        <translation type="unfinished"></translation>
+        <translation>URL megnyitása a webböngészőben</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="297"/>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Másolás</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="309"/>
         <source>Copy the URL to the clipboard</source>
-        <translation type="unfinished"></translation>
+        <translation>URL másolása a vágólapra</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="317"/>
         <source>Advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Speciális beállítások</translation>
     </message>
 </context>
 <context>
@@ -1520,12 +1520,12 @@
     <message>
         <location filename="../qml/MainPanel.qml" line="32"/>
         <source>Canvas effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Vászoneffektek</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="33"/>
         <source>Source effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Forráseffektek</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="35"/>
@@ -1545,7 +1545,7 @@
     <message>
         <location filename="../qml/MainPanel.qml" line="41"/>
         <source>Network Camera Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Hálózati kamera beállításai</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="42"/>
@@ -1616,7 +1616,7 @@
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="153"/>
         <source>Open externally</source>
-        <translation type="unfinished"></translation>
+        <translation>Megnyitás külső alkalmazásban</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="158"/>
@@ -1636,17 +1636,17 @@
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="486"/>
         <source>Confirm delete</source>
-        <translation type="unfinished">Törlés megerősítése</translation>
+        <translation>Törlés megerősítése</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="494"/>
         <source>Delete this picture permanently?</source>
-        <translation type="unfinished"></translation>
+        <translation>Véglegesen törli ezt a képet?</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="501"/>
         <source>This action can&apos;t be undone.</source>
-        <translation type="unfinished">Ez a művelet nem vonható vissza.</translation>
+        <translation>Ez a művelet nem vonható vissza.</translation>
     </message>
 </context>
 <context>
@@ -1715,187 +1715,187 @@
         <location filename="../../../libAvKys/ExtraPlugins/Aging/src/aging.cpp" line="25"/>
         <source>Aging</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Aging)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Öregítés</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AnalogTV/src/analogtv.cpp" line="25"/>
         <source>Analog TV</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AnalogTV)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Analóg TV</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/src/audiometer.cpp" line="25"/>
         <source>Audio Level Meter</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioMeter)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Hangerőmérő</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/src/audiowarp.cpp" line="25"/>
         <source>Audio Radial Warp</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioWarp)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Hangradiális torzítás</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cartoon/src/cartoon.cpp" line="25"/>
         <source>Cartoonify</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cartoon)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Rajzfilmszerűvé alakítás</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Charify/src/charify.cpp" line="27"/>
         <source>ASCII art</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Charify)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>ASCII-művészet</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cinema/src/cinema.cpp" line="25"/>
         <source>Cinema</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cinema)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Mozi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorFilter/src/colorfilter.cpp" line="25"/>
         <source>Color Filter</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorFilter)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Színszűrő</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorKey/src/colorkey.cpp" line="27"/>
         <source>Color Key</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorKey)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Színkulcs</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorReplace/src/colorreplace.cpp" line="25"/>
         <source>Replace Color</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorReplace)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Színcsere</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorTap/src/colortap.cpp" line="25"/>
         <source>Color from Palette</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorTap)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Szín a palettáról</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorTransform/src/colortransform.cpp" line="25"/>
         <source>Color Matrix Transform</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorTransform)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Színmátrix-transzformáció</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Convolve/src/convolve.cpp" line="25"/>
         <source>Convolve Matrix</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Convolve)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Konvolúciós mátrix</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/src/cube.cpp" line="25"/>
         <source>Cube</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cube)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Kocka</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DelayGrab/src/delaygrab.cpp" line="27"/>
         <source>Delay Grab</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/DelayGrab)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Késleltetett képkocka</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Denoise/src/denoise.cpp" line="25"/>
         <source>Denoise</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Denoise)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Zajcsökkentés</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Dice/src/dice.cpp" line="25"/>
         <source>Dice</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Dice)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Dobókocka</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/src/discoball.cpp" line="25"/>
         <source>Disco Ball</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/DiscoBall)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Diszkógömb</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Distort/src/distort.cpp" line="25"/>
         <source>Distort</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Distort)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Torzítás</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Dizzy/src/dizzy.cpp" line="25"/>
         <source>Stoned</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Dizzy)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Betépett hatás</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Equalize/src/equalize.cpp" line="25"/>
         <source>Equalize</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Equalize)</extracomment>
-        <translation type="unfinished">Kiegyenlítés</translation>
+        <translation>Kiegyenlítés</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/src/facedetect.cpp" line="27"/>
         <source>Face Detection</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FaceDetect)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Arcfelismerés</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceTrack/src/facetrack.cpp" line="25"/>
         <source>Face Tracking</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FaceTrack)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Arckövetés</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FalseColor/src/falsecolor.cpp" line="25"/>
         <source>False Color</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FalseColor)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Hamis színek</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/src/fire.cpp" line="27"/>
         <source>Fire</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Fire)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tűz</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FrameOverlap/src/frameoverlap.cpp" line="25"/>
         <source>Kung Fu Master</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FrameOverlap)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Kungfu mester</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/src/freezeframe.cpp" line="27"/>
         <source>Freeze Frame</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FreezeFrame)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Kimerevített képkocka</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/src/glitch.cpp" line="25"/>
         <source>Glitch</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Glitch)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Glitch</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Halftone/src/halftone.cpp" line="25"/>
         <source>Dithering</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Halftone)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Ditherelés</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Hypnotic/src/hypnotic.cpp" line="27"/>
         <source>Hypnotic</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Hypnotic)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Hipnotikus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Implode/src/implode.cpp" line="25"/>
         <source>Implode</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Implode)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Implózió</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/src/kaleidoscope.cpp" line="25"/>
