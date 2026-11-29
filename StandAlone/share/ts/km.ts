@@ -150,12 +150,12 @@
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="28"/>
         <source>Audio Encoder Options</source>
-        <translation type="unfinished"></translation>
+        <translation>ជម្រើសកម្មវិធីអ៊ិនកូដសំឡេង</translation>
     </message>
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="205"/>
         <source>Show advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>បង្ហាញជម្រើសកម្រិតខ្ពស់</translation>
     </message>
 </context>
 <context>
@@ -405,19 +405,19 @@
         <location filename="../qml/ColorSchemeAddEdit.qml" line="639"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="919"/>
         <source>Ok</source>
-        <translation type="unfinished"></translation>
+        <translation>យល់ព្រម</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="647"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="927"/>
         <source>Warning</source>
-        <translation type="unfinished"></translation>
+        <translation>ការព្រមាន</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="655"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="935"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>កំហុស</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="680"/>
@@ -464,7 +464,7 @@
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="688"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>ស្ថានភាព</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="704"/>
@@ -730,109 +730,109 @@
     <message>
         <location filename="../qml/CompositionConfig.qml" line="28"/>
         <source>Composition</source>
-        <translation type="unfinished"></translation>
+        <translation>សមាសភាព</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="29"/>
         <source>Configure the canvas, the output resolution, and the frame rate.</source>
-        <translation type="unfinished"></translation>
+        <translation>កំណត់រចនាសម្ព័ន្ធផ្ទាំងក្រណាត់ គុណភាពបង្ហាញលទ្ធផល និងអត្រាស៊ុម។</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="130"/>
         <source>Orientation</source>
-        <translation type="unfinished"></translation>
+        <translation>ទិស</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="131"/>
         <source>Landscape</source>
-        <translation type="unfinished"></translation>
+        <translation>ផ្ដេក</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="131"/>
         <source>Portrait</source>
-        <translation type="unfinished"></translation>
+        <translation>បញ្ឈរ</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="158"/>
         <location filename="../qml/CompositionConfig.qml" line="177"/>
         <source>Canvas resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>គុណភាពបង្ហាញផ្ទាំងក្រណាត់</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="215"/>
         <source>Custom</source>
-        <translation type="unfinished">ផ្ទាល់ខ្លួន</translation>
+        <translation>ផ្ទាល់ខ្លួន</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="264"/>
         <source>%1×%2 @ %3 FPS</source>
-        <translation type="unfinished"></translation>
+        <translation>%1×%2 @ %3 FPS</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="231"/>
         <location filename="../qml/CompositionConfig.qml" line="250"/>
         <source>Output resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>គុណភាពបង្ហាញលទ្ធផល</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="219"/>
         <source>%1×%2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1×%2</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="270"/>
         <source>same as the canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>ដូចផ្ទាំងក្រណាត់</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="277"/>
         <source>Canvas color</source>
-        <translation type="unfinished"></translation>
+        <translation>ពណ៌ផ្ទាំងក្រណាត់</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="279"/>
         <source>Choose the canvas color</source>
-        <translation type="unfinished"></translation>
+        <translation>ជ្រើសរើសពណ៌ផ្ទាំងក្រណាត់</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="293"/>
         <source>Advanced settings</source>
-        <translation type="unfinished">ការកំណត់កម្រិតខ្ពស់</translation>
+        <translation>ការកំណត់កម្រិតខ្ពស់</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="306"/>
         <source>Canvas size</source>
-        <translation type="unfinished"></translation>
+        <translation>ទំហំផ្ទាំងក្រណាត់</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="324"/>
         <source>Width</source>
-        <translation type="unfinished">ទទឹង</translation>
+        <translation>ទទឹង</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="353"/>
         <source>Height</source>
-        <translation type="unfinished">កម្ពស់</translation>
+        <translation>កម្ពស់</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="382"/>
         <source>Frame rate</source>
-        <translation type="unfinished">អត្រាហ្វ្រេម</translation>
+        <translation>អត្រាស៊ុម</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="406"/>
         <source>Canvas output buffers</source>
-        <translation type="unfinished"></translation>
+        <translation>បណ្ដុំសតិបណ្ដោះអាសន្នលទ្ធផលផ្ទាំងក្រណាត់</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="417"/>
         <source>Enable asynchronous read</source>
-        <translation type="unfinished"></translation>
+        <translation>បើកការអានអសមកាល</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="433"/>
         <source>Output buffers</source>
-        <translation type="unfinished"></translation>
+        <translation>បណ្ដុំសតិបណ្ដោះអាសន្នលទ្ធផល</translation>
     </message>
 </context>
 <context>
@@ -859,32 +859,32 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="30"/>
         <source>Install the new version?</source>
-        <translation type="unfinished"></translation>
+        <translation>ដំឡើងកំណែថ្មីឬ?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="31"/>
         <source>Run the new version?</source>
-        <translation type="unfinished"></translation>
+        <translation>ដំណើរការកំណែថ្មីឬ?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="54"/>
         <source>Android will ask you to confirm the installation, and Webcamoid will close when it starts. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Android នឹងស្នើឱ្យអ្នកបញ្ជាក់ការដំឡើង ហើយ Webcamoid នឹងបិទនៅពេលវាចាប់ផ្ដើម។ ប្រសិនបើអ្នកកំពុងផ្សាយផ្ទាល់ ថត ឬធ្វើការសំខាន់ សូមបញ្ចប់វាជាមុនសិន។&lt;br /&gt;&lt;br /&gt;តើអ្នកចង់ដំឡើងកំណែថ្មីឥឡូវនេះឬទេ?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="56"/>
         <source>Webcamoid will close and the installer will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Webcamoid នឹងបិទ ហើយកម្មវិធីដំឡើងនឹងចាប់ផ្ដើម។ ប្រសិនបើអ្នកកំពុងផ្សាយផ្ទាល់ ថត ឬធ្វើការសំខាន់ សូមបញ្ចប់វាជាមុនសិន។&lt;br /&gt;&lt;br /&gt;តើអ្នកចង់ដំឡើងកំណែថ្មីឥឡូវនេះឬទេ?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="58"/>
         <source>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</source>
-        <translation type="unfinished"></translation>
+        <translation>បង្អួច Terminal នឹងបើក ដើម្បីចងក្រង និងដំឡើងកំណែថ្មីនៅលើ Mac របស់អ្នក។ វាអាចចំណាយពេលយូរ ហើយអាចស្នើសុំពាក្យសម្ងាត់អ្នកគ្រប់គ្រង។ អ្នកអាចបន្តប្រើ Webcamoid ក្នុងពេលនេះបាន៖ នៅពេលការចងក្រងបញ្ចប់ កម្មវិធីដំឡើងនឹងស្នើឱ្យអ្នកបិទវា ដើម្បីបញ្ចប់ការដំឡើង។&lt;br /&gt;&lt;br /&gt;តើអ្នកចង់ចាប់ផ្ដើមឥឡូវនេះឬទេ?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="60"/>
         <source>Webcamoid will close and the new version will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to run the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Webcamoid នឹងបិទ ហើយកំណែថ្មីនឹងចាប់ផ្ដើម។ ប្រសិនបើអ្នកកំពុងផ្សាយផ្ទាល់ ថត ឬធ្វើការសំខាន់ សូមបញ្ចប់វាជាមុនសិន។&lt;br /&gt;&lt;br /&gt;តើអ្នកចង់ដំណើរការកំណែថ្មីឥឡូវនេះឬទេ?</translation>
     </message>
 </context>
 <context>
@@ -893,7 +893,7 @@
         <location filename="../../src/dailybuilds.cpp" line="374"/>
         <location filename="../../src/dailybuilds.cpp" line="543"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation type="unfinished"></translation>
+        <translation>សម័យ GitHub របស់អ្នកបានផុតកំណត់ សូមចូលម្ដងទៀត</translation>
     </message>
 </context>
 <context>
@@ -1003,89 +1003,89 @@
     <message>
         <location filename="../qml/EncodingConfig.qml" line="29"/>
         <source>Encoding</source>
-        <translation type="unfinished"></translation>
+        <translation>ការអ៊ិនកូដ</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="30"/>
         <source>Configure the video and audio encoding shared by recording and streaming.</source>
-        <translation type="unfinished"></translation>
+        <translation>កំណត់រចនាសម្ព័ន្ធការអ៊ិនកូដវីដេអូ និងសំឡេងដែលប្រើរួមគ្នាសម្រាប់ការថត និងការផ្សាយផ្ទាល់។</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="49"/>
         <source>%1 (hardware)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (ផ្នែករឹង)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="106"/>
         <source>Video</source>
-        <translation type="unfinished">វីដេអូ</translation>
+        <translation>វីដេអូ</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="124"/>
         <source>Video bitrate (kbps)</source>
-        <translation type="unfinished">អត្រាប៊ីតវីដេអូ (kbps)</translation>
+        <translation>អត្រាប៊ីតវីដេអូ (kbps)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="141"/>
         <source>Keyframes interval (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>ចន្លោះពេលស៊ុមគន្លឹះ (ms)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="159"/>
         <source>Advanced video options</source>
-        <translation type="unfinished"></translation>
+        <translation>ជម្រើសវីដេអូកម្រិតខ្ពស់</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="171"/>
         <source>Video codec associations</source>
-        <translation type="unfinished"></translation>
+        <translation>ការភ្ជាប់កូដិកវីដេអូ</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="221"/>
         <location filename="../qml/EncodingConfig.qml" line="394"/>
         <source>Configure the encoder</source>
-        <translation type="unfinished"></translation>
+        <translation>កំណត់រចនាសម្ព័ន្ធកម្មវិធីអ៊ិនកូដ</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="229"/>
         <location filename="../qml/EncodingConfig.qml" line="402"/>
         <source>Configure the %1 encoder</source>
-        <translation type="unfinished"></translation>
+        <translation>កំណត់រចនាសម្ព័ន្ធកម្មវិធីអ៊ិនកូដ %1</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="243"/>
         <source>MJPEG quality: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>គុណភាព MJPEG៖ %1</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="265"/>
         <source>MJPEG quality</source>
-        <translation type="unfinished"></translation>
+        <translation>គុណភាព MJPEG</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="279"/>
         <source>Audio</source>
-        <translation type="unfinished">សំឡេង</translation>
+        <translation>សំឡេង</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="297"/>
         <source>Audio bitrate (kbps)</source>
-        <translation type="unfinished">អត្រាប៊ីតសំឡេង (kbps)</translation>
+        <translation>អត្រាប៊ីតសំឡេង (kbps)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="314"/>
         <source>Audio sampling rate (Hz)</source>
-        <translation type="unfinished"></translation>
+        <translation>អត្រាសំណាកសំឡេង (Hz)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="332"/>
         <source>Advanced audio options</source>
-        <translation type="unfinished"></translation>
+        <translation>ជម្រើសសំឡេងកម្រិតខ្ពស់</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="344"/>
         <source>Audio codec associations</source>
-        <translation type="unfinished"></translation>
+        <translation>ការភ្ជាប់កូដិកសំឡេង</translation>
     </message>
 </context>
 <context>
@@ -1093,12 +1093,12 @@
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="31"/>
         <source>Camera not found</source>
-        <translation type="unfinished"></translation>
+        <translation>រកមិនឃើញកាមេរ៉ា</translation>
     </message>
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="41"/>
         <source>It was not found any connected camera.&lt;br/&gt;Fallingback to the screen capture.</source>
-        <translation type="unfinished"></translation>
+        <translation>មិនបានរកឃើញកាមេរ៉ាដែលបានភ្ជាប់ទេ។&lt;br/&gt;កំពុងប្ដូរទៅការចាប់យកអេក្រង់។</translation>
     </message>
 </context>
 <context>
@@ -1131,17 +1131,17 @@
     <message>
         <location filename="../qml/GeneralConfig.qml" line="110"/>
         <source>Show current FPS in title bar</source>
-        <translation type="unfinished"></translation>
+        <translation>បង្ហាញ FPS បច្ចុប្បន្ននៅក្នុងរបារចំណងជើង</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="123"/>
         <source>Language</source>
-        <translation type="unfinished"></translation>
+        <translation>ភាសា</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="140"/>
         <source>System default</source>
-        <translation type="unfinished"></translation>
+        <translation>លំនាំដើមរបស់ប្រព័ន្ធ</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="182"/>
@@ -1184,12 +1184,12 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="107"/>
         <source>Cannot write %1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>មិនអាចសរសេរ %1៖ %2</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="137"/>
         <source>Download canceled</source>
-        <translation type="unfinished"></translation>
+        <translation>ការទាញយកត្រូវបានបោះបង់</translation>
     </message>
 </context>
 <context>
@@ -1197,12 +1197,12 @@
     <message>
         <location filename="../../src/githubauth.cpp" line="188"/>
         <source>Missing GitHub client ID</source>
-        <translation type="unfinished"></translation>
+        <translation>បាត់លេខសម្គាល់កម្មវិធីអតិថិជន GitHub</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="220"/>
         <source>No valid refresh token</source>
-        <translation type="unfinished"></translation>
+        <translation>គ្មានសញ្ញាសម្ងាត់ធ្វើឱ្យស្រស់ត្រឹមត្រូវ</translation>
     </message>
 </context>
 <context>
@@ -1210,12 +1210,12 @@
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="263"/>
         <source>Daily builds are not available for this platform</source>
-        <translation type="unfinished"></translation>
+        <translation>ការបង្កើតប្រចាំថ្ងៃមិនមានសម្រាប់វេទិកានេះទេ</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="273"/>
         <source>You are not signed in</source>
-        <translation type="unfinished"></translation>
+        <translation>អ្នកមិនទាន់បានចូលទេ</translation>
     </message>
 </context>
 <context>
@@ -1303,22 +1303,22 @@
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="95"/>
         <source>Source %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ប្រភព %1</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="235"/>
         <source>Source</source>
-        <translation type="unfinished"></translation>
+        <translation>ប្រភព</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="265"/>
         <source>Reset</source>
-        <translation type="unfinished">កំណត់ឡើងវិញ</translation>
+        <translation>កំណត់ឡើងវិញ</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="280"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>បិទ</translation>
     </message>
 </context>
 <context>
@@ -1358,62 +1358,62 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="32"/>
         <source>Network camera advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>ជម្រើសកម្រិតខ្ពស់របស់កាមេរ៉ាបណ្ដាញ</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="67"/>
         <source>Placeholder</source>
-        <translation type="unfinished"></translation>
+        <translation>រូបភាពជំនួស</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="76"/>
         <source>Image shown while there is no video. If it is empty, random noise is shown. The audio is silence.</source>
-        <translation type="unfinished"></translation>
+        <translation>រូបភាពដែលបង្ហាញនៅពេលគ្មានវីដេអូ។ ប្រសិនបើទទេ នឹងបង្ហាញសំឡេងរំខានចៃដន្យ។ សំឡេងនឹងស្ងាត់។</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="91"/>
         <source>Image file</source>
-        <translation type="unfinished"></translation>
+        <translation>ឯកសាររូបភាព</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="94"/>
         <source>Placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>រូបភាពជំនួស</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="111"/>
         <source>Browse</source>
-        <translation type="unfinished"></translation>
+        <translation>រកមើល</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="123"/>
         <source>Search an image to be used as placeholder</source>
-        <translation type="unfinished"></translation>
+        <translation>ស្វែងរករូបភាពសម្រាប់ប្រើជារូបភាពជំនួស</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="128"/>
         <source>Clear</source>
-        <translation type="unfinished">សម្អាត</translation>
+        <translation>សម្អាត</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="140"/>
         <source>Remove the placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>យករូបភាពជំនួសចេញ</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="150"/>
         <source>Select the placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>ជ្រើសរើសរូបភាពជំនួស</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="152"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>ឯកសាររូបភាព (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="153"/>
         <source>All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>ឯកសារទាំងអស់ (*)</translation>
     </message>
 </context>
 <context>
@@ -1421,75 +1421,75 @@
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="58"/>
         <source>Remove</source>
-        <translation type="unfinished">ដកចេញ</translation>
+        <translation>យកចេញ</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="71"/>
         <source>Use as virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>ប្រើជាកាមេរ៉ានិម្មិត</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="78"/>
         <source>Use the network camera as a virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>ប្រើកាមេរ៉ាបណ្ដាញជាកាមេរ៉ានិម្មិត</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="94"/>
         <source>HTTP port</source>
-        <translation type="unfinished"></translation>
+        <translation>ច្រក HTTP</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="121"/>
         <source>RTSP port</source>
-        <translation type="unfinished"></translation>
+        <translation>ច្រក RTSP</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="149"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="166"/>
         <source>Resource name</source>
-        <translation type="unfinished"></translation>
+        <translation>ឈ្មោះធនធាន</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="189"/>
         <source>Enable authentication</source>
-        <translation type="unfinished"></translation>
+        <translation>បើកការផ្ទៀងផ្ទាត់ភាពត្រឹមត្រូវ</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="206"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="219"/>
         <source>User</source>
-        <translation type="unfinished"></translation>
+        <translation>អ្នកប្រើ</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="237"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="250"/>
         <source>Password</source>
-        <translation type="unfinished"></translation>
+        <translation>ពាក្យសម្ងាត់</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="271"/>
         <source>Streaming URL</source>
-        <translation type="unfinished">URL ស្ទ្រីម</translation>
+        <translation>URL ផ្សាយផ្ទាល់</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="290"/>
         <source>Open URL in the webbrowser</source>
-        <translation type="unfinished"></translation>
+        <translation>បើក URL ក្នុងកម្មវិធីរុករកបណ្ដាញ</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="297"/>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>ចម្លង</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="309"/>
         <source>Copy the URL to the clipboard</source>
-        <translation type="unfinished"></translation>
+        <translation>ចម្លង URL ទៅក្ដារតម្បៀតខ្ទាស់</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="317"/>
         <source>Advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>ជម្រើសកម្រិតខ្ពស់</translation>
     </message>
 </context>
 <context>
@@ -1520,12 +1520,12 @@
     <message>
         <location filename="../qml/MainPanel.qml" line="32"/>
         <source>Canvas effects</source>
-        <translation type="unfinished"></translation>
+        <translation>បែបផែនផ្ទាំងក្រណាត់</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="33"/>
         <source>Source effects</source>
-        <translation type="unfinished"></translation>
+        <translation>បែបផែនប្រភព</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="35"/>
@@ -1545,7 +1545,7 @@
     <message>
         <location filename="../qml/MainPanel.qml" line="41"/>
         <source>Network Camera Options</source>
-        <translation type="unfinished"></translation>
+        <translation>ជម្រើសកាមេរ៉ាបណ្ដាញ</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="42"/>
@@ -1617,7 +1617,7 @@
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="153"/>
         <source>Open externally</source>
-        <translation type="unfinished"></translation>
+        <translation>បើកខាងក្រៅ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="158"/>
@@ -1637,17 +1637,17 @@
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="486"/>
         <source>Confirm delete</source>
-        <translation type="unfinished">បញ្ជាក់ការលុប</translation>
+        <translation>បញ្ជាក់ការលុប</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="494"/>
         <source>Delete this picture permanently?</source>
-        <translation type="unfinished"></translation>
+        <translation>លុបរូបភាពនេះជាអចិន្ត្រៃយ៍ឬ?</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="501"/>
         <source>This action can&apos;t be undone.</source>
-        <translation type="unfinished">សកម្មភាពនេះមិនអាចត្រឡប់វិញបានទេ។</translation>
+        <translation>មិនអាចត្រឡប់សកម្មភាពនេះវិញបានទេ។</translation>
     </message>
 </context>
 <context>
@@ -1716,67 +1716,67 @@
         <location filename="../../../libAvKys/ExtraPlugins/Aging/src/aging.cpp" line="25"/>
         <source>Aging</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Aging)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>ភាពចាស់</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AnalogTV/src/analogtv.cpp" line="25"/>
         <source>Analog TV</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AnalogTV)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>ទូរទស្សន៍អាណាឡូក</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/src/audiometer.cpp" line="25"/>
         <source>Audio Level Meter</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioMeter)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>ឧបករណ៍វាស់កម្រិតសំឡេង</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/src/audiowarp.cpp" line="25"/>
         <source>Audio Radial Warp</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioWarp)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>ការបង្វិលសំឡេងជារង្វង់</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cartoon/src/cartoon.cpp" line="25"/>
         <source>Cartoonify</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cartoon)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>បម្លែងជាគំនូរជីវចល</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Charify/src/charify.cpp" line="27"/>
         <source>ASCII art</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Charify)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>សិល្បៈ ASCII</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cinema/src/cinema.cpp" line="25"/>
         <source>Cinema</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cinema)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>ភាពយន្ត</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorFilter/src/colorfilter.cpp" line="25"/>
         <source>Color Filter</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorFilter)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>តម្រងពណ៌</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorKey/src/colorkey.cpp" line="27"/>
         <source>Color Key</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorKey)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>គន្លឹះពណ៌</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorReplace/src/colorreplace.cpp" line="25"/>
         <source>Replace Color</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorReplace)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>ជំនួសពណ៌</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorTap/src/colortap.cpp" line="25"/>
         <source>Color from Palette</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorTap)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>ពណ៌ពីក្ដារលាយ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorTransform/src/colortransform.cpp" line="25"/>
