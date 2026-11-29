@@ -20,6 +20,10 @@
 #include "pixelate.h"
 #include "pixelateelement.h"
 
+//: Name of the plugin or video effect (VideoFilterGL/Pixelate)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Pixelate");
+
 QObject *Pixelate::create()
 {
     return new PixelateElement();

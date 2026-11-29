@@ -20,6 +20,10 @@
 #include "videocapture.h"
 #include "videocaptureelement.h"
 
+//: Name of the plugin or video effect (VideoSource/CameraCapture)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture video from a camera");
+
 QObject *VideoCapture::create()
 {
     return new VideoCaptureElement();

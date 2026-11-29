@@ -20,6 +20,10 @@
 #include "plugin.h"
 #include "capturendkcamera.h"
 
+//: Name of the plugin or video effect (VideoSource/CameraCapture/Impl/AndroidNDK)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture video using Android NDK Camera API");
+
 QObject *Plugin::create()
 {
     return new CaptureNdkCamera();

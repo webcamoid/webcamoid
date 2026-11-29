@@ -20,6 +20,10 @@
 #include "swaprb.h"
 #include "swaprbelement.h"
 
+//: Name of the plugin or video effect (VideoFilterGL/SwapRB)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Swap red and blue");
+
 QObject *SwapRB::create()
 {
     return new SwapRBElement();

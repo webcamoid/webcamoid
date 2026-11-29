@@ -23,6 +23,10 @@
 #include "plugin.h"
 #include "pipewirescreendev.h"
 
+//: Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/PipeWire)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture screen using PipeWire framework");
+
 bool Plugin::canLoad()
 {
     if (qApp->platformName() != "wayland")

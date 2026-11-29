@@ -20,6 +20,10 @@
 #include "temperature.h"
 #include "temperatureelement.h"
 
+//: Name of the plugin or video effect (VideoFilterGL/Temperature)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Temperature");
+
 QObject *Temperature::create()
 {
     return new TemperatureElement();

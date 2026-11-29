@@ -20,6 +20,10 @@
 #include "desktopcapture.h"
 #include "desktopcaptureelement.h"
 
+//: Name of the plugin or video effect (VideoSource/DesktopCapture)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture video frames from the screen");
+
 QObject *DesktopCapture::create()
 {
     return new DesktopCaptureElement();

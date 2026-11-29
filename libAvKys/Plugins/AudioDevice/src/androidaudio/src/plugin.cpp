@@ -20,6 +20,10 @@
 #include "plugin.h"
 #include "audiodevjniaudio.h"
 
+//: Name of the plugin or video effect (AudioSource/AudioDevice/Impl/AndroidJNI)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Play and capture audio using Android JNI Audio API");
+
 QObject *Plugin::create()
 {
     return new AudioDevJNIAudio();

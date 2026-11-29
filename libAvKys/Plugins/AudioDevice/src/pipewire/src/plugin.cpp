@@ -22,6 +22,10 @@
 #include "plugin.h"
 #include "audiodevpipewire.h"
 
+//: Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PipeWire)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture audio using PipeWire");
+
 bool Plugin::canLoad()
 {
 #ifdef USE_PIPEWIRE_DYNLOAD

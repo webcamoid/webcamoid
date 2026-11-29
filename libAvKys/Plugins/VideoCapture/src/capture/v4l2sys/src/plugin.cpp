@@ -20,6 +20,13 @@
 #include "plugin.h"
 #include "capturev4l2.h"
 
+Q_DECL_UNUSED static const char *pluginDescriptions[] = {
+    //: Name of the plugin or video effect (VideoSource/CameraCapture/Impl/V4L2)
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture video using V4L2"),
+    //: Name of the plugin or video effect (VideoSource/CameraCapture/Impl/libV4L2)
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture video using V4L2 with wrapper library")
+};
+
 QObject *Plugin::create()
 {
     return new CaptureV4L2();

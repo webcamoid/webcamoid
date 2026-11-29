@@ -17,6 +17,7 @@
  * Web-Site: http://webcamoid.github.io/
  */
 
+#include <QCoreApplication>
 #include <QDataStream>
 #include <QDebug>
 #include <QJsonObject>
@@ -149,7 +150,17 @@ QString AkPluginInfo::name() const
 
 QString AkPluginInfo::description() const
 {
-    return this->d->m_description;
+    if (this->d->m_description.isEmpty())
+        return {};
+
+    // The descriptions come from the pspec.json files, which lupdate can't
+    // read. Each plugin must repeat its description with QT_TRANSLATE_NOOP()
+    // using the "PluginDescription" context in the .cpp that defines its
+    // create() method. If there is no translation, the original text is
+    // returned.
+    auto text = this->d->m_description.toUtf8();
+
+    return QCoreApplication::translate("PluginDescription", text.constData());
 }
 
 QString AkPluginInfo::id() const

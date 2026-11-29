@@ -22,6 +22,10 @@
 #include "textsrc.h"
 #include "textsrcelement.h"
 
+//: Name of the plugin or video effect (VideoSource/TextSrc)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Use styled text as a source");
+
 QObject *TextSrc::create()
 {
     qRegisterMetaType<TextSrcElement::TextSource>("TextSrcElementTextSource");

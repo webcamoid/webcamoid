@@ -20,6 +20,10 @@
 #include "colorsrc.h"
 #include "colorsrcelement.h"
 
+//: Name of the plugin or video effect (VideoSource/ColorSrc)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Use a solid color as a source");
+
 QObject *ColorSrc::create()
 {
     return new ColorSrcElement();

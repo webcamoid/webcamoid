@@ -20,6 +20,10 @@
 #include "plugin.h"
 #include "captureqt.h"
 
+//: Name of the plugin or video effect (VideoSource/CameraCapture/Impl/QtCamera)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture camera using Qt framework");
+
 QObject *Plugin::create()
 {
     return new CaptureQt();

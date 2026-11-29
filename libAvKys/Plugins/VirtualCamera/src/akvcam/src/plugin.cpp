@@ -20,6 +20,10 @@
 #include "plugin.h"
 #include "vcamak.h"
 
+//: Name of the plugin or video effect (VideoSink/VirtualCamera/Impl/AkVCam)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Create a virtual camera using akvcam driver");
+
 QObject *Plugin::create()
 {
     return new VCamAk();

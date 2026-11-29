@@ -24,6 +24,10 @@
 #include "wlrootsdev.h"
 #include "wlr-screencopy-unstable-v1-client-protocol.h"
 
+//: Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/wlroots)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture screen on wlroots-based Wayland compositors using wlr-screencopy protocol");
+
 class PluginPrivate
 {
     public:

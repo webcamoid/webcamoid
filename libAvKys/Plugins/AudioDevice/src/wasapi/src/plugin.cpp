@@ -20,6 +20,10 @@
 #include "plugin.h"
 #include "audiodevwasapi.h"
 
+//: Name of the plugin or video effect (AudioSource/AudioDevice/Impl/WASAPI)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture audio using WASAPI");
+
 QObject *Plugin::create()
 {
     return new AudioDevWasapi();

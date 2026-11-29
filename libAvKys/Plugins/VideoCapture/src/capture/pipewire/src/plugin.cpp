@@ -22,6 +22,10 @@
 #include "plugin.h"
 #include "capturepipewire.h"
 
+//: Name of the plugin or video effect (VideoSource/CameraCapture/Impl/PipeWire)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture video using PipeWire");
+
 bool Plugin::canLoad()
 {
 #ifdef USE_PIPEWIRE_DYNLOAD

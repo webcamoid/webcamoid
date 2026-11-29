@@ -20,6 +20,10 @@
 #include "audiodevice.h"
 #include "audiodeviceelement.h"
 
+//: Name of the plugin or video effect (AudioSource/AudioDevice)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture audio from system devices");
+
 QObject *AudioDevice::create()
 {
     return new AudioDeviceElement();

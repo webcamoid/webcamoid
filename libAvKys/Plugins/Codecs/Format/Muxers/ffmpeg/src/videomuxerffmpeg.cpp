@@ -20,6 +20,10 @@
 #include "videomuxerffmpeg.h"
 #include "videomuxerffmpegelement.h"
 
+//: Name of the plugin or video effect (VideoMuxer/Framework/FFmpeg)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "FFmpeg video muxer");
+
 QObject *VideoMuxerFFmpeg::create()
 {
     return new VideoMuxerFFmpegElement();

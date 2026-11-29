@@ -20,6 +20,10 @@
 #include "fillaudiogaps.h"
 #include "fillaudiogapselement.h"
 
+//: Name of the plugin or video effect (AudioFilter/FillAudioGaps)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Fill audio frames with the missing samples");
+
 QObject *FillAudioGaps::create()
 {
     return new FillAudioGapsElement();

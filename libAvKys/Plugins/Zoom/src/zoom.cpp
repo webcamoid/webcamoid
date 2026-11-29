@@ -20,6 +20,10 @@
 #include "zoom.h"
 #include "zoomelement.h"
 
+//: Name of the plugin or video effect (VideoFilterGL/Zoom)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Zoom");
+
 QObject *Zoom::create()
 {
     return new ZoomElement();

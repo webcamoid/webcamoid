@@ -20,6 +20,10 @@
 #include "plugin.h"
 #include "capturedshow.h"
 
+//: Name of the plugin or video effect (VideoSource/CameraCapture/Impl/DirectShow)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture video using DirectShow");
+
 QObject *Plugin::create()
 {
     return new CaptureDShow();

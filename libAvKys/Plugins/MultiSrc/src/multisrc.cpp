@@ -20,6 +20,10 @@
 #include "multisrc.h"
 #include "multisrcelement.h"
 
+//: Name of the plugin or video effect (MultimediaSource/MultiSrc)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture video and audio from a file");
+
 QObject *MultiSrc::create()
 {
     return new MultiSrcElement();

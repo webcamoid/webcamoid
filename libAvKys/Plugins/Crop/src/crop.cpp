@@ -20,6 +20,10 @@
 #include "crop.h"
 #include "cropelement.h"
 
+//: Name of the plugin or video effect (VideoFilterGL/Crop)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Crop");
+
 QObject *Crop::create()
 {
     return new CropElement();

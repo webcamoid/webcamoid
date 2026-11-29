@@ -20,6 +20,10 @@
 #include "emboss.h"
 #include "embosselement.h"
 
+//: Name of the plugin or video effect (VideoFilterGL/Emboss)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Emboss");
+
 QObject *Emboss::create()
 {
     return new EmbossElement();

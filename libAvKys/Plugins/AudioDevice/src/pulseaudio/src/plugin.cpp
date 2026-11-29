@@ -20,6 +20,10 @@
 #include "plugin.h"
 #include "audiodevpulseaudio.h"
 
+//: Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PulseAudio)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture audio using PulseAudio");
+
 bool Plugin::canLoad()
 {
 #ifdef USE_PIPEWIRE_DYNLOAD

@@ -20,6 +20,10 @@
 #include "plugin.h"
 #include "capturemmf.h"
 
+//: Name of the plugin or video effect (VideoSource/CameraCapture/Impl/MicrosoftMediaFoundation)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture video using Microsoft Media Foundation");
+
 QObject *Plugin::create()
 {
     return new CaptureMMF();

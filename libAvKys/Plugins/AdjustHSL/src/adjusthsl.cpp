@@ -20,6 +20,10 @@
 #include "adjusthsl.h"
 #include "adjusthslelement.h"
 
+//: Name of the plugin or video effect (VideoFilterGL/AdjustHSL)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Adjust HSL");
+
 QObject *AdjustHSL::create()
 {
     return new AdjustHSLElement();

@@ -20,6 +20,27 @@
 #include "plugin.h"
 #include "../commons/simdcore.h"
 
+Q_DECL_UNUSED static const char *pluginDescriptions[] = {
+    //: Name of the plugin or video effect (SimdOptimizations/Core/Impl/AVX)
+    QT_TRANSLATE_NOOP("PluginDescription", "AVX optimizations for the core library"),
+    //: Name of the plugin or video effect (SimdOptimizations/Core/Impl/AVX2)
+    QT_TRANSLATE_NOOP("PluginDescription", "AVX2 optimizations for the core library"),
+    //: Name of the plugin or video effect (SimdOptimizations/Core/Impl/MMX)
+    QT_TRANSLATE_NOOP("PluginDescription", "MMX optimizations for the core library"),
+    //: Name of the plugin or video effect (SimdOptimizations/Core/Impl/NEON)
+    QT_TRANSLATE_NOOP("PluginDescription", "NEON optimizations for the core library"),
+    //: Name of the plugin or video effect (SimdOptimizations/Core/Impl/RVV)
+    QT_TRANSLATE_NOOP("PluginDescription", "RISC-V Vector Extension optimizations for the core library"),
+    //: Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE)
+    QT_TRANSLATE_NOOP("PluginDescription", "SSE optimizations for the core library"),
+    //: Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE2)
+    QT_TRANSLATE_NOOP("PluginDescription", "SSE2 optimizations for the core library"),
+    //: Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE4.1)
+    QT_TRANSLATE_NOOP("PluginDescription", "SSE4.1 optimizations for the core library"),
+    //: Name of the plugin or video effect (SimdOptimizations/Core/Impl/SVE)
+    QT_TRANSLATE_NOOP("PluginDescription", "SVE optimizations for the core library")
+};
+
 QObject *Plugin::create()
 {
     return new SimdCore();

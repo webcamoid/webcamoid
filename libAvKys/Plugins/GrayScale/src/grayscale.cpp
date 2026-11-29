@@ -20,6 +20,10 @@
 #include "grayscale.h"
 #include "grayscaleelement.h"
 
+//: Name of the plugin or video effect (VideoFilterGL/GrayScale)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Black & White");
+
 QObject *GrayScale::create()
 {
     return new GrayScaleElement();

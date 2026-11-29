@@ -20,6 +20,10 @@
 #include "contrast.h"
 #include "contrastelement.h"
 
+//: Name of the plugin or video effect (VideoFilterGL/Contrast)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Contrast");
+
 QObject *Contrast::create()
 {
     return new ContrastElement();

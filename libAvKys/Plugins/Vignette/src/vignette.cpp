@@ -20,6 +20,10 @@
 #include "vignette.h"
 #include "vignetteelement.h"
 
+//: Name of the plugin or video effect (VideoFilterGL/Vignette)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Vignette");
+
 QObject *Vignette::create()
 {
     return new VignetteElement();

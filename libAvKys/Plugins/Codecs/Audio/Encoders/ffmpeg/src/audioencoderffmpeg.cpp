@@ -20,6 +20,10 @@
 #include "audioencoderffmpeg.h"
 #include "audioencoderffmpegelement.h"
 
+//: Name of the plugin or video effect (AudioEncoder/Framework/FFmpeg)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "FFmpeg audio encoders");
+
 QObject *AudioEncoderFFmpeg::create()
 {
     return new AudioEncoderFFmpegElement();

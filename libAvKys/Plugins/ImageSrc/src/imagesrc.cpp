@@ -20,6 +20,10 @@
 #include "imagesrc.h"
 #include "imagesrcelement.h"
 
+//: Name of the plugin or video effect (VideoSource/ImageSrc)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Use a static picture as a source");
+
 QObject *ImageSrc::create()
 {
     return new ImageSrcElement();

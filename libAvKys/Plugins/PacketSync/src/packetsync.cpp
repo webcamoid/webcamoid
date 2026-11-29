@@ -20,6 +20,10 @@
 #include "packetsync.h"
 #include "packetsyncelement.h"
 
+//: Name of the plugin or video effect (Utils/PacketSync)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Sort audio and video packets in time");
+
 QObject *PacketSync::create()
 {
     return new PacketSyncElement();

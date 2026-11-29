@@ -20,6 +20,10 @@
 #include "blur.h"
 #include "blurelement.h"
 
+//: Name of the plugin or video effect (VideoFilterGL/Blur)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Blur");
+
 QObject *Blur::create()
 {
     return new BlurElement();

@@ -20,6 +20,10 @@
 #include "edge.h"
 #include "edgeelement.h"
 
+//: Name of the plugin or video effect (VideoFilterGL/Edge)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Edge Detection");
+
 QObject *Edge::create()
 {
     return new EdgeElement();

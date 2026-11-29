@@ -26,6 +26,10 @@
 #include <X11/Xlib.h>
 #endif
 
+//: Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/Xlib)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture screen using Xlib");
+
 bool Plugin::canLoad()
 {
     if (qApp->platformName() == "wayland")

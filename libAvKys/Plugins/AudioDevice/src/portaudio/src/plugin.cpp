@@ -20,6 +20,10 @@
 #include "plugin.h"
 #include "audiodevportaudio.h"
 
+//: Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PortAudio)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture audio using PortAudio");
+
 QObject *Plugin::create()
 {
     return new AudioDevPortAudio();

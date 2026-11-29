@@ -20,6 +20,10 @@
 #include "plugin.h"
 #include "mediasourceffmpeg.h"
 
+//: Name of the plugin or video effect (MultimediaSource/MultiSrc/Impl/FFmpeg)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture video and audio from a file using FFmpeg");
+
 QObject *Plugin::create()
 {
     return new MediaSourceFFmpeg();

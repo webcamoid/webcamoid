@@ -20,6 +20,10 @@
 #include "plugin.h"
 #include "qtscreendev.h"
 
+//: Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/QtScreen)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Capture screen using Qt framework");
+
 QObject *Plugin::create()
 {
     return new QtScreenDev();

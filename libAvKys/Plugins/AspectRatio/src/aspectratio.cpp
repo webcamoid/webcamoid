@@ -20,6 +20,10 @@
 #include "aspectratio.h"
 #include "aspectratioelement.h"
 
+//: Name of the plugin or video effect (VideoFilterGL/AspectRatio)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Aspect ratio");
+
 QObject *AspectRatio::create()
 {
     return new AspectRatioElement();

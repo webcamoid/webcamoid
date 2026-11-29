@@ -20,6 +20,10 @@
 #include "changehsl.h"
 #include "changehslelement.h"
 
+//: Name of the plugin or video effect (VideoFilterGL/ChangeHSL)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "HSL Transform");
+
 QObject *ChangeHSL::create()
 {
     return new ChangeHSLElement();

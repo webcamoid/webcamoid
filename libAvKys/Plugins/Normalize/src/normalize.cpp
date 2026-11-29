@@ -20,6 +20,10 @@
 #include "normalize.h"
 #include "normalizeelement.h"
 
+//: Name of the plugin or video effect (VideoFilterGL/Normalize)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Normalize");
+
 QObject *Normalize::create()
 {
     return new NormalizeElement();

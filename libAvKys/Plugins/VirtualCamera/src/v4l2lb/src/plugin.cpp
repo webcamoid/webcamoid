@@ -20,6 +20,10 @@
 #include "plugin.h"
 #include "vcamv4l2lb.h"
 
+//: Name of the plugin or video effect (VideoSink/VirtualCamera/Impl/v4l2loopback)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Create a virtual camera using v4l2loopback driver");
+
 QObject *Plugin::create()
 {
     return new VCamV4L2LoopBack();

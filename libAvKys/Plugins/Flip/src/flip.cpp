@@ -20,6 +20,10 @@
 #include "flip.h"
 #include "flipelement.h"
 
+//: Name of the plugin or video effect (VideoFilterGL/Flip)
+Q_DECL_UNUSED static const char *pluginDescription =
+    QT_TRANSLATE_NOOP("PluginDescription", "Flip");
+
 QObject *Flip::create()
 {
     return new FlipElement();
