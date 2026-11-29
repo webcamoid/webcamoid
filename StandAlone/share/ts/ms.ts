@@ -5308,7 +5308,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="652"/>
         <source>Hold time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>Masa tahan (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="255"/>
@@ -5665,7 +5665,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/share/qml/main.qml" line="117"/>
         <source>Turbulence</source>
-        <translation type="unfinished"></translation>
+        <translation>Pergolakan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="44"/>
@@ -5680,48 +5680,48 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="62"/>
         <source>Camera distance</source>
-        <translation type="unfinished"></translation>
+        <translation>Jarak kamera</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="80"/>
         <source>Rotation X</source>
-        <translation type="unfinished"></translation>
+        <translation>Putaran X</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="98"/>
         <source>Rotation Y</source>
-        <translation type="unfinished"></translation>
+        <translation>Putaran Y</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="116"/>
         <source>Rotation Z</source>
-        <translation type="unfinished"></translation>
+        <translation>Putaran Z</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="134"/>
         <source>Speed X</source>
-        <translation type="unfinished"></translation>
+        <translation>Kelajuan X</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="152"/>
         <source>Speed Y</source>
-        <translation type="unfinished"></translation>
+        <translation>Kelajuan Y</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="170"/>
         <source>Speed Z</source>
-        <translation type="unfinished"></translation>
+        <translation>Kelajuan Z</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="188"/>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="148"/>
         <source>Keep aspect ratio</source>
-        <translation type="unfinished"></translation>
+        <translation>Kekalkan nisbah aspek</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="196"/>
         <source>Shading</source>
-        <translation type="unfinished"></translation>
+        <translation>Lorekan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/share/qml/main.qml" line="195"/>
@@ -6285,12 +6285,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/share/qml/main.qml" line="149"/>
         <source>Backgroud color</source>
-        <translation type="unfinished"></translation>
+        <translation>Warna latar belakang</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/share/qml/main.qml" line="151"/>
         <source>Choose the backgroud color</source>
-        <translation type="unfinished"></translation>
+        <translation>Pilih warna latar belakang</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="70"/>
@@ -6305,17 +6305,17 @@
     <message>
         <location filename="../qml/main.qml" line="183"/>
         <source>Creating &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Mencipta kamera maya &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="193"/>
         <source>Editing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Mengedit kamera maya &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="203"/>
         <source>Removing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Mengalih keluar kamera maya &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="386"/>
@@ -6453,17 +6453,17 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="34"/>
         <source>Segments</source>
-        <translation type="unfinished"></translation>
+        <translation>Segmen</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="70"/>
         <source>Rotation</source>
-        <translation type="unfinished"></translation>
+        <translation>Putaran</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="88"/>
         <source>Rotation speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Kelajuan putaran</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="106"/>
@@ -6480,7 +6480,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="142"/>
         <source>Mirror</source>
-        <translation type="unfinished"></translation>
+        <translation>Cerminkan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Swirl/share/qml/main.qml" line="66"/>
@@ -6490,32 +6490,32 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Nervous/share/qml/main.qml" line="42"/>
         <source>Smooth</source>
-        <translation type="unfinished"></translation>
+        <translation>Licinkan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/share/qml/main.qml" line="45"/>
         <source>Horizontal pan</source>
-        <translation type="unfinished"></translation>
+        <translation>Anjakan mendatar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/share/qml/main.qml" line="62"/>
         <source>Vertical pan</source>
-        <translation type="unfinished"></translation>
+        <translation>Anjakan menegak</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="27"/>
         <source>Red intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>Keamatan merah</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="45"/>
         <source>Green intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>Keamatan hijau</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="63"/>
         <source>Blue intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>Keamatan biru</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="75"/>
@@ -6526,232 +6526,232 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="79"/>
         <source>Text from</source>
-        <translation type="unfinished"></translation>
+        <translation>Teks daripada</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="81"/>
         <source>Text box</source>
-        <translation type="unfinished"></translation>
+        <translation>Kotak teks</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="81"/>
         <source>File</source>
-        <translation type="unfinished"></translation>
+        <translation>Fail</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="97"/>
         <source>Type the text here</source>
-        <translation type="unfinished"></translation>
+        <translation>Taip teks di sini</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="114"/>
         <source>Text file path</source>
-        <translation type="unfinished"></translation>
+        <translation>Laluan fail teks</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="115"/>
         <source>Search the text file to use</source>
-        <translation type="unfinished"></translation>
+        <translation>Cari fail teks untuk digunakan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="134"/>
         <source>The text updates automatically when the file changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Teks dikemas kini secara automatik apabila fail berubah.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="148"/>
         <source>Family</source>
-        <translation type="unfinished"></translation>
+        <translation>Keluarga fon</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="157"/>
         <source>Size (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Saiz (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="165"/>
         <source>Bold</source>
-        <translation type="unfinished"></translation>
+        <translation>Tebal</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="173"/>
         <source>Italic</source>
-        <translation type="unfinished"></translation>
+        <translation>Condong</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="181"/>
         <source>Underline</source>
-        <translation type="unfinished"></translation>
+        <translation>Garis bawah</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="189"/>
         <source>Strikethrough</source>
-        <translation type="unfinished"></translation>
+        <translation>Garis coret</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="197"/>
         <source>Letter spacing (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Jarak huruf (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="205"/>
         <source>Line spacing (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Jarak baris (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="214"/>
         <source>Antialiasing</source>
-        <translation type="unfinished"></translation>
+        <translation>Antialias</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="225"/>
         <source>Layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Susun atur</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="228"/>
         <source>Frame width</source>
-        <translation type="unfinished"></translation>
+        <translation>Lebar bingkai</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="237"/>
         <source>Frame height</source>
-        <translation type="unfinished"></translation>
+        <translation>Tinggi bingkai</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="246"/>
         <source>Horizontal alignment</source>
-        <translation type="unfinished"></translation>
+        <translation>Penjajaran mendatar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="249"/>
         <source>Center</source>
-        <translation type="unfinished"></translation>
+        <translation>Tengah</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="251"/>
         <source>Justify</source>
-        <translation type="unfinished"></translation>
+        <translation>Rata kiri dan kanan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="258"/>
         <source>Vertical alignment</source>
-        <translation type="unfinished"></translation>
+        <translation>Penjajaran menegak</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="261"/>
         <source>Middle</source>
-        <translation type="unfinished"></translation>
+        <translation>Tengah</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="269"/>
         <source>Word wrap</source>
-        <translation type="unfinished"></translation>
+        <translation>Balutan perkataan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="277"/>
         <source>Padding (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Jarak dalam (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="288"/>
         <source>Colors</source>
-        <translation type="unfinished"></translation>
+        <translation>Warna</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="291"/>
         <source>Text color</source>
-        <translation type="unfinished"></translation>
+        <translation>Warna teks</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="293"/>
         <source>Choose the text color</source>
-        <translation type="unfinished"></translation>
+        <translation>Pilih warna teks</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="305"/>
         <source>Background</source>
-        <translation type="unfinished"></translation>
+        <translation>Latar belakang</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="319"/>
         <source>Background fits the text</source>
-        <translation type="unfinished"></translation>
+        <translation>Latar belakang mengikut saiz teks</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="327"/>
         <source>Shape</source>
-        <translation type="unfinished"></translation>
+        <translation>Bentuk</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="331"/>
         <source>Cloud (thought)</source>
-        <translation type="unfinished"></translation>
+        <translation>Awan (fikiran)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="332"/>
         <source>Burst (shout)</source>
-        <translation type="unfinished"></translation>
+        <translation>Letupan (jeritan)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="339"/>
         <source>Corner radius</source>
-        <translation type="unfinished"></translation>
+        <translation>Jejari bucu</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="348"/>
         <source>Enable border</source>
-        <translation type="unfinished"></translation>
+        <translation>Dayakan sempadan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="356"/>
         <source>Border color</source>
-        <translation type="unfinished"></translation>
+        <translation>Warna sempadan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="358"/>
         <source>Choose the border color</source>
-        <translation type="unfinished"></translation>
+        <translation>Pilih warna sempadan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="368"/>
         <source>Border width (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Lebar sempadan (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="377"/>
         <source>Enable background shadow</source>
-        <translation type="unfinished"></translation>
+        <translation>Dayakan bayang latar belakang</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="385"/>
         <source>Background shadow color</source>
-        <translation type="unfinished"></translation>
+        <translation>Warna bayang latar belakang</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="387"/>
         <source>Choose the background shadow color</source>
-        <translation type="unfinished"></translation>
+        <translation>Pilih warna bayang latar belakang</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="397"/>
         <source>Background shadow horizontal offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ofset mendatar bayang latar belakang (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="406"/>
         <source>Background shadow vertical offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ofset menegak bayang latar belakang (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="415"/>
         <source>Background shadow blur (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Kabur bayang latar belakang (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="427"/>
         <source>Balloon tail</source>
-        <translation type="unfinished"></translation>
+        <translation>Ekor belon</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="432"/>
@@ -6761,132 +6761,132 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="433"/>
         <source>Pointer (speech)</source>
-        <translation type="unfinished"></translation>
+        <translation>Penunjuk (pertuturan)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="434"/>
         <source>Circles (thought)</source>
-        <translation type="unfinished"></translation>
+        <translation>Bulatan (fikiran)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="442"/>
         <source>Direction (degrees, 90 = down)</source>
-        <translation type="unfinished"></translation>
+        <translation>Arah (darjah, 90 = bawah)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="452"/>
         <source>Length (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Panjang (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="462"/>
         <source>Width (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Lebar (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="478"/>
         <source>Enable outline</source>
-        <translation type="unfinished"></translation>
+        <translation>Dayakan garis luar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="486"/>
         <source>Outline color</source>
-        <translation type="unfinished"></translation>
+        <translation>Warna garis luar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="488"/>
         <source>Choose the outline color</source>
-        <translation type="unfinished"></translation>
+        <translation>Pilih warna garis luar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="498"/>
         <source>Outline width (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Lebar garis luar (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="513"/>
         <source>Enable shadow</source>
-        <translation type="unfinished"></translation>
+        <translation>Dayakan bayang</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="523"/>
         <source>Choose the shadow color</source>
-        <translation type="unfinished"></translation>
+        <translation>Pilih warna bayang</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="533"/>
         <source>Horizontal offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ofset mendatar (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="542"/>
         <source>Vertical offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ofset menegak (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="551"/>
         <source>Blur (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Kabur (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="562"/>
         <source>Choose the text file</source>
-        <translation type="unfinished"></translation>
+        <translation>Pilih fail teks</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="564"/>
         <source>Text files</source>
-        <translation type="unfinished"></translation>
+        <translation>Fail teks</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="565"/>
         <source>All Files</source>
-        <translation type="unfinished">Semua Fail</translation>
+        <translation>Semua fail</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="83"/>
         <source>Still</source>
-        <translation type="unfinished"></translation>
+        <translation>Pegun</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="87"/>
         <source>Loop</source>
-        <translation type="unfinished"></translation>
+        <translation>Gelung</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="96"/>
         <source>Loop: while Freeze is off, the last seconds of video are kept in memory. When Freeze is on, they are played back and forth.</source>
-        <translation type="unfinished"></translation>
+        <translation>Gelung: apabila Beku dimatikan, beberapa saat terakhir video disimpan dalam memori. Apabila Beku dihidupkan, video tersebut dimainkan berulang-alik.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="97"/>
         <source>Still: when Freeze is on, the current frame is kept on the output.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pegun: apabila Beku dihidupkan, bingkai semasa dikekalkan pada output.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="106"/>
         <source>Freeze</source>
-        <translation type="unfinished"></translation>
+        <translation>Bekukan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="118"/>
         <source>Duration: %1 s</source>
-        <translation type="unfinished"></translation>
+        <translation>Tempoh: %1 s</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="138"/>
         <source>Loop maximum height</source>
-        <translation type="unfinished"></translation>
+        <translation>Ketinggian maksimum gelung</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="167"/>
         <source>The loop is stored at this height or lower and scaled up when played. Estimated memory: %1 MiB (30 FPS, 16:9).</source>
-        <translation type="unfinished"></translation>
+        <translation>Gelung disimpan pada ketinggian ini atau lebih rendah dan dibesarkan semasa dimainkan. Anggaran memori: %1 MiB (30 FPS, 16:9).</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="30"/>
         <source>Distortion</source>
-        <translation type="unfinished"></translation>
+        <translation>Herotan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="48"/>
