@@ -6652,537 +6652,537 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="277"/>
         <source>Padding (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Margens internas (píxeis)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="288"/>
         <source>Colors</source>
-        <translation type="unfinished"></translation>
+        <translation>Cores</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="291"/>
         <source>Text color</source>
-        <translation type="unfinished"></translation>
+        <translation>Cor do texto</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="293"/>
         <source>Choose the text color</source>
-        <translation type="unfinished"></translation>
+        <translation>Escolher a cor do texto</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="305"/>
         <source>Background</source>
-        <translation type="unfinished"></translation>
+        <translation>Fundo</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="319"/>
         <source>Background fits the text</source>
-        <translation type="unfinished"></translation>
+        <translation>Fundo ajustado ao texto</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="327"/>
         <source>Shape</source>
-        <translation type="unfinished"></translation>
+        <translation>Forma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="331"/>
         <source>Cloud (thought)</source>
-        <translation type="unfinished"></translation>
+        <translation>Nuvem (pensamento)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="332"/>
         <source>Burst (shout)</source>
-        <translation type="unfinished"></translation>
+        <translation>Explosão (grito)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="339"/>
         <source>Corner radius</source>
-        <translation type="unfinished"></translation>
+        <translation>Raio dos cantos</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="348"/>
         <source>Enable border</source>
-        <translation type="unfinished"></translation>
+        <translation>Ativar contorno</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="356"/>
         <source>Border color</source>
-        <translation type="unfinished"></translation>
+        <translation>Cor do contorno</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="358"/>
         <source>Choose the border color</source>
-        <translation type="unfinished"></translation>
+        <translation>Escolher a cor do contorno</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="368"/>
         <source>Border width (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Largura do contorno (píxeis)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="377"/>
         <source>Enable background shadow</source>
-        <translation type="unfinished"></translation>
+        <translation>Ativar sombra do fundo</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="385"/>
         <source>Background shadow color</source>
-        <translation type="unfinished"></translation>
+        <translation>Cor da sombra do fundo</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="387"/>
         <source>Choose the background shadow color</source>
-        <translation type="unfinished"></translation>
+        <translation>Escolher a cor da sombra do fundo</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="397"/>
         <source>Background shadow horizontal offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Deslocamento horizontal da sombra do fundo (píxeis)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="406"/>
         <source>Background shadow vertical offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Deslocamento vertical da sombra do fundo (píxeis)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="415"/>
         <source>Background shadow blur (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Desfoque da sombra do fundo (píxeis)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="427"/>
         <source>Balloon tail</source>
-        <translation type="unfinished"></translation>
+        <translation>Cauda do balão</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="432"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="433"/>
         <source>Pointer (speech)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponteiro (fala)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="434"/>
         <source>Circles (thought)</source>
-        <translation type="unfinished"></translation>
+        <translation>Círculos (pensamento)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="442"/>
         <source>Direction (degrees, 90 = down)</source>
-        <translation type="unfinished"></translation>
+        <translation>Direção (graus, 90 = baixo)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="452"/>
         <source>Length (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Comprimento (píxeis)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="462"/>
         <source>Width (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Largura (píxeis)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="478"/>
         <source>Enable outline</source>
-        <translation type="unfinished"></translation>
+        <translation>Ativar contorno</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="486"/>
         <source>Outline color</source>
-        <translation type="unfinished"></translation>
+        <translation>Cor do contorno</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="488"/>
         <source>Choose the outline color</source>
-        <translation type="unfinished"></translation>
+        <translation>Escolher a cor do contorno</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="498"/>
         <source>Outline width (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Largura do contorno (píxeis)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="513"/>
         <source>Enable shadow</source>
-        <translation type="unfinished"></translation>
+        <translation>Ativar sombra</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="523"/>
         <source>Choose the shadow color</source>
-        <translation type="unfinished"></translation>
+        <translation>Escolher a cor da sombra</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="533"/>
         <source>Horizontal offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Deslocamento horizontal (píxeis)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="542"/>
         <source>Vertical offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Deslocamento vertical (píxeis)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="551"/>
         <source>Blur (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Desfoque (píxeis)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="562"/>
         <source>Choose the text file</source>
-        <translation type="unfinished"></translation>
+        <translation>Escolher o ficheiro de texto</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="564"/>
         <source>Text files</source>
-        <translation type="unfinished"></translation>
+        <translation>Ficheiros de texto</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="565"/>
         <source>All Files</source>
-        <translation type="unfinished">Todos os Ficheiros</translation>
+        <translation>Todos os ficheiros</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="83"/>
         <source>Still</source>
-        <translation type="unfinished"></translation>
+        <translation>Imagem fixa</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="87"/>
         <source>Loop</source>
-        <translation type="unfinished"></translation>
+        <translation>Ciclo</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="96"/>
         <source>Loop: while Freeze is off, the last seconds of video are kept in memory. When Freeze is on, they are played back and forth.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ciclo: enquanto Congelar estiver desativado, os últimos segundos de vídeo são mantidos na memória. Quando Congelar está ativado, são reproduzidos para a frente e para trás.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="97"/>
         <source>Still: when Freeze is on, the current frame is kept on the output.</source>
-        <translation type="unfinished"></translation>
+        <translation>Imagem fixa: quando Congelar está ativado, o fotograma atual é mantido na saída.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="106"/>
         <source>Freeze</source>
-        <translation type="unfinished"></translation>
+        <translation>Congelar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="118"/>
         <source>Duration: %1 s</source>
-        <translation type="unfinished"></translation>
+        <translation>Duração: %1 s</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="138"/>
         <source>Loop maximum height</source>
-        <translation type="unfinished"></translation>
+        <translation>Altura máxima do ciclo</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="167"/>
         <source>The loop is stored at this height or lower and scaled up when played. Estimated memory: %1 MiB (30 FPS, 16:9).</source>
-        <translation type="unfinished"></translation>
+        <translation>O ciclo é armazenado nesta altura ou inferior e ampliado durante a reprodução. Memória estimada: %1 MiB (30 FPS, 16:9).</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="30"/>
         <source>Distortion</source>
-        <translation type="unfinished"></translation>
+        <translation>Distorção</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="48"/>
         <source>Edge distortion</source>
-        <translation type="unfinished"></translation>
+        <translation>Distorção das extremidades</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="84"/>
         <source>Horizontal center</source>
-        <translation type="unfinished"></translation>
+        <translation>Centro horizontal</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="102"/>
         <source>Vertical center</source>
-        <translation type="unfinished"></translation>
+        <translation>Centro vertical</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="33"/>
         <source>Radar color</source>
-        <translation type="unfinished"></translation>
+        <translation>Cor do radar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="35"/>
         <source>Choose the radar color</source>
-        <translation type="unfinished"></translation>
+        <translation>Escolher a cor do radar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="54"/>
         <source>Glow intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>Intensidade do brilho</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="72"/>
         <source>Sweep speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Velocidade de varrimento</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="90"/>
         <source>Sweep width</source>
-        <translation type="unfinished"></translation>
+        <translation>Largura de varrimento</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="108"/>
         <source>Fade speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Velocidade de desaparecimento</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="126"/>
         <source>Keep color</source>
-        <translation type="unfinished"></translation>
+        <translation>Manter cor</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="134"/>
         <source>Circular radar</source>
-        <translation type="unfinished"></translation>
+        <translation>Radar circular</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="142"/>
         <source>Enable glow</source>
-        <translation type="unfinished"></translation>
+        <translation>Ativar brilho</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="150"/>
         <source>Enable grid</source>
-        <translation type="unfinished"></translation>
+        <translation>Ativar grelha</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="158"/>
         <source>Grid opacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Opacidade da grelha</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="34"/>
         <source>Glitch rate</source>
-        <translation type="unfinished"></translation>
+        <translation>Frequência de falhas</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="70"/>
         <source>Block displacement</source>
-        <translation type="unfinished"></translation>
+        <translation>Deslocamento de blocos</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="88"/>
         <source>RGB split</source>
-        <translation type="unfinished"></translation>
+        <translation>Separação RGB</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="106"/>
         <source>Line jitter</source>
-        <translation type="unfinished"></translation>
+        <translation>Oscilação das linhas</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="124"/>
         <source>Corruption</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrupção</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="160"/>
         <source>Datamosh</source>
-        <translation type="unfinished"></translation>
+        <translation>Datamosh</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="178"/>
         <source>Datamosh motion</source>
-        <translation type="unfinished"></translation>
+        <translation>Movimento Datamosh</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="196"/>
         <source>Keyframe interval (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Intervalo entre fotogramas-chave (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="62"/>
         <source>Fill time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tempo de preenchimento (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="80"/>
         <source>Fall time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tempo de queda (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="98"/>
         <source>Hold time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tempo de retenção (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="116"/>
         <source>Explosion time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tempo de explosão (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="134"/>
         <source>Explosion power</source>
-        <translation type="unfinished"></translation>
+        <translation>Potência da explosão</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="152"/>
         <source>Piece color</source>
-        <translation type="unfinished"></translation>
+        <translation>Cor da peça</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="170"/>
         <source>Border</source>
-        <translation type="unfinished"></translation>
+        <translation>Contorno</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="188"/>
         <source>Smart placement</source>
-        <translation type="unfinished"></translation>
+        <translation>Posicionamento inteligente</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="34"/>
         <source>Window frame</source>
-        <translation type="unfinished"></translation>
+        <translation>Moldura da janela</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="42"/>
         <source>Elephants in their own window</source>
-        <translation type="unfinished"></translation>
+        <translation>Elefantes na sua própria janela</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="50"/>
         <source>Realistic elephant</source>
-        <translation type="unfinished"></translation>
+        <translation>Elefante realista</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="58"/>
         <source>Camera window size</source>
-        <translation type="unfinished"></translation>
+        <translation>Tamanho da janela da câmara</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="76"/>
         <source>Elephants</source>
-        <translation type="unfinished"></translation>
+        <translation>Elefantes</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="94"/>
         <source>Elephant speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Velocidade dos elefantes</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="112"/>
         <source>Elephant size</source>
-        <translation type="unfinished"></translation>
+        <translation>Tamanho dos elefantes</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="130"/>
         <source>Dithering</source>
-        <translation type="unfinished"></translation>
+        <translation>Pontilhismo</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="156"/>
         <source>Stretch to the frame</source>
-        <translation type="unfinished"></translation>
+        <translation>Ajustar à moldura</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="37"/>
         <source>Graph</source>
-        <translation type="unfinished"></translation>
+        <translation>Gráfico</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="44"/>
         <source>Waveform</source>
-        <translation type="unfinished"></translation>
+        <translation>Forma de onda</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="48"/>
         <source>Spectrum</source>
-        <translation type="unfinished"></translation>
+        <translation>Espetro</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="59"/>
         <source>Radius (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Raio (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="78"/>
         <source>Amplitude (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Amplitude (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="97"/>
         <source>Rotation (°)</source>
-        <translation type="unfinished"></translation>
+        <translation>Rotação (°)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="116"/>
         <source>Symmetric</source>
-        <translation type="unfinished"></translation>
+        <translation>Simétrico</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="127"/>
         <source>Gain (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ganho (dB)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="29"/>
         <source>Horizontal position (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Posição horizontal (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="48"/>
         <source>Vertical position (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Posição vertical (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="67"/>
         <source>Ball size (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tamanho da esfera (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="86"/>
         <source>Mirror rows</source>
-        <translation type="unfinished"></translation>
+        <translation>Linhas espelhadas</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="105"/>
         <source>Spin speed (°/s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Velocidade de rotação (°/s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="124"/>
         <source>Lights</source>
-        <translation type="unfinished"></translation>
+        <translation>Luzes</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="143"/>
         <source>Light intensity (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Intensidade da luz (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="162"/>
         <source>Light spot size (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tamanho do foco de luz (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="181"/>
         <source>Strobe (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Estroboscópio (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="200"/>
         <source>Room darkness (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Escuridão da sala (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="219"/>
         <source>Video in the mirrors (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Vídeo nos espelhos (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="238"/>
         <source>Sensitivity (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Sensibilidade (dB)</translation>
     </message>
 </context>
 </TS>
