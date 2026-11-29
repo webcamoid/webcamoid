@@ -2411,19 +2411,19 @@
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/v4l2lb/src/plugin.cpp" line="25"/>
         <source>Create a virtual camera using v4l2loopback driver</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera/Impl/v4l2loopback)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Cipta kamera maya menggunakan pemacu v4l2loopback</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/virtualcamera.cpp" line="27"/>
         <source>Create a virtual camera to share with other programs</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Cipta kamera maya untuk dikongsi dengan program lain</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/src/zoom.cpp" line="25"/>
         <source>Zoom</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Zoom)</extracomment>
-        <translation type="unfinished">Zum</translation>
+        <translation>Zum</translation>
     </message>
 </context>
 <context>
@@ -2649,17 +2649,17 @@
     <message>
         <location filename="../../src/videolayer.cpp" line="1409"/>
         <source>Text</source>
-        <translation type="unfinished">Teks</translation>
+        <translation>Teks</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="184"/>
         <source>Cannot create %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Tidak dapat mencipta %1</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="200"/>
         <source>Cannot make %1 executable</source>
-        <translation type="unfinished"></translation>
+        <translation>Tidak dapat menjadikan %1 boleh dilaksanakan</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="213"/>
@@ -2667,112 +2667,112 @@
         <location filename="../../src/dailybuildinstaller.cpp" line="276"/>
         <location filename="../../src/dailybuildinstaller.cpp" line="293"/>
         <source>Cannot start the installer %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Tidak dapat memulakan pemasang %1</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="236"/>
         <source>Cannot share %1 with the installer</source>
-        <translation type="unfinished"></translation>
+        <translation>Tidak dapat berkongsi %1 dengan pemasang</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="303"/>
         <source>Cannot find %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Tidak dapat mencari %1</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="169"/>
         <source>Invalid download address</source>
-        <translation type="unfinished"></translation>
+        <translation>Alamat muat turun tidak sah</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="176"/>
         <source>You are not signed in</source>
-        <translation type="unfinished"></translation>
+        <translation>Anda belum log masuk</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="235"/>
         <source>Cannot write the downloaded file: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Tidak dapat menulis fail yang dimuat turun: %1</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="242"/>
         <source>The file is too large</source>
-        <translation type="unfinished"></translation>
+        <translation>Fail terlalu besar</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="268"/>
         <source>Invalid redirection</source>
-        <translation type="unfinished"></translation>
+        <translation>Pengalihan tidak sah</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="275"/>
         <source>Refusing an insecure redirection</source>
-        <translation type="unfinished"></translation>
+        <translation>Pengalihan tidak selamat ditolak</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="288"/>
         <source>Your account has no access to this build</source>
-        <translation type="unfinished"></translation>
+        <translation>Akaun anda tidak mempunyai akses kepada binaan ini</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="301"/>
         <source>The downloaded file has an unexpected size</source>
-        <translation type="unfinished"></translation>
+        <translation>Saiz fail yang dimuat turun tidak seperti yang dijangka</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="311"/>
         <source>The downloaded file is corrupt (checksum mismatch)</source>
-        <translation type="unfinished"></translation>
+        <translation>Fail yang dimuat turun rosak (checksum tidak sepadan)</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="323"/>
         <source>Cannot save the file as %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Tidak dapat menyimpan fail sebagai %1</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="333"/>
         <location filename="../../src/githubauth.cpp" line="389"/>
         <source>The code expired, please try again</source>
-        <translation type="unfinished"></translation>
+        <translation>Kod telah tamat tempoh, sila cuba lagi</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="369"/>
         <location filename="../../src/githubauth.cpp" line="418"/>
         <location filename="../../src/githubdailybuilds.cpp" line="420"/>
         <source>Invalid response from GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Respons daripada GitHub tidak sah</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="392"/>
         <source>Authorization was denied</source>
-        <translation type="unfinished"></translation>
+        <translation>Kebenaran telah ditolak</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="427"/>
         <source>The daily build for this platform is not available right now</source>
-        <translation type="unfinished"></translation>
+        <translation>Binaan harian untuk platform ini tidak tersedia buat masa ini</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="456"/>
         <location filename="../../src/githubdailybuilds.cpp" line="532"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation type="unfinished"></translation>
+        <translation>Sesi GitHub anda telah tamat tempoh, sila log masuk semula</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="465"/>
         <source>GitHub rate limit reached, try again later</source>
-        <translation type="unfinished"></translation>
+        <translation>Had kadar GitHub telah dicapai, cuba lagi kemudian</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="468"/>
         <location filename="../../src/githubdailybuilds.cpp" line="476"/>
         <source>Your account has no access to the daily builds</source>
-        <translation type="unfinished"></translation>
+        <translation>Akaun anda tidak mempunyai akses kepada binaan harian</translation>
     </message>
     <message>
         <location filename="../../src/dailybuilds.cpp" line="416"/>
         <source>Allow Webcamoid to install apps in the Android settings that just opened, then try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Benarkan Webcamoid memasang aplikasi dalam tetapan Android yang baru dibuka, kemudian cuba lagi.</translation>
     </message>
 </context>
 <context>
@@ -3128,243 +3128,243 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="118"/>
         <source>%1 MB</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="123"/>
         <source>Built on %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Dibina pada %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="127"/>
         <source>commit %1</source>
-        <translation type="unfinished"></translation>
+        <translation>komit %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="144"/>
         <source>Downloading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedang memuat turun...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="148"/>
         <source>Update ready to install</source>
-        <translation type="unfinished"></translation>
+        <translation>Kemas kini sedia untuk dipasang</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="149"/>
         <source>Download ready</source>
-        <translation type="unfinished">Muat turun sedia</translation>
+        <translation>Muat turun sedia</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="153"/>
         <source>A newer daily build was skipped</source>
-        <translation type="unfinished"></translation>
+        <translation>Binaan harian yang lebih baharu telah dilangkau</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="154"/>
         <source>New daily build available</source>
-        <translation type="unfinished"></translation>
+        <translation>Binaan harian baharu tersedia</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="157"/>
         <source>You have the latest daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Anda sudah mempunyai binaan harian terkini</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="160"/>
         <source>You are using a build newer than the daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Anda sedang menggunakan binaan yang lebih baharu daripada binaan harian</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="162"/>
         <source>Latest daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Binaan harian terkini</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="169"/>
         <source>Never</source>
-        <translation type="unfinished">Tidak pernah</translation>
+        <translation>Jangan sekali-kali</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="213"/>
         <source>Update channel</source>
-        <translation type="unfinished"></translation>
+        <translation>Saluran kemas kini</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="222"/>
         <source>Stable releases</source>
-        <translation type="unfinished"></translation>
+        <translation>Keluaran stabil</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="230"/>
         <source>Recommended for most people. Available to everyone.</source>
-        <translation type="unfinished"></translation>
+        <translation>Disyorkan untuk kebanyakan pengguna. Tersedia kepada semua orang.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="247"/>
         <source>Daily builds</source>
-        <translation type="unfinished"></translation>
+        <translation>Binaan harian</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="280"/>
         <source>Sponsors</source>
-        <translation type="unfinished"></translation>
+        <translation>Penaja</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation type="unfinished"></translation>
+        <translation>Binaan pembangunan terkini, dikemas kini setiap hari. Belum menjadi penaja? &lt;a href=&quot;sponsor&quot;&gt;Jadi penaja&lt;/a&gt; untuk mengaksesnya.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
         <source>GitHub account</source>
-        <translation type="unfinished"></translation>
+        <translation>Akaun GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="313"/>
         <source>Sign in with the GitHub account you sponsor with to download the daily builds.</source>
-        <translation type="unfinished"></translation>
+        <translation>Log masuk menggunakan akaun GitHub yang anda gunakan untuk menaja projek ini bagi memuat turun binaan harian.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="317"/>
         <source>Sign in with GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Log masuk dengan GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="331"/>
         <source>Contacting GitHub...</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedang menghubungi GitHub...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="332"/>
         <source>Open GitHub and enter this code to sign in:</source>
-        <translation type="unfinished"></translation>
+        <translation>Buka GitHub dan masukkan kod ini untuk log masuk:</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="356"/>
         <source>Copy code</source>
-        <translation type="unfinished"></translation>
+        <translation>Salin kod</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="365"/>
         <source>Open GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Buka GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="384"/>
         <source>Waiting for authorization... the code expires in %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Menunggu kebenaran... kod akan tamat tempoh dalam %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="390"/>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="504"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Batal</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="404"/>
         <source>Signed in with GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Berjaya log masuk dengan GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="405"/>
         <source>Signed in as &lt;b&gt;%1&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Log masuk sebagai &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="412"/>
         <source>Sign out</source>
-        <translation type="unfinished"></translation>
+        <translation>Log keluar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="419"/>
         <source>This system has no secure storage for credentials, so your session will not be saved. You will have to sign in again the next time you check for updates after restarting Webcamoid.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sistem ini tidak mempunyai storan selamat untuk kelayakan log masuk, jadi sesi anda tidak akan disimpan. Anda perlu log masuk semula apabila menyemak kemas kini selepas memulakan semula Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Pastikan anda menaja projek ini dan telah menerima jemputan ke repositori peribadi. &lt;a href=&quot;sponsor&quot;&gt;Jadi penaja&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>
         <source>Daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Binaan harian</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="464"/>
         <source>Checking for the latest daily build...</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedang menyemak binaan harian terkini...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="514"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Muat turun selesai dan telah disahkan. Android akan meminta anda mengesahkan pemasangan.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="516"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Muat turun selesai dan telah disahkan. Webcamoid akan ditutup untuk menjalankan pemasang.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="518"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Muat turun selesai dan telah disahkan. Versi baharu akan disusun dan dipasang melalui tetingkap Terminal; sementara itu, anda boleh terus menggunakan Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="520"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation type="unfinished"></translation>
+        <translation>Muat turun selesai dan telah disahkan. Webcamoid akan ditutup untuk menjalankan versi baharu.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="528"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pemasang sedang berjalan dalam Terminal. Apabila penyusunan selesai, anda akan diminta menutup Webcamoid untuk menyelesaikan pemasangan.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="538"/>
         <source>Run again</source>
-        <translation type="unfinished"></translation>
+        <translation>Jalankan semula</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="540"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Pasang</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="541"/>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>Jalankan</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="551"/>
         <source>Show in folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunjukkan dalam folder</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="564"/>
         <source>Download</source>
-        <translation type="unfinished"></translation>
+        <translation>Muat turun</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="573"/>
         <source>Open downloads page</source>
-        <translation type="unfinished"></translation>
+        <translation>Buka halaman muat turun</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="580"/>
         <source>Skip this build</source>
-        <translation type="unfinished"></translation>
+        <translation>Langkau binaan ini</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="599"/>
         <source>&lt;b&gt;Last checked&lt;/b&gt;: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Kali terakhir disemak&lt;/b&gt;: %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="605"/>
         <source>Check now</source>
-        <translation type="unfinished"></translation>
+        <translation>Semak sekarang</translation>
     </message>
 </context>
 <context>
@@ -3372,7 +3372,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="42"/>
         <source>New daily build available!</source>
-        <translation type="unfinished"></translation>
+        <translation>Binaan harian baharu tersedia!</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="32"/>
@@ -3382,32 +3382,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="36"/>
         <source>Downloading the new daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedang memuat turun binaan harian baharu</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="38"/>
         <source>New daily build ready</source>
-        <translation type="unfinished"></translation>
+        <translation>Binaan harian baharu sedia</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="40"/>
         <source>The download failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Muat turun gagal</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="116"/>
         <source>%1 MB</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="121"/>
         <source>%1% of %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1% daripada %2</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="178"/>
         <source>A new daily build is available (commit %1). Download it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Binaan harian baharu tersedia (komit %1). Muat turunnya sekarang?</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="180"/>
@@ -3417,32 +3417,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="188"/>
         <source>Downloading and verifying the new build. You can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sedang memuat turun dan mengesahkan binaan baharu. Anda boleh terus menggunakan Webcamoid sementara itu.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="209"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Muat turun selesai dan telah disahkan. Android akan meminta anda mengesahkan pemasangan.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="211"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Muat turun selesai dan telah disahkan. Webcamoid akan ditutup untuk menjalankan pemasang.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="213"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Muat turun selesai dan telah disahkan. Versi baharu akan disusun dan dipasang melalui tetingkap Terminal; sementara itu, anda boleh terus menggunakan Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="215"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation type="unfinished"></translation>
+        <translation>Muat turun selesai dan telah disahkan. Webcamoid akan ditutup untuk menjalankan versi baharu.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="224"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pemasang sedang berjalan dalam Terminal. Apabila penyusunan selesai, anda akan diminta menutup Webcamoid untuk menyelesaikan pemasangan.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="252"/>
@@ -3457,17 +3457,17 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="279"/>
         <source>Run again</source>
-        <translation type="unfinished"></translation>
+        <translation>Jalankan semula</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="284"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Pasang</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="285"/>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>Jalankan</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="287"/>
@@ -3482,7 +3482,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="325"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Batal</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="327"/>
@@ -3864,7 +3864,7 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="111"/>
         <source>Text</source>
-        <translation type="unfinished">Teks</translation>
+        <translation>Teks</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="113"/>
@@ -6521,7 +6521,7 @@
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="75"/>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="102"/>
         <source>Text</source>
-        <translation type="unfinished">Teks</translation>
+        <translation>Teks</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="79"/>
