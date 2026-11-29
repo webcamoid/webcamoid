@@ -3564,7 +3564,7 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation>Această sursă video nu este asociată unei intrări audio. Asociază <a href=&quot;source&quot;>sursa</a> unei intrări audio pentru ca acest efect să funcționeze.</translation>
+        <translation>Această sursă video nu este asociată unei intrări audio. Asociază &lt;a href=&quot;source&quot;&gt;sursa&lt;/a&gt; unei intrări audio pentru ca acest efect să funcționeze.</translation>
     </message>
 </context>
 <context>
@@ -4255,7 +4255,7 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation>Pentru mai multe informații, poți consulta <a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;>documentația Microsoft despre camerele de rețea</a></translation>
+        <translation>Pentru mai multe informații, poți consulta &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;documentația Microsoft despre camerele de rețea&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
