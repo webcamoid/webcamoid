@@ -150,12 +150,12 @@
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="28"/>
         <source>Audio Encoder Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Opcions del còdec àudio</translation>
     </message>
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="205"/>
         <source>Show advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Afichar las opcions avançadas</translation>
     </message>
 </context>
 <context>
@@ -405,19 +405,19 @@
         <location filename="../qml/ColorSchemeAddEdit.qml" line="639"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="919"/>
         <source>Ok</source>
-        <translation type="unfinished"></translation>
+        <translation>D'acòrdi</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="647"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="927"/>
         <source>Warning</source>
-        <translation type="unfinished"></translation>
+        <translation>Avertiment</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="655"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="935"/>
         <source>Error</source>
-        <translation type="unfinished"></translation>
+        <translation>Error</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="680"/>
@@ -464,7 +464,7 @@
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="688"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Estat</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="704"/>
@@ -730,109 +730,109 @@
     <message>
         <location filename="../qml/CompositionConfig.qml" line="28"/>
         <source>Composition</source>
-        <translation type="unfinished"></translation>
+        <translation>Composicion</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="29"/>
         <source>Configure the canvas, the output resolution, and the frame rate.</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurar lo canavàs, la resolucion de sortida e la frequéncia d'imatges.</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="130"/>
         <source>Orientation</source>
-        <translation type="unfinished"></translation>
+        <translation>Orientacion</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="131"/>
         <source>Landscape</source>
-        <translation type="unfinished"></translation>
+        <translation>Païsatge</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="131"/>
         <source>Portrait</source>
-        <translation type="unfinished"></translation>
+        <translation>Retrach</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="158"/>
         <location filename="../qml/CompositionConfig.qml" line="177"/>
         <source>Canvas resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>Resolucion del canavàs</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="215"/>
         <source>Custom</source>
-        <translation type="unfinished">Personalizar</translation>
+        <translation>Personalizat</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="264"/>
         <source>%1×%2 @ %3 FPS</source>
-        <translation type="unfinished"></translation>
+        <translation>%1×%2 @ %3 FPS</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="231"/>
         <location filename="../qml/CompositionConfig.qml" line="250"/>
         <source>Output resolution</source>
-        <translation type="unfinished"></translation>
+        <translation>Resolucion de sortida</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="219"/>
         <source>%1×%2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1×%2</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="270"/>
         <source>same as the canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>parièr al canavàs</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="277"/>
         <source>Canvas color</source>
-        <translation type="unfinished"></translation>
+        <translation>Color del canavàs</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="279"/>
         <source>Choose the canvas color</source>
-        <translation type="unfinished"></translation>
+        <translation>Causir la color del canavàs</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="293"/>
         <source>Advanced settings</source>
-        <translation type="unfinished">Paramètres avançats</translation>
+        <translation>Paramètres avançats</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="306"/>
         <source>Canvas size</source>
-        <translation type="unfinished"></translation>
+        <translation>Talha del canavàs</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="324"/>
         <source>Width</source>
-        <translation type="unfinished">Largor</translation>
+        <translation>Largor</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="353"/>
         <source>Height</source>
-        <translation type="unfinished">Nautor</translation>
+        <translation>Nautor</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="382"/>
         <source>Frame rate</source>
-        <translation type="unfinished">Frequéncia d&apos;imatge</translation>
+        <translation>Frequéncia d'imatges</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="406"/>
         <source>Canvas output buffers</source>
-        <translation type="unfinished"></translation>
+        <translation>Buffers de sortida del canavàs</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="417"/>
         <source>Enable asynchronous read</source>
-        <translation type="unfinished"></translation>
+        <translation>Activar la lectura asincròna</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="433"/>
         <source>Output buffers</source>
-        <translation type="unfinished"></translation>
+        <translation>Buffers de sortida</translation>
     </message>
 </context>
 <context>
@@ -859,32 +859,32 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="30"/>
         <source>Install the new version?</source>
-        <translation type="unfinished"></translation>
+        <translation>Installar la novèla version ?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="31"/>
         <source>Run the new version?</source>
-        <translation type="unfinished"></translation>
+        <translation>Aviar la novèla version ?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="54"/>
         <source>Android will ask you to confirm the installation, and Webcamoid will close when it starts. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Android vos demandarà de confirmar l'installacion e Webcamoid se tamparà quand començarà. Se sètz a difusar o enregistrar, acabatz d'en primièr.&lt;br /&gt;&lt;br /&gt;Volètz installar la novèla version ara ?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="56"/>
         <source>Webcamoid will close and the installer will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Webcamoid se tamparà e l'installador s'aviarà. Se sètz a difusar o enregistrar, acabatz d'en primièr.&lt;br /&gt;&lt;br /&gt;Volètz installar la novèla version ara ?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="58"/>
         <source>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Una fenèstra Terminal se dobrirà per compilar e installar la novèla version sus vòstre Mac. Aquò pòt prene de temps e demandar vòstre senhal administrator. Podètz contunhar d'utilizar Webcamoid pendent la compilacion. A la fin, l'installador vos demandarà de tampar Webcamoid per acabar l'installacion.&lt;br /&gt;&lt;br /&gt;Volètz començar ara ?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="60"/>
         <source>Webcamoid will close and the new version will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to run the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Webcamoid se tamparà e la novèla version s'aviarà. Se sètz a difusar o enregistrar, acabatz d'en primièr.&lt;br /&gt;&lt;br /&gt;Volètz aviar la novèla version ara ?</translation>
     </message>
 </context>
 <context>
@@ -893,7 +893,7 @@
         <location filename="../../src/dailybuilds.cpp" line="374"/>
         <location filename="../../src/dailybuilds.cpp" line="543"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation type="unfinished"></translation>
+        <translation>Vòstra session GitHub a expirat, reconnectatz-vos.</translation>
     </message>
 </context>
 <context>
@@ -1003,89 +1003,89 @@
     <message>
         <location filename="../qml/EncodingConfig.qml" line="29"/>
         <source>Encoding</source>
-        <translation type="unfinished"></translation>
+        <translation>Codificacion</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="30"/>
         <source>Configure the video and audio encoding shared by recording and streaming.</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurar la codificacion vidèo e àudio utilizada per l'enregistrament e la difusion.</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="49"/>
         <source>%1 (hardware)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (material)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="106"/>
         <source>Video</source>
-        <translation type="unfinished">Vidèo</translation>
+        <translation>Vidèo</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="124"/>
         <source>Video bitrate (kbps)</source>
-        <translation type="unfinished">Debit vidèo (kbps)</translation>
+        <translation>Debit binari vidèo (kbps)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="141"/>
         <source>Keyframes interval (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>Interval dels imatges claus (ms)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="159"/>
         <source>Advanced video options</source>
-        <translation type="unfinished"></translation>
+        <translation>Opcions vidèo avançadas</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="171"/>
         <source>Video codec associations</source>
-        <translation type="unfinished"></translation>
+        <translation>Associacions dels còdecs vidèo</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="221"/>
         <location filename="../qml/EncodingConfig.qml" line="394"/>
         <source>Configure the encoder</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurar lo còdec</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="229"/>
         <location filename="../qml/EncodingConfig.qml" line="402"/>
         <source>Configure the %1 encoder</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurar lo còdec %1</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="243"/>
         <source>MJPEG quality: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Qualitat MJPEG : %1</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="265"/>
         <source>MJPEG quality</source>
-        <translation type="unfinished"></translation>
+        <translation>Qualitat MJPEG</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="279"/>
         <source>Audio</source>
-        <translation type="unfinished">Àudio</translation>
+        <translation>Àudio</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="297"/>
         <source>Audio bitrate (kbps)</source>
-        <translation type="unfinished">Debit àudio (kbps)</translation>
+        <translation>Debit binari àudio (kbps)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="314"/>
         <source>Audio sampling rate (Hz)</source>
-        <translation type="unfinished"></translation>
+        <translation>Frequéncia d'escandalhatge àudio (Hz)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="332"/>
         <source>Advanced audio options</source>
-        <translation type="unfinished"></translation>
+        <translation>Opcions àudio avançadas</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="344"/>
         <source>Audio codec associations</source>
-        <translation type="unfinished"></translation>
+        <translation>Associacions dels còdecs àudio</translation>
     </message>
 </context>
 <context>
@@ -1093,12 +1093,12 @@
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="31"/>
         <source>Camera not found</source>
-        <translation type="unfinished"></translation>
+        <translation>Càmera pas trobada</translation>
     </message>
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="41"/>
         <source>It was not found any connected camera.&lt;br/&gt;Fallingback to the screen capture.</source>
-        <translation type="unfinished"></translation>
+        <translation>Cap de càmera connectada pas trobada.&lt;br/&gt;Utilizacion de la captura d'ecran a la plaça.</translation>
     </message>
 </context>
 <context>
@@ -1151,17 +1151,17 @@
     <message>
         <location filename="../qml/GeneralConfig.qml" line="110"/>
         <source>Show current FPS in title bar</source>
-        <translation type="unfinished"></translation>
+        <translation>Afichar los FPS actuals dins la barra de títol</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="123"/>
         <source>Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Lenga</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="140"/>
         <source>System default</source>
-        <translation type="unfinished"></translation>
+        <translation>Valor per defaut del sistèma</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="182"/>
@@ -1184,12 +1184,12 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="107"/>
         <source>Cannot write %1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Impossible d'escriure %1 : %2</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="137"/>
         <source>Download canceled</source>
-        <translation type="unfinished"></translation>
+        <translation>Telecargament anullat</translation>
     </message>
 </context>
 <context>
@@ -1197,12 +1197,12 @@
     <message>
         <location filename="../../src/githubauth.cpp" line="188"/>
         <source>Missing GitHub client ID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID del client GitHub mancanta</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="220"/>
         <source>No valid refresh token</source>
-        <translation type="unfinished"></translation>
+        <translation>Pas de geton de renovelament valid</translation>
     </message>
 </context>
 <context>
@@ -1210,12 +1210,12 @@
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="263"/>
         <source>Daily builds are not available for this platform</source>
-        <translation type="unfinished"></translation>
+        <translation>Las versions quotidianas son pas disponiblas per aquesta plataforma</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="273"/>
         <source>You are not signed in</source>
-        <translation type="unfinished"></translation>
+        <translation>Sètz pas connectat</translation>
     </message>
 </context>
 <context>
@@ -1303,22 +1303,22 @@
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="95"/>
         <source>Source %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Font %1</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="235"/>
         <source>Source</source>
-        <translation type="unfinished"></translation>
+        <translation>Font</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="265"/>
         <source>Reset</source>
-        <translation type="unfinished">Recomençar</translation>
+        <translation>Reïnicializar</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="280"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Tampar</translation>
     </message>
 </context>
 <context>
@@ -1358,62 +1358,62 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="32"/>
         <source>Network camera advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Opcions avançadas de la càmera ret</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="67"/>
         <source>Placeholder</source>
-        <translation type="unfinished"></translation>
+        <translation>Imatge de substitucion</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="76"/>
         <source>Image shown while there is no video. If it is empty, random noise is shown. The audio is silence.</source>
-        <translation type="unfinished"></translation>
+        <translation>Imatge afichada quand i a pas de vidèo. Se lo camp es void, un bruch aleatòri es afichat. L'àudio es silenciós.</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="91"/>
         <source>Image file</source>
-        <translation type="unfinished"></translation>
+        <translation>Fichièr imatge</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="94"/>
         <source>Placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>Imatge de substitucion</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="111"/>
         <source>Browse</source>
-        <translation type="unfinished"></translation>
+        <translation>Percórrer</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="123"/>
         <source>Search an image to be used as placeholder</source>
-        <translation type="unfinished"></translation>
+        <translation>Cercar una imatge d'utilizar coma substitucion</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="128"/>
         <source>Clear</source>
-        <translation type="unfinished">Escafar</translation>
+        <translation>Escafar</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="140"/>
         <source>Remove the placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>Suprimir l'imatge de substitucion</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="150"/>
         <source>Select the placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccionar l'imatge de substitucion</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="152"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>Fichièrs imatge (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="153"/>
         <source>All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Totes los fichièrs (*)</translation>
     </message>
 </context>
 <context>
@@ -1421,75 +1421,75 @@
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="58"/>
         <source>Remove</source>
-        <translation type="unfinished">Levar</translation>
+        <translation>Suprimir</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="71"/>
         <source>Use as virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Utilizar coma càmera virtuala</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="78"/>
         <source>Use the network camera as a virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Utilizar la càmera ret coma càmera virtuala</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="94"/>
         <source>HTTP port</source>
-        <translation type="unfinished"></translation>
+        <translation>Pòrt HTTP</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="121"/>
         <source>RTSP port</source>
-        <translation type="unfinished"></translation>
+        <translation>Pòrt RTSP</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="149"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="166"/>
         <source>Resource name</source>
-        <translation type="unfinished"></translation>
+        <translation>Nom de la ressorsa</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="189"/>
         <source>Enable authentication</source>
-        <translation type="unfinished"></translation>
+        <translation>Activar l'autentificacion</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="206"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="219"/>
         <source>User</source>
-        <translation type="unfinished"></translation>
+        <translation>Utilizaire</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="237"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="250"/>
         <source>Password</source>
-        <translation type="unfinished"></translation>
+        <translation>Senhal</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="271"/>
         <source>Streaming URL</source>
-        <translation type="unfinished">URL de difusion</translation>
+        <translation>URL de difusion</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="290"/>
         <source>Open URL in the webbrowser</source>
-        <translation type="unfinished"></translation>
+        <translation>Dobrir l'URL dins lo navigador web</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="297"/>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Copiar</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="309"/>
         <source>Copy the URL to the clipboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Copiar l'URL dins lo quichapapièrs</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="317"/>
         <source>Advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Opcions avançadas</translation>
     </message>
 </context>
 <context>
@@ -1520,12 +1520,12 @@
     <message>
         <location filename="../qml/MainPanel.qml" line="32"/>
         <source>Canvas effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Efièches del canavàs</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="33"/>
         <source>Source effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Efièches de la font</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="35"/>
@@ -1545,7 +1545,7 @@
     <message>
         <location filename="../qml/MainPanel.qml" line="41"/>
         <source>Network Camera Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Opcions de la càmera ret</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="42"/>
@@ -1617,7 +1617,7 @@
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="153"/>
         <source>Open externally</source>
-        <translation type="unfinished"></translation>
+        <translation>Dobrir defòra</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="158"/>
@@ -1637,17 +1637,17 @@
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="486"/>
         <source>Confirm delete</source>
-        <translation type="unfinished">Confirmar la supression</translation>
+        <translation>Confirmar la supression</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="494"/>
         <source>Delete this picture permanently?</source>
-        <translation type="unfinished"></translation>
+        <translation>Suprimir definitivament aquesta imatge ?</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="501"/>
         <source>This action can&apos;t be undone.</source>
-        <translation type="unfinished">Aquesta accion pòt pas èsser anullada.</translation>
+        <translation>Aquesta accion pòt pas èsser anullada.</translation>
     </message>
 </context>
 <context>
@@ -1716,715 +1716,715 @@
         <location filename="../../../libAvKys/ExtraPlugins/Aging/src/aging.cpp" line="25"/>
         <source>Aging</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Aging)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Envielhiment</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AnalogTV/src/analogtv.cpp" line="25"/>
         <source>Analog TV</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AnalogTV)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Television analògica</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/src/audiometer.cpp" line="25"/>
         <source>Audio Level Meter</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioMeter)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Indicador del nivèl àudio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/src/audiowarp.cpp" line="25"/>
         <source>Audio Radial Warp</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioWarp)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Deformacion radiala àudio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cartoon/src/cartoon.cpp" line="25"/>
         <source>Cartoonify</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cartoon)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Transformar en dessenh animat</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Charify/src/charify.cpp" line="27"/>
         <source>ASCII art</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Charify)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Art ASCII</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cinema/src/cinema.cpp" line="25"/>
         <source>Cinema</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cinema)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Cinèma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorFilter/src/colorfilter.cpp" line="25"/>
         <source>Color Filter</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorFilter)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Filtre de color</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorKey/src/colorkey.cpp" line="27"/>
         <source>Color Key</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorKey)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Clau de color</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorReplace/src/colorreplace.cpp" line="25"/>
         <source>Replace Color</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorReplace)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Remplaçar la color</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorTap/src/colortap.cpp" line="25"/>
         <source>Color from Palette</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorTap)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Color de la paleta</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorTransform/src/colortransform.cpp" line="25"/>
         <source>Color Matrix Transform</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorTransform)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Transformacion de la matritz de colors</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Convolve/src/convolve.cpp" line="25"/>
         <source>Convolve Matrix</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Convolve)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Matritz de convolucion</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/src/cube.cpp" line="25"/>
         <source>Cube</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cube)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Cube</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DelayGrab/src/delaygrab.cpp" line="27"/>
         <source>Delay Grab</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/DelayGrab)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Captura retardada</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Denoise/src/denoise.cpp" line="25"/>
         <source>Denoise</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Denoise)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Reduccion del bruch</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Dice/src/dice.cpp" line="25"/>
         <source>Dice</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Dice)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Daus</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/src/discoball.cpp" line="25"/>
         <source>Disco Ball</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/DiscoBall)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Bola de discotèca</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Distort/src/distort.cpp" line="25"/>
         <source>Distort</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Distort)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Deformar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Dizzy/src/dizzy.cpp" line="25"/>
         <source>Stoned</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Dizzy)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Enebriagat</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Equalize/src/equalize.cpp" line="25"/>
         <source>Equalize</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Equalize)</extracomment>
-        <translation type="unfinished">Equalizar</translation>
+        <translation>Equalizar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/src/facedetect.cpp" line="27"/>
         <source>Face Detection</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FaceDetect)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Deteccion de caras</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceTrack/src/facetrack.cpp" line="25"/>
         <source>Face Tracking</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FaceTrack)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Seguiment de caras</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FalseColor/src/falsecolor.cpp" line="25"/>
         <source>False Color</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FalseColor)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Falsas colors</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/src/fire.cpp" line="27"/>
         <source>Fire</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Fire)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Fuòc</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FrameOverlap/src/frameoverlap.cpp" line="25"/>
         <source>Kung Fu Master</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FrameOverlap)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Mèstre de kung-fu</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/src/freezeframe.cpp" line="27"/>
         <source>Freeze Frame</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FreezeFrame)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Gelar l'imatge</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/src/glitch.cpp" line="25"/>
         <source>Glitch</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Glitch)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Glitch</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Halftone/src/halftone.cpp" line="25"/>
         <source>Dithering</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Halftone)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tramat</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Hypnotic/src/hypnotic.cpp" line="27"/>
         <source>Hypnotic</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Hypnotic)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Ipnotic</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Implode/src/implode.cpp" line="25"/>
         <source>Implode</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Implode)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Implosion</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/src/kaleidoscope.cpp" line="25"/>
         <source>Kaleidoscope</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Kaleidoscope)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Caleidoscòpi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/src/lensdistortion.cpp" line="25"/>
         <source>Lens Distortion</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/LensDistortion)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Deformacion de l'objectiu</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Life/src/life.cpp" line="25"/>
         <source>Life Game</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Life)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Jòc de la vida</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LocalStreaming/ffmpeg/src/localstreamingffmpeg.cpp" line="25"/>
         <source>Local video streaming using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (LocalStreaming/Framework/FFmpegLocal)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Difusion vidèo locala amb FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Matrix/src/matrix.cpp" line="25"/>
         <source>Matrix</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Matrix)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Matritz</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/MatrixTransform/src/matrixtransform.cpp" line="25"/>
         <source>Matrix Transform</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/MatrixTransform)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Transformacion de matritz</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Nervous/src/nervous.cpp" line="25"/>
         <source>Nervous</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Nervous)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Nerviós</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/OilPaint/src/oilpaint.cpp" line="25"/>
         <source>Oil Paint</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/OilPaint)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Pintura a l'òli</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Otsu/src/otsu.cpp" line="25"/>
         <source>Otsu threshold</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Otsu)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Sulhet d'Otsu</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Photocopy/src/photocopy.cpp" line="25"/>
         <source>PhotoCopy</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/PhotoCopy)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Fotocòpia</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Quark/src/quark.cpp" line="25"/>
         <source>Quark</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Quark)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Quark</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/src/radar.cpp" line="25"/>
         <source>Radar</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Radar)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Radar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radiactive/src/radiactive.cpp" line="27"/>
         <source>Radiactivity</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Radiactive)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Radioactivitat</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Ripple/src/ripple.cpp" line="27"/>
         <source>Water</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Ripple)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Aiga</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Saturated/src/saturated.cpp" line="25"/>
         <source>Saturated Colors</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Saturated)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Colors saturadas</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ScanLines/src/scanlines.cpp" line="25"/>
         <source>Scan Lines</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ScanLines)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Linhas d'escandiment</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/src/shagadelic.cpp" line="25"/>
         <source>Psychedelic</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Shagadelic)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Psicodèlic</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Streaming/ffmpeg/src/videostreamingffmpeg.cpp" line="25"/>
         <source>FFmpeg video streaming</source>
         <extracomment>Name of the plugin or video effect (VideoStreaming/Framework/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Difusion vidèo FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Swirl/src/swirl.cpp" line="25"/>
         <source>Swirl</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Swirl)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Espirala</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/src/temple.cpp" line="25"/>
         <source>Temple</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Temple)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Temple</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/src/tetromino.cpp" line="25"/>
         <source>Tetromino</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Tetromino)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tetromino</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Warhol/src/warhol.cpp" line="25"/>
         <source>Warhol</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Warhol)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Warhol</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Warp/src/warp.cpp" line="25"/>
         <source>Warp</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Warp)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Deformacion</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/src/wave.cpp" line="25"/>
         <source>Wave</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Wave)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Onda</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AdjustHSL/src/adjusthsl.cpp" line="25"/>
         <source>Adjust HSL</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AdjustHSL)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Ajustar HSL</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AspectRatio/src/aspectratio.cpp" line="25"/>
         <source>Aspect ratio</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AspectRatio)</extracomment>
-        <translation type="unfinished">Proporcions</translation>
+        <translation>Rason d'aspècte</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/alsa/src/plugin.cpp" line="25"/>
         <source>Capture audio using ALSA</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/ALSA)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar l'àudio amb ALSA</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/androidaudio/src/plugin.cpp" line="25"/>
         <source>Play and capture audio using Android JNI Audio API</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/AndroidJNI)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Legir e capturar l'àudio amb l'API Android JNI Audio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/audiodevice.cpp" line="25"/>
         <source>Capture audio from system devices</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar l'àudio dels periferics del sistèma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/ndkaudio/src/plugin.cpp" line="25"/>
         <source>Play and capture audio using Android NDK Audio API</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/NDKAudio)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Legir e capturar l'àudio amb l'API Android NDK Audio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/pipewire/src/plugin.cpp" line="27"/>
         <source>Capture audio using PipeWire</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PipeWire)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar l'àudio amb PipeWire</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/portaudio/src/plugin.cpp" line="25"/>
         <source>Capture audio using PortAudio</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PortAudio)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar l'àudio amb PortAudio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/pulseaudio/src/plugin.cpp" line="25"/>
         <source>Capture audio using PulseAudio</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PulseAudio)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar l'àudio amb PulseAudio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/wasapi/src/plugin.cpp" line="25"/>
         <source>Capture audio using WASAPI</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/WASAPI)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar l'àudio amb WASAPI</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Blur/src/blur.cpp" line="25"/>
         <source>Blur</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Blur)</extracomment>
-        <translation type="unfinished">Fosc</translation>
+        <translation>Desenfocament</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ChangeHSL/src/changehsl.cpp" line="25"/>
         <source>HSL Transform</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ChangeHSL)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Transformacion HSL</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Audio/Encoders/ffmpeg/src/audioencoderffmpeg.cpp" line="25"/>
         <source>FFmpeg audio encoders</source>
         <extracomment>Name of the plugin or video effect (AudioEncoder/Framework/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Còdecs àudio FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Format/Muxers/ffmpeg/src/videomuxerffmpeg.cpp" line="25"/>
         <source>FFmpeg video muxer</source>
         <extracomment>Name of the plugin or video effect (VideoMuxer/Framework/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Multiplexor vidèo FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Video/Encoders/ffmpeg/src/videoencoderffmpeg.cpp" line="25"/>
         <source>FFmpeg video encoders</source>
         <extracomment>Name of the plugin or video effect (VideoEncoder/Framework/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Còdecs vidèo FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/src/colorsrc.cpp" line="25"/>
         <source>Use a solid color as a source</source>
         <extracomment>Name of the plugin or video effect (VideoSource/ColorSrc)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Utilizar una color unida coma font</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Contrast/src/contrast.cpp" line="25"/>
         <source>Contrast</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Contrast)</extracomment>
-        <translation type="unfinished">Contraste</translation>
+        <translation>Contraste</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Crop/src/crop.cpp" line="25"/>
         <source>Crop</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Crop)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Talhar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/desktopcapture.cpp" line="25"/>
         <source>Capture video frames from the screen</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar los imatges de l'ecran</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/ffmpeg/src/plugin.cpp" line="27"/>
         <source>Capture screen using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar l'ecran amb FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/pipewire/src/plugin.cpp" line="28"/>
         <source>Capture screen using PipeWire framework</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/PipeWire)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar l'ecran amb l'encastre PipeWire</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/qtscreen/src/plugin.cpp" line="25"/>
         <source>Capture screen using Qt framework</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/QtScreen)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar l'ecran amb l'encastre Qt</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/wlroots/src/plugin.cpp" line="29"/>
         <source>Capture screen on wlroots-based Wayland compositors using wlr-screencopy protocol</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/wlroots)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar l'ecran sus los compositors Wayland basats sus wlroots amb lo protocòl wlr-screencopy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/xlib/src/plugin.cpp" line="31"/>
         <source>Capture screen using Xlib</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/Xlib)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar l'ecran amb Xlib</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Edge/src/edge.cpp" line="25"/>
         <source>Edge Detection</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Edge)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Deteccion de bòrd</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Emboss/src/emboss.cpp" line="25"/>
         <source>Emboss</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Emboss)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Relèu</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/FillAudioGaps/src/fillaudiogaps.cpp" line="25"/>
         <source>Fill audio frames with the missing samples</source>
         <extracomment>Name of the plugin or video effect (AudioFilter/FillAudioGaps)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Completar los imatges àudio amb los escandalhatges mancants</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Flip/src/flip.cpp" line="25"/>
         <source>Flip</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Flip)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Revirar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Gamma/src/gamma.cpp" line="25"/>
         <source>Gamma</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Gamma)</extracomment>
-        <translation type="unfinished">Gamma</translation>
+        <translation>Gamma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/GrayScale/src/grayscale.cpp" line="25"/>
         <source>Black &amp; White</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/GrayScale)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Blanc e negre</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ImageSrc/src/imagesrc.cpp" line="25"/>
         <source>Use a static picture as a source</source>
         <extracomment>Name of the plugin or video effect (VideoSource/ImageSrc)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Utilizar una imatge fixa coma font</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Invert/src/invert.cpp" line="25"/>
         <source>Invert</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Invert)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Inversar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/MultiSrc/src/ffmpeg/src/plugin.cpp" line="25"/>
         <source>Capture video and audio from a file using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (MultimediaSource/MultiSrc/Impl/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar lo vidèo e l'àudio d'un fichièr amb FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/MultiSrc/src/multisrc.cpp" line="25"/>
         <source>Capture video and audio from a file</source>
         <extracomment>Name of the plugin or video effect (MultimediaSource/MultiSrc)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar lo vidèo e l'àudio d'un fichièr</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Normalize/src/normalize.cpp" line="25"/>
         <source>Normalize</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Normalize)</extracomment>
-        <translation type="unfinished">Normalizar</translation>
+        <translation>Normalizar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/PacketSync/src/packetsync.cpp" line="25"/>
         <source>Sort audio and video packets in time</source>
         <extracomment>Name of the plugin or video effect (Utils/PacketSync)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Ordenar los paquets àudio e vidèo cronologicament</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Pixelate/src/pixelate.cpp" line="25"/>
         <source>Pixelate</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Pixelate)</extracomment>
-        <translation type="unfinished">Pixelizar</translation>
+        <translation>Pixelizar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="25"/>
         <source>AVX optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/AVX)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizacions AVX per la bibliotèca centrala</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="27"/>
         <source>AVX2 optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/AVX2)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizacions AVX2 per la bibliotèca centrala</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="29"/>
         <source>MMX optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/MMX)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizacions MMX per la bibliotèca centrala</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="31"/>
         <source>NEON optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/NEON)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizacions NEON per la bibliotèca centrala</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="33"/>
         <source>RISC-V Vector Extension optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/RVV)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizacions RISC-V Vector Extension per la bibliotèca centrala</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="35"/>
         <source>SSE optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizacions SSE per la bibliotèca centrala</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="37"/>
         <source>SSE2 optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE2)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizacions SSE2 per la bibliotèca centrala</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="39"/>
         <source>SSE4.1 optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE4.1)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizacions SSE4.1 per la bibliotèca centrala</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="41"/>
         <source>SVE optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SVE)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Optimizacions SVE per la bibliotèca centrala</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SwapRB/src/swaprb.cpp" line="25"/>
         <source>Swap red and blue</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/SwapRB)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Permutar lo roge e lo blau</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Temperature/src/temperature.cpp" line="25"/>
         <source>Temperature</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Temperature)</extracomment>
-        <translation type="unfinished">Temperatura</translation>
+        <translation>Temperatura</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/src/textsrc.cpp" line="27"/>
         <source>Use styled text as a source</source>
         <extracomment>Name of the plugin or video effect (VideoSource/TextSrc)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Utilizar un tèxte formatat coma font</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/androidcamera/src/plugin.cpp" line="25"/>
         <source>Capture video using Android JNI Camera API</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/AndroidJNI)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar lo vidèo amb l'API de càmera Android JNI</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/dshow/src/plugin.cpp" line="25"/>
         <source>Capture video using DirectShow</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/DirectShow)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar lo vidèo amb DirectShow</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/mediafoundation/src/plugin.cpp" line="25"/>
         <source>Capture video using Microsoft Media Foundation</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/MicrosoftMediaFoundation)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar lo vidèo amb Microsoft Media Foundation</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/ndkcamera/src/plugin.cpp" line="25"/>
         <source>Capture video using Android NDK Camera API</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/AndroidNDK)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar lo vidèo amb l'API de càmera Android NDK</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/pipewire/src/plugin.cpp" line="27"/>
         <source>Capture video using PipeWire</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/PipeWire)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar lo vidèo amb PipeWire</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/qtcamera/src/plugin.cpp" line="25"/>
         <source>Capture camera using Qt framework</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/QtCamera)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar la càmera amb l'encastre Qt</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/v4l2sys/src/plugin.cpp" line="25"/>
         <source>Capture video using V4L2</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/V4L2)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar lo vidèo amb V4L2</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/v4l2sys/src/plugin.cpp" line="27"/>
         <source>Capture video using V4L2 with wrapper library</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/libV4L2)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar lo vidèo amb V4L2 amb la bibliotèca d'embolcall</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/convert/ffmpeg/src/plugin.cpp" line="25"/>
         <source>Convert video frames using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Convert/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Convertir los imatges vidèo amb FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/videocapture.cpp" line="25"/>
         <source>Capture video from a camera</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Capturar lo vidèo d'una càmera</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Vignette/src/vignette.cpp" line="25"/>
         <source>Vignette</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Vignette)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Vinyeta</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/akvcam/src/plugin.cpp" line="25"/>
         <source>Create a virtual camera using akvcam driver</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera/Impl/AkVCam)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Crear una càmera virtuala amb lo pilòt akvcam</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/v4l2lb/src/plugin.cpp" line="25"/>
         <source>Create a virtual camera using v4l2loopback driver</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera/Impl/v4l2loopback)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Crear una càmera virtuala amb lo pilòt v4l2loopback</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/virtualcamera.cpp" line="27"/>
         <source>Create a virtual camera to share with other programs</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Crear una càmera virtuala de partejar amb d'autres programas</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/src/zoom.cpp" line="25"/>
         <source>Zoom</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Zoom)</extracomment>
-        <translation type="unfinished">Zoom</translation>
+        <translation>Zoom</translation>
     </message>
 </context>
 <context>
@@ -2645,7 +2645,7 @@
     <message>
         <location filename="../../src/videolayer.cpp" line="1409"/>
         <source>Text</source>
-        <translation type="unfinished">Tèxte</translation>
+        <translation>Tèxte</translation>
     </message>
     <message>
         <location filename="../../src/recording.cpp" line="1200"/>
@@ -2655,12 +2655,12 @@
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="184"/>
         <source>Cannot create %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Impossible de crear %1</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="200"/>
         <source>Cannot make %1 executable</source>
-        <translation type="unfinished"></translation>
+        <translation>Impossible de rendre %1 executable</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="213"/>
@@ -2668,112 +2668,112 @@
         <location filename="../../src/dailybuildinstaller.cpp" line="276"/>
         <location filename="../../src/dailybuildinstaller.cpp" line="293"/>
         <source>Cannot start the installer %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Impossible d'aviar l'installador %1</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="236"/>
         <source>Cannot share %1 with the installer</source>
-        <translation type="unfinished"></translation>
+        <translation>Impossible de partejar %1 amb l'installador</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="303"/>
         <source>Cannot find %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Impossible de trobar %1</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="169"/>
         <source>Invalid download address</source>
-        <translation type="unfinished"></translation>
+        <translation>Adreça de telecargament invalida</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="176"/>
         <source>You are not signed in</source>
-        <translation type="unfinished"></translation>
+        <translation>Sètz pas connectat</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="235"/>
         <source>Cannot write the downloaded file: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Impossible d'escriure lo fichièr telecargat : %1</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="242"/>
         <source>The file is too large</source>
-        <translation type="unfinished"></translation>
+        <translation>Lo fichièr es tròp voluminos</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="268"/>
         <source>Invalid redirection</source>
-        <translation type="unfinished"></translation>
+        <translation>Redireccion invalida</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="275"/>
         <source>Refusing an insecure redirection</source>
-        <translation type="unfinished"></translation>
+        <translation>Refus d'una redireccion pas segura</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="288"/>
         <source>Your account has no access to this build</source>
-        <translation type="unfinished"></translation>
+        <translation>Vòstre compte a pas accès a aquesta version</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="301"/>
         <source>The downloaded file has an unexpected size</source>
-        <translation type="unfinished"></translation>
+        <translation>Lo fichièr telecargat a una talha inesperada</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="311"/>
         <source>The downloaded file is corrupt (checksum mismatch)</source>
-        <translation type="unfinished"></translation>
+        <translation>Lo fichièr telecargat es corromput (soma de contraròtle incorrècta)</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="323"/>
         <source>Cannot save the file as %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Impossible d'enregistrar lo fichièr coma %1</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="333"/>
         <location filename="../../src/githubauth.cpp" line="389"/>
         <source>The code expired, please try again</source>
-        <translation type="unfinished"></translation>
+        <translation>Lo còdi a expirat, tornatz ensajar</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="369"/>
         <location filename="../../src/githubauth.cpp" line="418"/>
         <location filename="../../src/githubdailybuilds.cpp" line="420"/>
         <source>Invalid response from GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Responsa invalida de GitHub</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="392"/>
         <source>Authorization was denied</source>
-        <translation type="unfinished"></translation>
+        <translation>L'autorizacion es estada refusada</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="427"/>
         <source>The daily build for this platform is not available right now</source>
-        <translation type="unfinished"></translation>
+        <translation>La version quotidiana per aquesta plataforma es pas disponibla ara</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="456"/>
         <location filename="../../src/githubdailybuilds.cpp" line="532"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation type="unfinished"></translation>
+        <translation>Vòstra session GitHub a expirat, reconnectatz-vos.</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="465"/>
         <source>GitHub rate limit reached, try again later</source>
-        <translation type="unfinished"></translation>
+        <translation>Limit de requèstas GitHub atench, tornatz ensajar mai tard</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="468"/>
         <location filename="../../src/githubdailybuilds.cpp" line="476"/>
         <source>Your account has no access to the daily builds</source>
-        <translation type="unfinished"></translation>
+        <translation>Vòstre compte a pas accès a las versions quotidianas</translation>
     </message>
     <message>
         <location filename="../../src/dailybuilds.cpp" line="416"/>
         <source>Allow Webcamoid to install apps in the Android settings that just opened, then try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Autorizatz Webcamoid a installar d'aplicacions dins los paramètres Android que venon de s'obrir, puèi tornatz ensajar.</translation>
     </message>
 </context>
 <context>
@@ -3129,243 +3129,243 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="118"/>
         <source>%1 MB</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="123"/>
         <source>Built on %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Compilat lo %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="127"/>
         <source>commit %1</source>
-        <translation type="unfinished"></translation>
+        <translation>commit %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="144"/>
         <source>Downloading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Telecargament...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="148"/>
         <source>Update ready to install</source>
-        <translation type="unfinished"></translation>
+        <translation>Mesa a jorn prèsta d'installar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="149"/>
         <source>Download ready</source>
-        <translation type="unfinished">Telecargament acabat</translation>
+        <translation>Telecargament prèst</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="153"/>
         <source>A newer daily build was skipped</source>
-        <translation type="unfinished"></translation>
+        <translation>Una version quotidiana mai recenta es estada ignorada</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="154"/>
         <source>New daily build available</source>
-        <translation type="unfinished"></translation>
+        <translation>Novèla version quotidiana disponibla</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="157"/>
         <source>You have the latest daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Avètz la darrièra version quotidiana</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="160"/>
         <source>You are using a build newer than the daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Utilizatz una version mai recenta que la version quotidiana</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="162"/>
         <source>Latest daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Darrièra version quotidiana</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="169"/>
         <source>Never</source>
-        <translation type="unfinished">Pas jamai</translation>
+        <translation>Jamai</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="213"/>
         <source>Update channel</source>
-        <translation type="unfinished"></translation>
+        <translation>Canal de mesa a jorn</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="222"/>
         <source>Stable releases</source>
-        <translation type="unfinished"></translation>
+        <translation>Versions estables</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="230"/>
         <source>Recommended for most people. Available to everyone.</source>
-        <translation type="unfinished"></translation>
+        <translation>Recomandat per la màger part dels utilizaires. Disponible per totes.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="247"/>
         <source>Daily builds</source>
-        <translation type="unfinished"></translation>
+        <translation>Versions quotidianas</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="280"/>
         <source>Sponsors</source>
-        <translation type="unfinished"></translation>
+        <translation>Sostenaires</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation type="unfinished"></translation>
+        <translation>Darrièras versions de desvolopament, mesas a jorn cada jorn. Sètz pas encara sostenaire ? &lt;a href=&quot;sponsor&quot;&gt;Venètz sostenaire&lt;/a&gt; per i accedir.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
         <source>GitHub account</source>
-        <translation type="unfinished"></translation>
+        <translation>Compte GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="313"/>
         <source>Sign in with the GitHub account you sponsor with to download the daily builds.</source>
-        <translation type="unfinished"></translation>
+        <translation>Connectatz-vos amb lo compte GitHub que utilizatz per sosténer lo projècte per telecargar las versions quotidianas.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="317"/>
         <source>Sign in with GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Se connectar amb GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="331"/>
         <source>Contacting GitHub...</source>
-        <translation type="unfinished"></translation>
+        <translation>Contacte amb GitHub...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="332"/>
         <source>Open GitHub and enter this code to sign in:</source>
-        <translation type="unfinished"></translation>
+        <translation>Dobrir GitHub e picar aqueste còdi per vos connectar :</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="356"/>
         <source>Copy code</source>
-        <translation type="unfinished"></translation>
+        <translation>Copiar lo còdi</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="365"/>
         <source>Open GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Dobrir GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="384"/>
         <source>Waiting for authorization... the code expires in %1</source>
-        <translation type="unfinished"></translation>
+        <translation>En espèra d'autorizacion... lo còdi expirarà dins %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="390"/>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="504"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Anullar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="404"/>
         <source>Signed in with GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Connectat amb GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="405"/>
         <source>Signed in as &lt;b&gt;%1&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Connectat coma &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="412"/>
         <source>Sign out</source>
-        <translation type="unfinished"></translation>
+        <translation>Se desconnectar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="419"/>
         <source>This system has no secure storage for credentials, so your session will not be saved. You will have to sign in again the next time you check for updates after restarting Webcamoid.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aqueste sistèma a pas de depòsit segur per las identificacions, vòstra session serà doncas pas salvagardada. Vos caldrà vos reconnectar lo còp que cercaretz de mesas a jorn aprèp aver reaviat Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Asseguratz-vos que sosténer lo projècte e qu'avètz acceptat l'invitacion al depaus privat. &lt;a href=&quot;sponsor&quot;&gt;Venètz sostenaire&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>
         <source>Daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Version quotidiana</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="464"/>
         <source>Checking for the latest daily build...</source>
-        <translation type="unfinished"></translation>
+        <translation>Recèrca de la darrièra version quotidiana...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="514"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Telecargament acabat e verificat. Android vos demandarà de confirmar l'installacion.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="516"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Telecargament acabat e verificat. Webcamoid se tamparà per aviar l'installador.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="518"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Telecargament acabat e verificat. La novèla version serà compilada e installada dempuèi una fenèstra Terminal. Podètz contunhar d'utilizar Webcamoid pendent aquel temps.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="520"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation type="unfinished"></translation>
+        <translation>Telecargament acabat e verificat. Webcamoid se tamparà per aviar la novèla version.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="528"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>L'installador fonciona dins Terminal. Quand la compilacion serà acabada, vos demandarà de tampar Webcamoid per acabar l'installacion.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="538"/>
         <source>Run again</source>
-        <translation type="unfinished"></translation>
+        <translation>Tornar aviar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="540"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Installar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="541"/>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>Aviar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="551"/>
         <source>Show in folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Afichar dins lo dorsièr</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="564"/>
         <source>Download</source>
-        <translation type="unfinished"></translation>
+        <translation>Telecargar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="573"/>
         <source>Open downloads page</source>
-        <translation type="unfinished"></translation>
+        <translation>Dobrir la pagina dels telecargaments</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="580"/>
         <source>Skip this build</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignorar aquesta version</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="599"/>
         <source>&lt;b&gt;Last checked&lt;/b&gt;: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Darrièra verificacion&lt;/b&gt; : %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="605"/>
         <source>Check now</source>
-        <translation type="unfinished"></translation>
+        <translation>Verificar ara</translation>
     </message>
 </context>
 <context>
@@ -3373,7 +3373,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="42"/>
         <source>New daily build available!</source>
-        <translation type="unfinished"></translation>
+        <translation>Novèla version quotidiana disponibla !</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="32"/>
@@ -3383,32 +3383,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="36"/>
         <source>Downloading the new daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Telecargament de la novèla version quotidiana</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="38"/>
         <source>New daily build ready</source>
-        <translation type="unfinished"></translation>
+        <translation>La novèla version quotidiana es prèsta</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="40"/>
         <source>The download failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Lo telecargament a fracassat</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="116"/>
         <source>%1 MB</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="121"/>
         <source>%1% of %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1% de %2</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="178"/>
         <source>A new daily build is available (commit %1). Download it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Una novèla version quotidiana es disponibla (commit %1). La telecargar ara ?</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="180"/>
@@ -3418,32 +3418,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="188"/>
         <source>Downloading and verifying the new build. You can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Telecargament e verificacion de la novèla version. Podètz contunhar d'utilizar Webcamoid pendent aquel temps.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="209"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Telecargament acabat e verificat. Android vos demandarà de confirmar l'installacion.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="211"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Telecargament acabat e verificat. Webcamoid se tamparà per aviar l'installador.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="213"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Telecargament acabat e verificat. La novèla version serà compilada e installada dempuèi una fenèstra Terminal. Podètz contunhar d'utilizar Webcamoid pendent aquel temps.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="215"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation type="unfinished"></translation>
+        <translation>Telecargament acabat e verificat. Webcamoid se tamparà per aviar la novèla version.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="224"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>L'installador fonciona dins Terminal. Quand la compilacion serà acabada, vos demandarà de tampar Webcamoid per acabar l'installacion.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="252"/>
@@ -3453,52 +3453,52 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="276"/>
         <source>Hide</source>
-        <translation type="unfinished"></translation>
+        <translation>Amagar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="279"/>
         <source>Run again</source>
-        <translation type="unfinished"></translation>
+        <translation>Tornar aviar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="284"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Installar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="285"/>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>Aviar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="287"/>
         <source>Try again</source>
-        <translation type="unfinished"></translation>
+        <translation>Tornar ensajar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="289"/>
         <source>Yes</source>
-        <translation type="unfinished"></translation>
+        <translation>Òc</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="325"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Anullar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="327"/>
         <source>Later</source>
-        <translation type="unfinished"></translation>
+        <translation>Mai tard</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="329"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Tampar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="331"/>
         <source>No</source>
-        <translation type="unfinished"></translation>
+        <translation>Non</translation>
     </message>
 </context>
 <context>
@@ -3540,12 +3540,12 @@
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="28"/>
         <source>Video Encoder Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Opcions del còdec vidèo</translation>
     </message>
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="216"/>
         <source>Show advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Afichar las opcions avançadas</translation>
     </message>
 </context>
 <context>
@@ -3553,17 +3553,17 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="98"/>
         <source>There is no active video source, this effect needs a video source playing to receive audio.</source>
-        <translation type="unfinished"></translation>
+        <translation>I a pas cap de font vidèo activa ; aqueste efièch a besonh d'una font vidèo en lectura per recebre l'àudio.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="100"/>
         <source>There are no audio inputs, please add an audio input for this effect to work.</source>
-        <translation type="unfinished"></translation>
+        <translation>I a pas cap d'entrada àudio. Apondètz una entrada àudio per que aqueste efièch foncione.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquesta font vidèo es pas associada a una entrada àudio. Associatz la &lt;a href=&quot;source&quot;&gt;font&lt;/a&gt; a una entrada àudio per que l'efièch foncione.</translation>
     </message>
 </context>
 <context>
@@ -3581,12 +3581,12 @@
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="122"/>
         <source>Reset</source>
-        <translation type="unfinished">Recomençar</translation>
+        <translation>Reïnicializar</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="127"/>
         <source>Reset %1 to default values</source>
-        <translation type="unfinished"></translation>
+        <translation>Restablir %1 a las valors per defaut</translation>
     </message>
 </context>
 <context>
@@ -3624,31 +3624,31 @@
         <location filename="../qml/VideoEffectsList.qml" line="284"/>
         <source>Rotate effects</source>
         <extracomment>Change the applied effect periodically, one at a time.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Rotacion dels efièches</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="306"/>
         <source>Interval (seconds)</source>
         <extracomment>Time between each effect change.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Interval (segondas)</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="332"/>
         <source>Mode</source>
         <extracomment>How the next effect is chosen.</extracomment>
-        <translation type="unfinished">Mòde</translation>
+        <translation>Mòde</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="339"/>
         <source>Random</source>
         <extracomment>The next effect is chosen at random.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Aleatòri</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="341"/>
         <source>Sequential</source>
         <extracomment>The effects are applied one after another, in order.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Sequencial</translation>
     </message>
 </context>
 <context>
@@ -3656,12 +3656,12 @@
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="30"/>
         <source>Select the camera to add</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccionar la càmera d'apondre</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="55"/>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Càmera</translation>
     </message>
 </context>
 <context>
@@ -3669,81 +3669,81 @@
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="97"/>
         <source>Rename text source</source>
-        <translation type="unfinished"></translation>
+        <translation>Renomenar la font de tèxte</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="103"/>
         <source>Leave empty to use the color</source>
-        <translation type="unfinished"></translation>
+        <translation>Daissar void per utilizar la color</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="104"/>
         <source>Rename color source</source>
-        <translation type="unfinished"></translation>
+        <translation>Renomenar la font de color</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="108"/>
         <source>Edit media file source</source>
-        <translation type="unfinished"></translation>
+        <translation>Modificar la font de fichièr mèdia</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="112"/>
         <source>Edit media URL source</source>
-        <translation type="unfinished"></translation>
+        <translation>Modificar la font URL mèdia</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="116"/>
         <source>Add media file source</source>
-        <translation type="unfinished"></translation>
+        <translation>Apondre una font de fichièr mèdia</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="117"/>
         <source>Add media URL source</source>
-        <translation type="unfinished"></translation>
+        <translation>Apondre una font URL mèdia</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="151"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="198"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="243"/>
         <source>Description</source>
-        <translation type="unfinished"></translation>
+        <translation>Descripcion</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="157"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="204"/>
         <source>Source title</source>
-        <translation type="unfinished"></translation>
+        <translation>Títol de la font</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="167"/>
         <source>Path</source>
-        <translation type="unfinished"></translation>
+        <translation>Camin</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="177"/>
         <source>File path</source>
-        <translation type="unfinished"></translation>
+        <translation>Camin del fichièr</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="178"/>
         <source>Search file to use as source</source>
-        <translation type="unfinished"></translation>
+        <translation>Cercar lo fichièr d'utilizar coma font</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="214"/>
         <source>URL</source>
-        <translation type="unfinished"></translation>
+        <translation>URL</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="96"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="249"/>
         <source>Leave empty to use the text</source>
-        <translation type="unfinished"></translation>
+        <translation>Daissar void per utilizar lo tèxte</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="309"/>
         <source>Choose the file to add as source</source>
-        <translation type="unfinished"></translation>
+        <translation>Causir lo fichièr d'apondre coma font</translation>
     </message>
 </context>
 <context>
@@ -3777,17 +3777,17 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="69"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Cap</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="82"/>
         <source>%1 (not available)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (indisponible)</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="136"/>
         <source>Rename</source>
-        <translation type="unfinished"></translation>
+        <translation>Renomenar</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="137"/>
@@ -3802,42 +3802,42 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="166"/>
         <source>Manage source effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Gerir los efièches de la font</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="178"/>
         <source>Opacity</source>
-        <translation type="unfinished">Opacitat</translation>
+        <translation>Opacitat</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="196"/>
         <source>Source opacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Opacitat de la font</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="207"/>
         <source>Aspect ratio mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Mòde de rason d'aspècte</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="209"/>
         <source>Ignore</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignorar</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="210"/>
         <source>Keep</source>
-        <translation type="unfinished"></translation>
+        <translation>Conservar</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="211"/>
         <source>Keep by expanding</source>
-        <translation type="unfinished"></translation>
+        <translation>Conservar en espandissent</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="255"/>
         <source>Associated audio device</source>
-        <translation type="unfinished"></translation>
+        <translation>Periferic àudio associat</translation>
     </message>
 </context>
 <context>
@@ -3845,37 +3845,37 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="103"/>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Càmera</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="105"/>
         <source>Screen</source>
-        <translation type="unfinished">Ecran</translation>
+        <translation>Ecran</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="107"/>
         <source>Image</source>
-        <translation type="unfinished">Imatge</translation>
+        <translation>Imatge</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="109"/>
         <source>Video</source>
-        <translation type="unfinished">Vidèo</translation>
+        <translation>Vidèo</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="111"/>
         <source>Text</source>
-        <translation type="unfinished">Tèxte</translation>
+        <translation>Tèxte</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="113"/>
         <source>Color</source>
-        <translation type="unfinished">Color</translation>
+        <translation>Color</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="115"/>
         <source>Unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>Desconegut</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="134"/>
@@ -3885,7 +3885,7 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="146"/>
         <source>Add camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Apondre una càmera</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="154"/>
@@ -3915,27 +3915,27 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="183"/>
         <source>Add text</source>
-        <translation type="unfinished"></translation>
+        <translation>Apondre de tèxte</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="189"/>
         <source>Add color</source>
-        <translation type="unfinished">Apondre una color</translation>
+        <translation>Apondre una color</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="205"/>
         <source>Manage canvas effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Gerir los efièches del canavàs</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="197"/>
         <source>Edit layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Modificar la disposicion</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="401"/>
         <source>Source %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Font %1</translation>
     </message>
 </context>
 <context>
@@ -4053,12 +4053,12 @@
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="115"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>Fichièrs imatge (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="116"/>
         <source>All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Totes los fichièrs (*)</translation>
     </message>
 </context>
 <context>
@@ -4086,12 +4086,12 @@
     <message>
         <location filename="../qml/VideoOutputs.qml" line="138"/>
         <source>Add network camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Apondre una càmera ret</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputs.qml" line="197"/>
         <source>Network camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Càmera ret</translation>
     </message>
 </context>
 <context>
@@ -4104,7 +4104,7 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="32"/>
         <source>Configure the video recording format and codecs.</source>
-        <translation type="unfinished"></translation>
+        <translation>Configurar lo format d'enregistrament vidèo e los còdecs.</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="100"/>
@@ -4134,17 +4134,17 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="153"/>
         <source>File format</source>
-        <translation type="unfinished">Format de fichièr</translation>
+        <translation>Format de fichièr</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="165"/>
         <source>Video codec</source>
-        <translation type="unfinished">Codec Vidèo</translation>
+        <translation>Còdec vidèo</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="178"/>
         <source>Audio codec</source>
-        <translation type="unfinished">Codecs àudio</translation>
+        <translation>Còdec àudio</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="193"/>
@@ -4234,27 +4234,27 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="32"/>
         <source>Using as virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Utilizacion coma càmera virtuala</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="54"/>
         <source>In Windows, you can use the network camera as any other system camera, for doing so, follow the next steps.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dins Windows, podètz utilizar la càmera ret coma quina autra càmera del sistèma que siá. Seguissètz aquestes passes :</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="60"/>
         <source>&lt;b&gt;Windows 11&lt;/b&gt;: Go to Settings &gt; Bluetooth &amp; devices &gt; Cameras. It will start searching for the local network cameras, select Search for cameras, then select Webcamoid&apos;s network camera.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Windows 11&lt;/b&gt; : anatz dins Settings &gt; Bluetooth &amp; devices &gt; Cameras. Lo sistèma cercarà las camèras ret localas. Seleccionatz Search for cameras, puèi la càmera ret de Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="66"/>
         <source>&lt;b&gt;Windows 10&lt;/b&gt;: Go to Settings &gt; Devices &gt; Bluetooth &amp; other devices. Select Add Bluetooth or other device. In the Add a device popup, select Everything else. Wait for discovery to complete, then select Webcamoid&apos;s network camera.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Windows 10&lt;/b&gt; : anatz dins Settings &gt; Devices &gt; Bluetooth &amp; other devices. Seleccionatz Add Bluetooth or other device. Dins la fenèstra Add a device, seleccionatz Everything else. Esperatz la fin de la deteccion, puèi seleccionatz la càmera ret de Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Per mai d'informacions, consultatz la &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;documentacion de Microsoft sus las camèras ret&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -4820,7 +4820,7 @@
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/share/qml/main.qml" line="53"/>
         <source>Choose the color</source>
-        <translation type="unfinished"></translation>
+        <translation>Causir la color</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/share/qml/main.qml" line="63"/>
@@ -5221,32 +5221,32 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="473"/>
         <source>Pixel grid width</source>
-        <translation type="unfinished"></translation>
+        <translation>Largor de la grasilha de pixèls</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="490"/>
         <source>Pixel grid height</source>
-        <translation type="unfinished"></translation>
+        <translation>Nautor de la grasilha de pixèls</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="533"/>
         <source>Adjust the size and position of the face marker area.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ajustar la talha e la posicion de la zòna del marcador de cara.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="639"/>
         <source>Detection Loss</source>
-        <translation type="unfinished"></translation>
+        <translation>Pèrda de deteccion</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="644"/>
         <source>Keep the marker in its last position for some time after the face is lost, to avoid showing the face when the detector misses it. Set to 0 to disable.</source>
-        <translation type="unfinished"></translation>
+        <translation>Conservar lo marcador a sa darrièra posicion pendent un certan temps aprèp la desaparicion de la cara, per evitar d'afichar la cara quand lo detector la pèrd. Metre a 0 per desactivar.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="652"/>
         <source>Hold time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>Durada de mantenença (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="509"/>
@@ -5317,7 +5317,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/share/qml/main.qml" line="117"/>
         <source>Turbulence</source>
-        <translation type="unfinished"></translation>
+        <translation>Turbuléncia</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="44"/>
@@ -5332,48 +5332,48 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="62"/>
         <source>Camera distance</source>
-        <translation type="unfinished"></translation>
+        <translation>Distància de la càmera</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="80"/>
         <source>Rotation X</source>
-        <translation type="unfinished"></translation>
+        <translation>Rotacion X</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="98"/>
         <source>Rotation Y</source>
-        <translation type="unfinished"></translation>
+        <translation>Rotacion Y</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="116"/>
         <source>Rotation Z</source>
-        <translation type="unfinished"></translation>
+        <translation>Rotacion Z</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="134"/>
         <source>Speed X</source>
-        <translation type="unfinished"></translation>
+        <translation>Velocitat X</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="152"/>
         <source>Speed Y</source>
-        <translation type="unfinished"></translation>
+        <translation>Velocitat Y</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="170"/>
         <source>Speed Z</source>
-        <translation type="unfinished"></translation>
+        <translation>Velocitat Z</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="188"/>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="148"/>
         <source>Keep aspect ratio</source>
-        <translation type="unfinished"></translation>
+        <translation>Conservar la rason d'aspècte</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="196"/>
         <source>Shading</source>
-        <translation type="unfinished"></translation>
+        <translation>Ombrejat</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cartoon/share/qml/main.qml" line="92"/>
@@ -5878,7 +5878,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="37"/>
         <source>Position</source>
-        <translation type="unfinished"></translation>
+        <translation>Posicion</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="52"/>
@@ -5897,24 +5897,24 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="67"/>
         <source>Size (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Talha (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="86"/>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="146"/>
         <source>Minimum level (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Nivèl minimal (dB)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="105"/>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="167"/>
         <source>Fall time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>Temps de davalada (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="124"/>
         <source>Peak hold time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>Durada de mantenença del pic (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Crop/share/qml/main.qml" line="118"/>
@@ -6246,12 +6246,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/share/qml/main.qml" line="149"/>
         <source>Backgroud color</source>
-        <translation type="unfinished"></translation>
+        <translation>Color de rèireplan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/share/qml/main.qml" line="151"/>
         <source>Choose the backgroud color</source>
-        <translation type="unfinished"></translation>
+        <translation>Causir la color de rèireplan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorKey/share/qml/main.qml" line="61"/>
@@ -6286,17 +6286,17 @@
     <message>
         <location filename="../qml/main.qml" line="183"/>
         <source>Creating &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Creacion de la càmera virtuala &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="193"/>
         <source>Editing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Edicion de la càmera virtuala &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="203"/>
         <source>Removing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Supression de la càmera virtuala &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="386"/>
@@ -6454,17 +6454,17 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="34"/>
         <source>Segments</source>
-        <translation type="unfinished"></translation>
+        <translation>Segments</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="70"/>
         <source>Rotation</source>
-        <translation type="unfinished"></translation>
+        <translation>Rotacion</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="88"/>
         <source>Rotation speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Velocitat de rotacion</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="106"/>
@@ -6481,7 +6481,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="142"/>
         <source>Mirror</source>
-        <translation type="unfinished"></translation>
+        <translation>Miralh</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Swirl/share/qml/main.qml" line="66"/>
@@ -6491,698 +6491,698 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Nervous/share/qml/main.qml" line="42"/>
         <source>Smooth</source>
-        <translation type="unfinished"></translation>
+        <translation>Lis</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/share/qml/main.qml" line="45"/>
         <source>Horizontal pan</source>
-        <translation type="unfinished"></translation>
+        <translation>Panoramica orizontala</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/share/qml/main.qml" line="62"/>
         <source>Vertical pan</source>
-        <translation type="unfinished"></translation>
+        <translation>Panoramica verticala</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="27"/>
         <source>Red intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>Intensitat del roge</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="45"/>
         <source>Green intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>Intensitat del verd</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="63"/>
         <source>Blue intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>Intensitat del blau</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="75"/>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="102"/>
         <source>Text</source>
-        <translation type="unfinished">Tèxte</translation>
+        <translation>Tèxte</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="79"/>
         <source>Text from</source>
-        <translation type="unfinished"></translation>
+        <translation>Tèxte dempuèi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="81"/>
         <source>Text box</source>
-        <translation type="unfinished"></translation>
+        <translation>Zòna de tèxte</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="81"/>
         <source>File</source>
-        <translation type="unfinished"></translation>
+        <translation>Fichièr</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="97"/>
         <source>Type the text here</source>
-        <translation type="unfinished"></translation>
+        <translation>Picatz lo tèxte aquí</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="114"/>
         <source>Text file path</source>
-        <translation type="unfinished"></translation>
+        <translation>Camin del fichièr de tèxte</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="115"/>
         <source>Search the text file to use</source>
-        <translation type="unfinished"></translation>
+        <translation>Cercar lo fichièr de tèxte d'utilizar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="134"/>
         <source>The text updates automatically when the file changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Lo tèxte se met a jorn automaticament quand lo fichièr cambia.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="148"/>
         <source>Family</source>
-        <translation type="unfinished"></translation>
+        <translation>Familha</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="157"/>
         <source>Size (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Talha (pixèls)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="165"/>
         <source>Bold</source>
-        <translation type="unfinished"></translation>
+        <translation>Gras</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="173"/>
         <source>Italic</source>
-        <translation type="unfinished"></translation>
+        <translation>Italic</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="181"/>
         <source>Underline</source>
-        <translation type="unfinished"></translation>
+        <translation>Soslinhat</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="189"/>
         <source>Strikethrough</source>
-        <translation type="unfinished"></translation>
+        <translation>Raiat</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="197"/>
         <source>Letter spacing (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Espaçament entre letras (pixèls)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="205"/>
         <source>Line spacing (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Espaçament entre linhas (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="214"/>
         <source>Antialiasing</source>
-        <translation type="unfinished"></translation>
+        <translation>Antialiasing</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="225"/>
         <source>Layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Disposicion</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="228"/>
         <source>Frame width</source>
-        <translation type="unfinished"></translation>
+        <translation>Largor del quadre</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="237"/>
         <source>Frame height</source>
-        <translation type="unfinished"></translation>
+        <translation>Nautor del quadre</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="246"/>
         <source>Horizontal alignment</source>
-        <translation type="unfinished"></translation>
+        <translation>Alinhament orizontal</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="249"/>
         <source>Center</source>
-        <translation type="unfinished"></translation>
+        <translation>Centrar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="251"/>
         <source>Justify</source>
-        <translation type="unfinished"></translation>
+        <translation>Justificar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="258"/>
         <source>Vertical alignment</source>
-        <translation type="unfinished"></translation>
+        <translation>Alinhament vertical</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="261"/>
         <source>Middle</source>
-        <translation type="unfinished"></translation>
+        <translation>Mièg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="269"/>
         <source>Word wrap</source>
-        <translation type="unfinished"></translation>
+        <translation>Retorn a la linha</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="277"/>
         <source>Padding (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Marge intèrne (pixèls)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="288"/>
         <source>Colors</source>
-        <translation type="unfinished"></translation>
+        <translation>Colors</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="291"/>
         <source>Text color</source>
-        <translation type="unfinished"></translation>
+        <translation>Color del tèxte</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="293"/>
         <source>Choose the text color</source>
-        <translation type="unfinished"></translation>
+        <translation>Causir la color del tèxte</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="305"/>
         <source>Background</source>
-        <translation type="unfinished"></translation>
+        <translation>Rèireplan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="319"/>
         <source>Background fits the text</source>
-        <translation type="unfinished"></translation>
+        <translation>Lo rèireplan s'adapta al tèxte</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="327"/>
         <source>Shape</source>
-        <translation type="unfinished"></translation>
+        <translation>Forma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="331"/>
         <source>Cloud (thought)</source>
-        <translation type="unfinished"></translation>
+        <translation>Nívol (pensada)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="332"/>
         <source>Burst (shout)</source>
-        <translation type="unfinished"></translation>
+        <translation>Explosiu (crit)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="339"/>
         <source>Corner radius</source>
-        <translation type="unfinished"></translation>
+        <translation>Rai de canton</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="348"/>
         <source>Enable border</source>
-        <translation type="unfinished"></translation>
+        <translation>Activar lo contorn</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="356"/>
         <source>Border color</source>
-        <translation type="unfinished"></translation>
+        <translation>Color del contorn</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="358"/>
         <source>Choose the border color</source>
-        <translation type="unfinished"></translation>
+        <translation>Causir la color del contorn</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="368"/>
         <source>Border width (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Largor del contorn (pixèls)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="377"/>
         <source>Enable background shadow</source>
-        <translation type="unfinished"></translation>
+        <translation>Activar l'ombra del rèireplan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="385"/>
         <source>Background shadow color</source>
-        <translation type="unfinished"></translation>
+        <translation>Color de l'ombra del rèireplan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="387"/>
         <source>Choose the background shadow color</source>
-        <translation type="unfinished"></translation>
+        <translation>Causir la color de l'ombra del rèireplan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="397"/>
         <source>Background shadow horizontal offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Desplaçament orizontal de l'ombra (pixèls)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="406"/>
         <source>Background shadow vertical offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Desplaçament vertical de l'ombra (pixèls)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="415"/>
         <source>Background shadow blur (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Desenfocament de l'ombra (pixèls)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="427"/>
         <source>Balloon tail</source>
-        <translation type="unfinished"></translation>
+        <translation>Cua de la bòla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="432"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Cap</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="433"/>
         <source>Pointer (speech)</source>
-        <translation type="unfinished"></translation>
+        <translation>Indicador (paraula)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="434"/>
         <source>Circles (thought)</source>
-        <translation type="unfinished"></translation>
+        <translation>Cercle (pensada)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="442"/>
         <source>Direction (degrees, 90 = down)</source>
-        <translation type="unfinished"></translation>
+        <translation>Direccion (graus, 90 = bas)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="452"/>
         <source>Length (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Longor (pixèls)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="462"/>
         <source>Width (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Largor (pixèls)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="478"/>
         <source>Enable outline</source>
-        <translation type="unfinished"></translation>
+        <translation>Activar lo contorn</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="486"/>
         <source>Outline color</source>
-        <translation type="unfinished"></translation>
+        <translation>Color del contorn</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="488"/>
         <source>Choose the outline color</source>
-        <translation type="unfinished"></translation>
+        <translation>Causir la color del contorn</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="498"/>
         <source>Outline width (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Largor del contorn (pixèls)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="513"/>
         <source>Enable shadow</source>
-        <translation type="unfinished"></translation>
+        <translation>Activar l'ombra</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="523"/>
         <source>Choose the shadow color</source>
-        <translation type="unfinished"></translation>
+        <translation>Causir la color de l'ombra</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="533"/>
         <source>Horizontal offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Desplaçament orizontal (pixèls)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="542"/>
         <source>Vertical offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Desplaçament vertical (pixèls)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="551"/>
         <source>Blur (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Desenfocament (pixèls)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="562"/>
         <source>Choose the text file</source>
-        <translation type="unfinished"></translation>
+        <translation>Causir lo fichièr de tèxte</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="564"/>
         <source>Text files</source>
-        <translation type="unfinished"></translation>
+        <translation>Fichièrs tèxte</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="565"/>
         <source>All Files</source>
-        <translation type="unfinished">Totes los fichièrs</translation>
+        <translation>Totes los fichièrs</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="83"/>
         <source>Still</source>
-        <translation type="unfinished"></translation>
+        <translation>Imatge fixa</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="87"/>
         <source>Loop</source>
-        <translation type="unfinished"></translation>
+        <translation>Bocla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="96"/>
         <source>Loop: while Freeze is off, the last seconds of video are kept in memory. When Freeze is on, they are played back and forth.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bocla : quand Gèl es desactivat, las darrièras segondas de vidèo son conservadas en memòria. Quand Gèl es activat, son legidas d'anada e tornada.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="97"/>
         <source>Still: when Freeze is on, the current frame is kept on the output.</source>
-        <translation type="unfinished"></translation>
+        <translation>Imatge fixa : quand Gèl es activat, l'imatge actuala es conservada en sortida.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="106"/>
         <source>Freeze</source>
-        <translation type="unfinished"></translation>
+        <translation>Gelar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="118"/>
         <source>Duration: %1 s</source>
-        <translation type="unfinished"></translation>
+        <translation>Durada : %1 s</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="138"/>
         <source>Loop maximum height</source>
-        <translation type="unfinished"></translation>
+        <translation>Nautor maximala de la bocla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="167"/>
         <source>The loop is stored at this height or lower and scaled up when played. Estimated memory: %1 MiB (30 FPS, 16:9).</source>
-        <translation type="unfinished"></translation>
+        <translation>La bocla es enregistrada a aquesta nautor o mens e agrandida pendent la lectura. Memòria estimada : %1 MiB (30 FPS, 16:9).</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="30"/>
         <source>Distortion</source>
-        <translation type="unfinished"></translation>
+        <translation>Deformacion</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="48"/>
         <source>Edge distortion</source>
-        <translation type="unfinished"></translation>
+        <translation>Deformacion dels bòrds</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="84"/>
         <source>Horizontal center</source>
-        <translation type="unfinished"></translation>
+        <translation>Centre orizontal</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="102"/>
         <source>Vertical center</source>
-        <translation type="unfinished"></translation>
+        <translation>Centre vertical</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="33"/>
         <source>Radar color</source>
-        <translation type="unfinished"></translation>
+        <translation>Color del radar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="35"/>
         <source>Choose the radar color</source>
-        <translation type="unfinished"></translation>
+        <translation>Causir la color del radar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="54"/>
         <source>Glow intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>Intensitat de la lusor</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="72"/>
         <source>Sweep speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Velocitat d'escandiment</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="90"/>
         <source>Sweep width</source>
-        <translation type="unfinished"></translation>
+        <translation>Largor d'escandiment</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="108"/>
         <source>Fade speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Velocitat d'esvaniment</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="126"/>
         <source>Keep color</source>
-        <translation type="unfinished"></translation>
+        <translation>Conservar la color</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="134"/>
         <source>Circular radar</source>
-        <translation type="unfinished"></translation>
+        <translation>Radar circular</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="142"/>
         <source>Enable glow</source>
-        <translation type="unfinished"></translation>
+        <translation>Activar la lusor</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="150"/>
         <source>Enable grid</source>
-        <translation type="unfinished"></translation>
+        <translation>Activar la grasilha</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="158"/>
         <source>Grid opacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Opacitat de la grasilha</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="34"/>
         <source>Glitch rate</source>
-        <translation type="unfinished"></translation>
+        <translation>Frequéncia dels glitches</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="70"/>
         <source>Block displacement</source>
-        <translation type="unfinished"></translation>
+        <translation>Desplaçament dels blòts</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="88"/>
         <source>RGB split</source>
-        <translation type="unfinished"></translation>
+        <translation>Separacion RGB</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="106"/>
         <source>Line jitter</source>
-        <translation type="unfinished"></translation>
+        <translation>Tremolament de las linhas</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="124"/>
         <source>Corruption</source>
-        <translation type="unfinished"></translation>
+        <translation>Corrupcion</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="160"/>
         <source>Datamosh</source>
-        <translation type="unfinished"></translation>
+        <translation>Datamosh</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="178"/>
         <source>Datamosh motion</source>
-        <translation type="unfinished"></translation>
+        <translation>Movement Datamosh</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="196"/>
         <source>Keyframe interval (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Interval dels imatges claus (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="62"/>
         <source>Fill time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Temps de rempliment (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="80"/>
         <source>Fall time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Temps de davalada (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="98"/>
         <source>Hold time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Temps de mantenença (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="116"/>
         <source>Explosion time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Temps d'explosion (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="134"/>
         <source>Explosion power</source>
-        <translation type="unfinished"></translation>
+        <translation>Poténcia de l'explosion</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="152"/>
         <source>Piece color</source>
-        <translation type="unfinished"></translation>
+        <translation>Color de la pèça</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="170"/>
         <source>Border</source>
-        <translation type="unfinished"></translation>
+        <translation>Contorn</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="188"/>
         <source>Smart placement</source>
-        <translation type="unfinished"></translation>
+        <translation>Plaçament intelligent</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="34"/>
         <source>Window frame</source>
-        <translation type="unfinished"></translation>
+        <translation>Quadre de fenèstra</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="42"/>
         <source>Elephants in their own window</source>
-        <translation type="unfinished"></translation>
+        <translation>Elefants dins lor pròpria fenèstra</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="50"/>
         <source>Realistic elephant</source>
-        <translation type="unfinished"></translation>
+        <translation>Elefant realistic</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="58"/>
         <source>Camera window size</source>
-        <translation type="unfinished"></translation>
+        <translation>Talha de la fenèstra de la càmera</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="76"/>
         <source>Elephants</source>
-        <translation type="unfinished"></translation>
+        <translation>Elefants</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="94"/>
         <source>Elephant speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Velocitat dels elefants</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="112"/>
         <source>Elephant size</source>
-        <translation type="unfinished"></translation>
+        <translation>Talha dels elefants</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="130"/>
         <source>Dithering</source>
-        <translation type="unfinished"></translation>
+        <translation>Tramat</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="156"/>
         <source>Stretch to the frame</source>
-        <translation type="unfinished"></translation>
+        <translation>Estirar al quadre</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="37"/>
         <source>Graph</source>
-        <translation type="unfinished"></translation>
+        <translation>Grafic</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="44"/>
         <source>Waveform</source>
-        <translation type="unfinished"></translation>
+        <translation>Forma d'onda</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="48"/>
         <source>Spectrum</source>
-        <translation type="unfinished"></translation>
+        <translation>Espectre</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="59"/>
         <source>Radius (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Rai (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="78"/>
         <source>Amplitude (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Amplitud (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="97"/>
         <source>Rotation (°)</source>
-        <translation type="unfinished"></translation>
+        <translation>Rotacion (°)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="116"/>
         <source>Symmetric</source>
-        <translation type="unfinished"></translation>
+        <translation>Simetric</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="127"/>
         <source>Gain (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Gan (dB)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="29"/>
         <source>Horizontal position (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Posicion orizontala (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="48"/>
         <source>Vertical position (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Posicion verticala (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="67"/>
         <source>Ball size (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Talha de la bola (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="86"/>
         <source>Mirror rows</source>
-        <translation type="unfinished"></translation>
+        <translation>Linhas de miralh</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="105"/>
         <source>Spin speed (°/s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Velocitat de rotacion (°/s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="124"/>
         <source>Lights</source>
-        <translation type="unfinished"></translation>
+        <translation>Lums</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="143"/>
         <source>Light intensity (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Intensitat luminosa (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="162"/>
         <source>Light spot size (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Talha del punt luminós (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="181"/>
         <source>Strobe (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Estroboscòpi (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="200"/>
         <source>Room darkness (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Escuretat de la sala (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="219"/>
         <source>Video in the mirrors (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Vidèo dins los miralhs (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="238"/>
         <source>Sensitivity (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Sensibilitat (dB)</translation>
     </message>
 </context>
 </TS>
