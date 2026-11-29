@@ -65,6 +65,7 @@ set(LANGUAGES
     ky
     ms
     my
+    nb
     nb_NO
     nl
     oc
