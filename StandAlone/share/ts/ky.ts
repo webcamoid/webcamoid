@@ -1013,7 +1013,7 @@
     <message>
         <location filename="../qml/EncodingConfig.qml" line="49"/>
         <source>%1 (hardware)</source>
-        <translation>%1 (hardware)</translation>
+        <translation>%1 (аппараттык)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="106"/>
@@ -1184,7 +1184,7 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="107"/>
         <source>Cannot write %1: %2</source>
-        <translation>Cannot write %1: %2</translation>
+        <translation>%1 файлына жазуу мүмкүн эмес: %2</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="137"/>
@@ -1197,12 +1197,12 @@
     <message>
         <location filename="../../src/githubauth.cpp" line="188"/>
         <source>Missing GitHub client ID</source>
-        <translation>Missing GitHub client ID</translation>
+        <translation>GitHub кардарынын ID'си жок</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="220"/>
         <source>No valid refresh token</source>
-        <translation>No valid refresh token</translation>
+        <translation>Жарактуу жаңыртуу токени жок</translation>
     </message>
 </context>
 <context>
@@ -2112,7 +2112,7 @@
         <location filename="../../../libAvKys/Plugins/ChangeHSL/src/changehsl.cpp" line="25"/>
         <source>HSL Transform</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ChangeHSL)</extracomment>
-        <translation>HSL Transform</translation>
+        <translation>HSL өзгөртүү</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Audio/Encoders/ffmpeg/src/audioencoderffmpeg.cpp" line="25"/>
@@ -2497,12 +2497,12 @@
     <message>
         <location filename="../../src/videolayer.cpp" line="1142"/>
         <source>Windows Bitmap</source>
-        <translation>Windows Bitmap</translation>
+        <translation>Windows растрдык сүрөтү</translation>
     </message>
     <message>
         <location filename="../../src/videolayer.cpp" line="1143"/>
         <source>Microsoft Windows Cursor</source>
-        <translation>Microsoft Windows Cursor</translation>
+        <translation>Microsoft Windows курсору</translation>
     </message>
     <message>
         <location filename="../../src/videolayer.cpp" line="1145"/>
@@ -2533,7 +2533,7 @@
     <message>
         <location filename="../../src/videolayer.cpp" line="1150"/>
         <source>Joint Photographic Experts Group</source>
-        <translation>Joint Photographic Experts Group</translation>
+        <translation>Joint Photographic Experts Group сүрөт форматы</translation>
     </message>
     <message>
         <location filename="../../src/videolayer.cpp" line="1151"/>
@@ -2594,7 +2594,7 @@
         <location filename="../../src/videolayer.cpp" line="1163"/>
         <source>RealMedia Video</source>
         <extracomment>Don&apos;t translate &quot;RealMedia&quot;, leave it as is.</extracomment>
-        <translation>RealMedia Video</translation>
+        <translation>RealMedia видео</translation>
     </message>
     <message>
         <location filename="../../src/videolayer.cpp" line="1164"/>
@@ -2604,12 +2604,12 @@
     <message>
         <location filename="../../src/videolayer.cpp" line="1165"/>
         <source>Truevision TGA</source>
-        <translation>Truevision TGA</translation>
+        <translation>Truevision TGA сүрөтү</translation>
     </message>
     <message>
         <location filename="../../src/videolayer.cpp" line="1166"/>
         <source>Tagged Image File Format</source>
-        <translation>Tagged Image File Format</translation>
+        <translation>Tagged Image File Format сүрөтү</translation>
     </message>
     <message>
         <location filename="../../src/videolayer.cpp" line="1167"/>
@@ -2619,7 +2619,7 @@
     <message>
         <location filename="../../src/videolayer.cpp" line="1168"/>
         <source>Wireless Bitmap</source>
-        <translation>Wireless Bitmap</translation>
+        <translation>Wireless Bitmap сүрөтү</translation>
     </message>
     <message>
         <location filename="../../src/videolayer.cpp" line="1169"/>
@@ -2635,17 +2635,17 @@
         <location filename="../../src/videolayer.cpp" line="1172"/>
         <source>Windows Media Video</source>
         <extracomment>Also known as WMV, is a video file format.</extracomment>
-        <translation>Windows Media Video</translation>
+        <translation>Windows Media видео</translation>
     </message>
     <message>
         <location filename="../../src/videolayer.cpp" line="1173"/>
         <source>X11 Bitmap</source>
-        <translation>X11 Bitmap</translation>
+        <translation>X11 растрдык сүрөтү</translation>
     </message>
     <message>
         <location filename="../../src/videolayer.cpp" line="1174"/>
         <source>X11 Pixmap</source>
-        <translation>X11 Pixmap</translation>
+        <translation>X11 пиксель картасы</translation>
     </message>
     <message>
         <location filename="../../src/videolayer.cpp" line="1409"/>
@@ -2660,7 +2660,7 @@
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="200"/>
         <source>Cannot make %1 executable</source>
-        <translation>Cannot make %1 executable</translation>
+        <translation>%1 файлын аткарылуучу кылуу мүмкүн эмес</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="213"/>
@@ -2678,7 +2678,7 @@
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="303"/>
         <source>Cannot find %1</source>
-        <translation>Cannot find %1</translation>
+        <translation>%1 табылган жок</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="169"/>
@@ -2703,7 +2703,7 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="268"/>
         <source>Invalid redirection</source>
-        <translation>Invalid redirection</translation>
+        <translation>Жараксыз багыттоо</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="275"/>
@@ -3139,7 +3139,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="127"/>
         <source>commit %1</source>
-        <translation>commit %1</translation>
+        <translation>%1 коммити</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="144"/>
@@ -3360,7 +3360,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="599"/>
         <source>&lt;b&gt;Last checked&lt;/b&gt;: %1</source>
-        <translation>&lt;b&gt;Last checked&lt;/b&gt;: %1</translation>
+        <translation>&lt;b&gt;Акыркы текшерүү&lt;/b&gt;: %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="605"/>
@@ -3540,7 +3540,7 @@
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="28"/>
         <source>Video Encoder Options</source>
-        <translation>Video Encoder Options</translation>
+        <translation>Видео коддогучунун параметрлери</translation>
     </message>
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="216"/>
@@ -3817,7 +3817,7 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="207"/>
         <source>Aspect ratio mode</source>
-        <translation>Aspect ratio mode</translation>
+        <translation>Тараптар катышынын режими</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="209"/>
@@ -3948,7 +3948,7 @@
     <message>
         <location filename="../../src/videolayer.cpp" line="190"/>
         <source>All Files</source>
-        <translation>Бардык Файлдар</translation>
+        <translation>Бардык файлдар</translation>
     </message>
 </context>
 <context>
@@ -4892,7 +4892,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorTap/share/qml/main.qml" line="88"/>
         <source>X-Ray</source>
-        <translation>X-Ray</translation>
+        <translation>Рентген</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorTap/share/qml/main.qml" line="92"/>
@@ -6532,7 +6532,7 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="81"/>
         <source>Text box</source>
-        <translation>Text box</translation>
+        <translation>Текст талаасы</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="81"/>
@@ -6752,7 +6752,7 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="427"/>
         <source>Balloon tail</source>
-        <translation>Balloon tail</translation>
+        <translation>Сүйлөө булутчасынын куйругу</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="432"/>
@@ -6842,17 +6842,17 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="565"/>
         <source>All Files</source>
-        <translation>All Files</translation>
+        <translation>Бардык файлдар</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="83"/>
         <source>Still</source>
-        <translation>Still</translation>
+        <translation>Кыймылсыз</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="87"/>
         <source>Loop</source>
-        <translation>Loop</translation>
+        <translation>Цикл</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="96"/>
@@ -6867,12 +6867,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="106"/>
         <source>Freeze</source>
-        <translation>Freeze</translation>
+        <translation>Тоңдуруу</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="118"/>
         <source>Duration: %1 s</source>
-        <translation>Duration: %1 s</translation>
+        <translation>Узактыгы: %1 s</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="138"/>
@@ -6887,7 +6887,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="30"/>
         <source>Distortion</source>
-        <translation>Distortion</translation>
+        <translation>Бурмалоо</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="48"/>
@@ -6917,7 +6917,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="54"/>
         <source>Glow intensity</source>
-        <translation>Glow intensity</translation>
+        <translation>Жаркыроонун күчү</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="72"/>
@@ -6982,7 +6982,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="124"/>
         <source>Corruption</source>
-        <translation>Corruption</translation>
+        <translation>Бузулуу</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="160"/>
@@ -7062,7 +7062,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="76"/>
         <source>Elephants</source>
-        <translation>Elephants</translation>
+        <translation>Пилдер</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="94"/>
@@ -7102,17 +7102,17 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="59"/>
         <source>Radius (%)</source>
-        <translation>Radius (%)</translation>
+        <translation>Радиус (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="78"/>
         <source>Amplitude (%)</source>
-        <translation>Amplitude (%)</translation>
+        <translation>Амплитуда (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="97"/>
         <source>Rotation (°)</source>
-        <translation>Rotation (°)</translation>
+        <translation>Айлануу (°)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="116"/>
@@ -7122,7 +7122,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="127"/>
         <source>Gain (dB)</source>
-        <translation>Gain (dB)</translation>
+        <translation>Күчөтүү (dB)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="29"/>
@@ -7157,7 +7157,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="143"/>
         <source>Light intensity (%)</source>
-        <translation>Light intensity (%)</translation>
+        <translation>Жарыктын күчү (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="162"/>
@@ -7167,7 +7167,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="181"/>
         <source>Strobe (%)</source>
-        <translation>Strobe (%)</translation>
+        <translation>Строб (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="200"/>
@@ -7182,7 +7182,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="238"/>
         <source>Sensitivity (dB)</source>
-        <translation>Sensitivity (dB)</translation>
+        <translation>Сезгичтик (dB)</translation>
     </message>
 </context>
 </TS>
