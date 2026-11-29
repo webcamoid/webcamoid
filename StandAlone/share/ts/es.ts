@@ -869,22 +869,22 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="54"/>
         <source>Android will ask you to confirm the installation, and Webcamoid will close when it starts. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation>Android le pedirá que confirme la instalación y Webcamoid se cerrará cuando esta comience. Si está transmitiendo, grabando o haciendo algo importante, termínelo primero.&lt;br /&gt;&lt;br /&gt;¿Desea instalar la nueva versión ahora?</translation>
+        <translation type="unfinished">Android le pedirá que confirme la instalación y Webcamoid se cerrará cuando esta comience. Si está transmitiendo, grabando o haciendo algo importante, termínelo primero.&lt;br /&gt;&lt;br /&gt;¿Desea instalar la nueva versión ahora?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="56"/>
         <source>Webcamoid will close and the installer will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation>Webcamoid se cerrará y se iniciará el instalador. Si está transmitiendo, grabando o haciendo algo importante, termínelo primero.&lt;br /&gt;&lt;br /&gt;¿Desea instalar la nueva versión ahora?</translation>
+        <translation type="unfinished">Webcamoid se cerrará y se iniciará el instalador. Si está transmitiendo, grabando o haciendo algo importante, termínelo primero.&lt;br /&gt;&lt;br /&gt;¿Desea instalar la nueva versión ahora?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="58"/>
         <source>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</source>
-        <translation>Se abrirá una ventana de Terminal para compilar e instalar la nueva versión en su Mac. Esto puede llevar bastante tiempo y es posible que se le solicite la contraseña de administrador. Mientras tanto, puede seguir usando Webcamoid. Cuando termine la compilación, el instalador le pedirá que cierre la aplicación para completar la instalación.&lt;br /&gt;&lt;br /&gt;¿Desea comenzar ahora?</translation>
+        <translation type="unfinished">Se abrirá una ventana de Terminal para compilar e instalar la nueva versión en su Mac. Esto puede llevar bastante tiempo y es posible que se le solicite la contraseña de administrador. Mientras tanto, puede seguir usando Webcamoid. Cuando termine la compilación, el instalador le pedirá que cierre la aplicación para completar la instalación.&lt;br /&gt;&lt;br /&gt;¿Desea comenzar ahora?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="60"/>
         <source>Webcamoid will close and the new version will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to run the new version now?</source>
-        <translation>Webcamoid se cerrará y se iniciará la nueva versión. Si está transmitiendo, grabando o haciendo algo importante, termínelo primero.&lt;br /&gt;&lt;br /&gt;¿Desea ejecutar la nueva versión ahora?</translation>
+        <translation type="unfinished">Webcamoid se cerrará y se iniciará la nueva versión. Si está transmitiendo, grabando o haciendo algo importante, termínelo primero.&lt;br /&gt;&lt;br /&gt;¿Desea ejecutar la nueva versión ahora?</translation>
     </message>
 </context>
 <context>
@@ -893,7 +893,7 @@
         <location filename="../../src/dailybuilds.cpp" line="374"/>
         <location filename="../../src/dailybuilds.cpp" line="543"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation>Su sesión de GitHub ha caducado. Vuelva a iniciar sesión.</translation>
+        <translation>Su sesión de GitHub ha caducado. Vuelva a iniciar sesión</translation>
     </message>
 </context>
 <context>
@@ -1692,7 +1692,7 @@
     <message>
         <location filename="../qml/PluginConfig.qml" line="209"/>
         <source>Add path</source>
-        <translation>Añadir ruta</translation>
+        <translation>Agregar ruta</translation>
     </message>
     <message>
         <location filename="../qml/PluginConfig.qml" line="252"/>
@@ -2757,12 +2757,12 @@
         <location filename="../../src/githubdailybuilds.cpp" line="456"/>
         <location filename="../../src/githubdailybuilds.cpp" line="532"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation>Su sesión de GitHub ha caducado. Vuelva a iniciar sesión.</translation>
+        <translation>Su sesión de GitHub ha caducado. Vuelva a iniciar sesión</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="465"/>
         <source>GitHub rate limit reached, try again later</source>
-        <translation>Se alcanzó el límite de solicitudes de GitHub. Inténtelo de nuevo más tarde.</translation>
+        <translation>Se alcanzó el límite de solicitudes de GitHub. Inténtelo de nuevo más tarde</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="468"/>
