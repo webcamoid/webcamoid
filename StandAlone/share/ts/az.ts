@@ -3169,203 +3169,203 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="157"/>
         <source>You have the latest daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Ən son gündəlik yığımdan istifadə edirsiniz</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="160"/>
         <source>You are using a build newer than the daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Siz gündəlik yığımdan daha yeni yığımdan istifadə edirsiniz</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="162"/>
         <source>Latest daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Ən son gündəlik yığım</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="169"/>
         <source>Never</source>
-        <translation type="unfinished">Heç vaxt</translation>
+        <translation>Heç vaxt</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="213"/>
         <source>Update channel</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeniləmə kanalı</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="222"/>
         <source>Stable releases</source>
-        <translation type="unfinished"></translation>
+        <translation>Stabil buraxılışlar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="230"/>
         <source>Recommended for most people. Available to everyone.</source>
-        <translation type="unfinished"></translation>
+        <translation>Əksər istifadəçilər üçün tövsiyə olunur. Hamı üçün əlçatandır.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="247"/>
         <source>Daily builds</source>
-        <translation type="unfinished"></translation>
+        <translation>Gündəlik yığımlar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="280"/>
         <source>Sponsors</source>
-        <translation type="unfinished"></translation>
+        <translation>Sponsorlar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hər gün yenilənən ən son inkişaf yığımları. Hələ sponsor deyilsiniz? Onların kilidini açmaq üçün &lt;a href="sponsor"&gt;sponsor olun&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
         <source>GitHub account</source>
-        <translation type="unfinished"></translation>
+        <translation>GitHub hesabı</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="313"/>
         <source>Sign in with the GitHub account you sponsor with to download the daily builds.</source>
-        <translation type="unfinished"></translation>
+        <translation>Gündəlik yığımları yükləmək üçün layihəyə sponsorluq etdiyiniz GitHub hesabı ilə daxil olun.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="317"/>
         <source>Sign in with GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>GitHub ilə daxil ol</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="331"/>
         <source>Contacting GitHub...</source>
-        <translation type="unfinished"></translation>
+        <translation>GitHub ilə əlaqə yaradılır...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="332"/>
         <source>Open GitHub and enter this code to sign in:</source>
-        <translation type="unfinished"></translation>
+        <translation>Daxil olmaq üçün GitHub-u açın və bu kodu daxil edin:</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="356"/>
         <source>Copy code</source>
-        <translation type="unfinished"></translation>
+        <translation>Kodu kopyala</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="365"/>
         <source>Open GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>GitHub-u aç</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="384"/>
         <source>Waiting for authorization... the code expires in %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Avtorizasiya gözlənilir... kodun vaxtı %1 sonra bitəcək</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="390"/>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="504"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Ləğv et</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="404"/>
         <source>Signed in with GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>GitHub ilə daxil olundu</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="405"/>
         <source>Signed in as &lt;b&gt;%1&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 kimi daxil olundu</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="412"/>
         <source>Sign out</source>
-        <translation type="unfinished"></translation>
+        <translation>Çıxış et</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="419"/>
         <source>This system has no secure storage for credentials, so your session will not be saved. You will have to sign in again the next time you check for updates after restarting Webcamoid.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu sistemdə etimadnamələr üçün təhlükəsiz yaddaş yoxdur, buna görə sessiyanız saxlanılmayacaq. Webcamoid yenidən başladıldıqdan sonra yeniləmələri yoxlayarkən yenidən daxil olmalı olacaqsınız.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Layihəyə sponsorluq etdiyinizə və şəxsi repozitoriyaya dəvəti qəbul etdiyinizə əmin olun. &lt;a href="sponsor"&gt;Sponsor olun&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>
         <source>Daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Gündəlik yığım</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="464"/>
         <source>Checking for the latest daily build...</source>
-        <translation type="unfinished"></translation>
+        <translation>Ən son gündəlik yığım yoxlanılır...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="514"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yükləmə tamamlandı və yoxlanıldı. Android quraşdırmanı təsdiqləməyinizi istəyəcək.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="516"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yükləmə tamamlandı və yoxlanıldı. Quraşdırıcını işə salmaq üçün Webcamoid bağlanacaq.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="518"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yükləmə tamamlandı və yoxlanıldı. Yeni versiya Terminal pəncərəsindən yığılıb quraşdırılacaq; bu müddətdə Webcamoid-dən istifadə edə bilərsiniz.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="520"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yükləmə tamamlandı və yoxlanıldı. Yeni versiyanı işə salmaq üçün Webcamoid bağlanacaq.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="528"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Quraşdırıcı Terminal-da işləyir. Tərtib başa çatdıqda quraşdırmanı tamamlamaq üçün Webcamoid-i bağlamağınızı istəyəcək.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="538"/>
         <source>Run again</source>
-        <translation type="unfinished"></translation>
+        <translation>Yenidən işə sal</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="540"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Quraşdır</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="541"/>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>İşə sal</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="551"/>
         <source>Show in folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Qovluqda göstər</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="564"/>
         <source>Download</source>
-        <translation type="unfinished"></translation>
+        <translation>Yüklə</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="573"/>
         <source>Open downloads page</source>
-        <translation type="unfinished"></translation>
+        <translation>Yükləmələr səhifəsini aç</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="580"/>
         <source>Skip this build</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu yığımı ötür</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="599"/>
         <source>&lt;b&gt;Last checked&lt;/b&gt;: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Son yoxlama&lt;/b&gt;: %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="605"/>
         <source>Check now</source>
-        <translation type="unfinished"></translation>
+        <translation>İndi yoxla</translation>
     </message>
 </context>
 <context>
@@ -3373,7 +3373,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="42"/>
         <source>New daily build available!</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni gündəlik yığım mövcuddur!</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="32"/>
@@ -3383,32 +3383,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="36"/>
         <source>Downloading the new daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni gündəlik yığım yüklənir</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="38"/>
         <source>New daily build ready</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni gündəlik yığım hazırdır</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="40"/>
         <source>The download failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Yükləmə uğursuz oldu</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="116"/>
         <source>%1 MB</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="121"/>
         <source>%1% of %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%2-dən %1%</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="178"/>
         <source>A new daily build is available (commit %1). Download it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni gündəlik yığım mövcuddur (komit %1). İndi yüklənsin?</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="180"/>
@@ -3418,32 +3418,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="188"/>
         <source>Downloading and verifying the new build. You can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yeni yığım yüklənir və yoxlanılır. Bu müddətdə Webcamoid-dən istifadə edə bilərsiniz.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="209"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yükləmə tamamlandı və yoxlanıldı. Android quraşdırmanı təsdiqləməyinizi istəyəcək.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="211"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yükləmə tamamlandı və yoxlanıldı. Quraşdırıcını işə salmaq üçün Webcamoid bağlanacaq.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="213"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yükləmə tamamlandı və yoxlanıldı. Yeni versiya Terminal pəncərəsindən yığılıb quraşdırılacaq; bu müddətdə Webcamoid-dən istifadə edə bilərsiniz.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="215"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yükləmə tamamlandı və yoxlanıldı. Yeni versiyanı işə salmaq üçün Webcamoid bağlanacaq.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="224"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Quraşdırıcı Terminal-da işləyir. Tərtib başa çatdıqda quraşdırmanı tamamlamaq üçün Webcamoid-i bağlamağınızı istəyəcək.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="252"/>
@@ -3453,52 +3453,52 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="276"/>
         <source>Hide</source>
-        <translation type="unfinished"></translation>
+        <translation>Gizlət</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="279"/>
         <source>Run again</source>
-        <translation type="unfinished"></translation>
+        <translation>Yenidən işə sal</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="284"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Quraşdır</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="285"/>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>İşə sal</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="287"/>
         <source>Try again</source>
-        <translation type="unfinished"></translation>
+        <translation>Yenidən cəhd et</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="289"/>
         <source>Yes</source>
-        <translation type="unfinished"></translation>
+        <translation>Bəli</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="325"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Ləğv et</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="327"/>
         <source>Later</source>
-        <translation type="unfinished"></translation>
+        <translation>Sonra</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="329"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Bağla</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="331"/>
         <source>No</source>
-        <translation type="unfinished"></translation>
+        <translation>Xeyr</translation>
     </message>
 </context>
 <context>
@@ -3540,12 +3540,12 @@
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="28"/>
         <source>Video Encoder Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Video kodlayıcısının seçimləri</translation>
     </message>
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="216"/>
         <source>Show advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Əlavə seçimləri göstər</translation>
     </message>
 </context>
 <context>
@@ -3553,17 +3553,17 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="98"/>
         <source>There is no active video source, this effect needs a video source playing to receive audio.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktiv video mənbəyi yoxdur; bu effektin audio qəbul etməsi üçün video mənbəyi işləməlidir.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="100"/>
         <source>There are no audio inputs, please add an audio input for this effect to work.</source>
-        <translation type="unfinished"></translation>
+        <translation>Audio girişi yoxdur; bu effektin işləməsi üçün audio girişi əlavə edin.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bu video mənbəyi audio girişi ilə əlaqələndirilməyib; effektin işləməsi üçün &lt;a href="source"&gt;mənbəni&lt;/a&gt; audio girişi ilə əlaqələndirin.</translation>
     </message>
 </context>
 <context>
@@ -3581,12 +3581,12 @@
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="122"/>
         <source>Reset</source>
-        <translation type="unfinished">Sıfırla</translation>
+        <translation>Sıfırla</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="127"/>
         <source>Reset %1 to default values</source>
-        <translation type="unfinished"></translation>
+        <translation>%1-i standart dəyərlərə sıfırla</translation>
     </message>
 </context>
 <context>
@@ -3624,31 +3624,31 @@
         <location filename="../qml/VideoEffectsList.qml" line="284"/>
         <source>Rotate effects</source>
         <extracomment>Change the applied effect periodically, one at a time.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Effektləri dövr etdir</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="306"/>
         <source>Interval (seconds)</source>
         <extracomment>Time between each effect change.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Interval (saniyə)</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="332"/>
         <source>Mode</source>
         <extracomment>How the next effect is chosen.</extracomment>
-        <translation type="unfinished">Rejim</translation>
+        <translation>Rejim</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="339"/>
         <source>Random</source>
         <extracomment>The next effect is chosen at random.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Təsadüfi</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="341"/>
         <source>Sequential</source>
         <extracomment>The effects are applied one after another, in order.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Ardıcıl</translation>
     </message>
 </context>
 <context>
@@ -3656,12 +3656,12 @@
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="30"/>
         <source>Select the camera to add</source>
-        <translation type="unfinished"></translation>
+        <translation>Əlavə etmək üçün kameranı seçin</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="55"/>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Kamera</translation>
     </message>
 </context>
 <context>
@@ -3669,81 +3669,81 @@
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="97"/>
         <source>Rename text source</source>
-        <translation type="unfinished"></translation>
+        <translation>Mətn mənbəyinin adını dəyiş</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="103"/>
         <source>Leave empty to use the color</source>
-        <translation type="unfinished"></translation>
+        <translation>Rəngdən istifadə etmək üçün boş saxlayın</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="104"/>
         <source>Rename color source</source>
-        <translation type="unfinished"></translation>
+        <translation>Rəng mənbəyinin adını dəyiş</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="108"/>
         <source>Edit media file source</source>
-        <translation type="unfinished"></translation>
+        <translation>Media faylı mənbəyini redaktə et</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="112"/>
         <source>Edit media URL source</source>
-        <translation type="unfinished"></translation>
+        <translation>Media URL mənbəyini redaktə et</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="116"/>
         <source>Add media file source</source>
-        <translation type="unfinished"></translation>
+        <translation>Media faylı mənbəyi əlavə et</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="117"/>
         <source>Add media URL source</source>
-        <translation type="unfinished"></translation>
+        <translation>Media URL mənbəyi əlavə et</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="151"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="198"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="243"/>
         <source>Description</source>
-        <translation type="unfinished"></translation>
+        <translation>Təsvir</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="157"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="204"/>
         <source>Source title</source>
-        <translation type="unfinished"></translation>
+        <translation>Mənbənin başlığı</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="167"/>
         <source>Path</source>
-        <translation type="unfinished"></translation>
+        <translation>Yol</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="177"/>
         <source>File path</source>
-        <translation type="unfinished"></translation>
+        <translation>Fayl yolu</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="178"/>
         <source>Search file to use as source</source>
-        <translation type="unfinished"></translation>
+        <translation>Mənbə kimi istifadə etmək üçün fayl axtar</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="214"/>
         <source>URL</source>
-        <translation type="unfinished"></translation>
+        <translation>URL</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="96"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="249"/>
         <source>Leave empty to use the text</source>
-        <translation type="unfinished"></translation>
+        <translation>Mətndən istifadə etmək üçün boş saxlayın</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="309"/>
         <source>Choose the file to add as source</source>
-        <translation type="unfinished"></translation>
+        <translation>Mənbə kimi əlavə etmək üçün faylı seçin</translation>
     </message>
 </context>
 <context>
@@ -3777,17 +3777,17 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="69"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Heç biri</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="82"/>
         <source>%1 (not available)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (mövcud deyil)</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="136"/>
         <source>Rename</source>
-        <translation type="unfinished"></translation>
+        <translation>Adını dəyiş</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="137"/>
@@ -3802,42 +3802,42 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="166"/>
         <source>Manage source effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Mənbə effektlərini idarə et</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="178"/>
         <source>Opacity</source>
-        <translation type="unfinished">Opasitet</translation>
+        <translation>Qeyri-şəffaflıq</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="196"/>
         <source>Source opacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Mənbənin qeyri-şəffaflığı</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="207"/>
         <source>Aspect ratio mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Tərəf nisbəti rejimi</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="209"/>
         <source>Ignore</source>
-        <translation type="unfinished"></translation>
+        <translation>Nəzərə alma</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="210"/>
         <source>Keep</source>
-        <translation type="unfinished"></translation>
+        <translation>Saxla</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="211"/>
         <source>Keep by expanding</source>
-        <translation type="unfinished"></translation>
+        <translation>Genişləndirərək saxla</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="255"/>
         <source>Associated audio device</source>
-        <translation type="unfinished"></translation>
+        <translation>Əlaqəli audio cihazı</translation>
     </message>
 </context>
 <context>
@@ -3845,37 +3845,37 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="103"/>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Kamera</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="105"/>
         <source>Screen</source>
-        <translation type="unfinished">Ekran</translation>
+        <translation>Ekran</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="107"/>
         <source>Image</source>
-        <translation type="unfinished">Şəkil</translation>
+        <translation>Şəkil</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="109"/>
         <source>Video</source>
-        <translation type="unfinished">Video</translation>
+        <translation>Video</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="111"/>
         <source>Text</source>
-        <translation type="unfinished">Mətn</translation>
+        <translation>Mətn</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="113"/>
         <source>Color</source>
-        <translation type="unfinished">Rəng</translation>
+        <translation>Rəng</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="115"/>
         <source>Unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>Naməlum</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="134"/>
@@ -3885,7 +3885,7 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="146"/>
         <source>Add camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Kamera əlavə et</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="154"/>
@@ -3915,27 +3915,27 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="183"/>
         <source>Add text</source>
-        <translation type="unfinished"></translation>
+        <translation>Mətn əlavə et</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="189"/>
         <source>Add color</source>
-        <translation type="unfinished">Rəng əlavə et</translation>
+        <translation>Rəng əlavə et</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="205"/>
         <source>Manage canvas effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Kətan effektlərini idarə et</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="197"/>
         <source>Edit layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Düzülüşü redaktə et</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="401"/>
         <source>Source %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Mənbə %1</translation>
     </message>
 </context>
 <context>
@@ -4053,12 +4053,12 @@
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="115"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>Şəkil faylları (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="116"/>
         <source>All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Bütün fayllar (*)</translation>
     </message>
 </context>
 <context>
@@ -4086,12 +4086,12 @@
     <message>
         <location filename="../qml/VideoOutputs.qml" line="138"/>
         <source>Add network camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Şəbəkə kamerası əlavə et</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputs.qml" line="197"/>
         <source>Network camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Şəbəkə kamerası</translation>
     </message>
 </context>
 <context>
@@ -4104,7 +4104,7 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="32"/>
         <source>Configure the video recording format and codecs.</source>
-        <translation type="unfinished"></translation>
+        <translation>Video yazısının formatını və kodeklərini tənzimləyin.</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="100"/>
@@ -4134,17 +4134,17 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="153"/>
         <source>File format</source>
-        <translation type="unfinished">Fayl formatı</translation>
+        <translation>Fayl formatı</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="165"/>
         <source>Video codec</source>
-        <translation type="unfinished">Video kodeki</translation>
+        <translation>Video kodeki</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="178"/>
         <source>Audio codec</source>
-        <translation type="unfinished">Səs kodeki</translation>
+        <translation>Audio kodeki</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="193"/>
@@ -4234,27 +4234,27 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="32"/>
         <source>Using as virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Virtual kamera kimi istifadə olunur</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="54"/>
         <source>In Windows, you can use the network camera as any other system camera, for doing so, follow the next steps.</source>
-        <translation type="unfinished"></translation>
+        <translation>Windows-da şəbəkə kamerasını digər sistem kamerası kimi istifadə edə bilərsiniz. Bunun üçün aşağıdakı addımları yerinə yetirin.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="60"/>
         <source>&lt;b&gt;Windows 11&lt;/b&gt;: Go to Settings &gt; Bluetooth &amp; devices &gt; Cameras. It will start searching for the local network cameras, select Search for cameras, then select Webcamoid&apos;s network camera.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Windows 11&lt;/b&gt;: Settings &gt; Bluetooth &amp;amp; devices &gt; Cameras bölməsinə keçin. Yerli şəbəkə kameralarını axtarmağa başlayacaq; Search for cameras seçin, sonra Webcamoid şəbəkə kamerasını seçin.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="66"/>
         <source>&lt;b&gt;Windows 10&lt;/b&gt;: Go to Settings &gt; Devices &gt; Bluetooth &amp; other devices. Select Add Bluetooth or other device. In the Add a device popup, select Everything else. Wait for discovery to complete, then select Webcamoid&apos;s network camera.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Windows 10&lt;/b&gt;: Settings &gt; Devices &gt; Bluetooth &amp;amp; other devices bölməsinə keçin. Add Bluetooth or other device seçin. Add a device pəncərəsində Everything else seçin. Axtarışın tamamlanmasını gözləyin, sonra Webcamoid şəbəkə kamerasını seçin.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Ətraflı məlumat üçün &lt;a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras"&gt;Microsoft-un şəbəkə kameraları sənədlərini&lt;/a&gt; oxuya bilərsiniz.</translation>
     </message>
 </context>
 <context>
@@ -4981,7 +4981,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="37"/>
         <source>Position</source>
-        <translation type="unfinished"></translation>
+        <translation>Mövqe</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="44"/>
