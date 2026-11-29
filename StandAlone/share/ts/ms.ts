@@ -94,7 +94,7 @@
     <message>
         <location filename="../qml/AddStreamingPlatformDialog.qml" line="79"/>
         <source>Streaming URL</source>
-        <translation>URL Penstriman</translation>
+        <translation>URL penstriman</translation>
     </message>
     <message>
         <location filename="../qml/AddStreamingPlatformDialog.qml" line="90"/>
@@ -1060,32 +1060,32 @@
     <message>
         <location filename="../qml/EncodingConfig.qml" line="265"/>
         <source>MJPEG quality</source>
-        <translation type="unfinished"></translation>
+        <translation>Kualiti MJPEG</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="279"/>
         <source>Audio</source>
-        <translation type="unfinished">Audio</translation>
+        <translation>Audio</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="297"/>
         <source>Audio bitrate (kbps)</source>
-        <translation type="unfinished">Kadar bit audio (kbps)</translation>
+        <translation>Kadar bit audio (kbps)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="314"/>
         <source>Audio sampling rate (Hz)</source>
-        <translation type="unfinished"></translation>
+        <translation>Kadar pensampelan audio (Hz)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="332"/>
         <source>Advanced audio options</source>
-        <translation type="unfinished"></translation>
+        <translation>Pilihan audio lanjutan</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="344"/>
         <source>Audio codec associations</source>
-        <translation type="unfinished"></translation>
+        <translation>Perkaitan codec audio</translation>
     </message>
 </context>
 <context>
@@ -1093,7 +1093,7 @@
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="31"/>
         <source>Camera not found</source>
-        <translation type="unfinished"></translation>
+        <translation>Kamera tidak ditemui</translation>
     </message>
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="41"/>
@@ -1131,17 +1131,17 @@
     <message>
         <location filename="../qml/GeneralConfig.qml" line="110"/>
         <source>Show current FPS in title bar</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunjukkan FPS semasa pada bar tajuk</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="123"/>
         <source>Language</source>
-        <translation type="unfinished"></translation>
+        <translation>Bahasa</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="140"/>
         <source>System default</source>
-        <translation type="unfinished"></translation>
+        <translation>Lalai sistem</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="182"/>
@@ -1184,12 +1184,12 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="107"/>
         <source>Cannot write %1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Tidak dapat menulis %1: %2</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="137"/>
         <source>Download canceled</source>
-        <translation type="unfinished"></translation>
+        <translation>Muat turun dibatalkan</translation>
     </message>
 </context>
 <context>
@@ -1197,12 +1197,12 @@
     <message>
         <location filename="../../src/githubauth.cpp" line="188"/>
         <source>Missing GitHub client ID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID klien GitHub tiada</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="220"/>
         <source>No valid refresh token</source>
-        <translation type="unfinished"></translation>
+        <translation>Tiada token penyegaran yang sah</translation>
     </message>
 </context>
 <context>
@@ -1210,12 +1210,12 @@
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="263"/>
         <source>Daily builds are not available for this platform</source>
-        <translation type="unfinished"></translation>
+        <translation>Binaan harian tidak tersedia untuk platform ini</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="273"/>
         <source>You are not signed in</source>
-        <translation type="unfinished"></translation>
+        <translation>Anda belum log masuk</translation>
     </message>
 </context>
 <context>
@@ -1303,22 +1303,22 @@
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="95"/>
         <source>Source %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Sumber %1</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="235"/>
         <source>Source</source>
-        <translation type="unfinished"></translation>
+        <translation>Sumber</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="265"/>
         <source>Reset</source>
-        <translation type="unfinished">Tetap semula</translation>
+        <translation>Tetapkan semula</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="280"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Tutup</translation>
     </message>
 </context>
 <context>
@@ -1358,37 +1358,37 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="32"/>
         <source>Network camera advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Pilihan lanjutan kamera rangkaian</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="67"/>
         <source>Placeholder</source>
-        <translation type="unfinished"></translation>
+        <translation>Imej pemegang tempat</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="76"/>
         <source>Image shown while there is no video. If it is empty, random noise is shown. The audio is silence.</source>
-        <translation type="unfinished"></translation>
+        <translation>Imej yang dipaparkan apabila tiada video. Jika kosong, hingar rawak akan dipaparkan. Audio tidak berbunyi.</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="91"/>
         <source>Image file</source>
-        <translation type="unfinished"></translation>
+        <translation>Fail imej</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="94"/>
         <source>Placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>Imej pemegang tempat</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="111"/>
         <source>Browse</source>
-        <translation type="unfinished"></translation>
+        <translation>Semak imbas</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="123"/>
         <source>Search an image to be used as placeholder</source>
-        <translation type="unfinished"></translation>
+        <translation>Cari imej untuk digunakan sebagai imej pemegang tempat</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="128"/>
@@ -1398,22 +1398,22 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="140"/>
         <source>Remove the placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>Buang imej pemegang tempat</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="150"/>
         <source>Select the placeholder image</source>
-        <translation type="unfinished"></translation>
+        <translation>Pilih imej pemegang tempat</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="152"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>Fail imej (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="153"/>
         <source>All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Semua fail (*)</translation>
     </message>
 </context>
 <context>
@@ -1426,45 +1426,45 @@
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="71"/>
         <source>Use as virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Gunakan sebagai kamera maya</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="78"/>
         <source>Use the network camera as a virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Gunakan kamera rangkaian sebagai kamera maya</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="94"/>
         <source>HTTP port</source>
-        <translation type="unfinished"></translation>
+        <translation>Port HTTP</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="121"/>
         <source>RTSP port</source>
-        <translation type="unfinished"></translation>
+        <translation>Port RTSP</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="149"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="166"/>
         <source>Resource name</source>
-        <translation type="unfinished"></translation>
+        <translation>Nama sumber</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="189"/>
         <source>Enable authentication</source>
-        <translation type="unfinished"></translation>
+        <translation>Dayakan pengesahan</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="206"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="219"/>
         <source>User</source>
-        <translation type="unfinished"></translation>
+        <translation>Pengguna</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="237"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="250"/>
         <source>Password</source>
-        <translation type="unfinished"></translation>
+        <translation>Kata laluan</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="271"/>
@@ -1474,22 +1474,22 @@
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="290"/>
         <source>Open URL in the webbrowser</source>
-        <translation type="unfinished"></translation>
+        <translation>Buka URL dalam pelayar web</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="297"/>
         <source>Copy</source>
-        <translation type="unfinished"></translation>
+        <translation>Salin</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="309"/>
         <source>Copy the URL to the clipboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Salin URL ke papan klip</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="317"/>
         <source>Advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Pilihan lanjutan</translation>
     </message>
 </context>
 <context>
@@ -1520,12 +1520,12 @@
     <message>
         <location filename="../qml/MainPanel.qml" line="32"/>
         <source>Canvas effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Kesan kanvas</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="33"/>
         <source>Source effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Kesan sumber</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="35"/>
@@ -1545,7 +1545,7 @@
     <message>
         <location filename="../qml/MainPanel.qml" line="41"/>
         <source>Network Camera Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Pilihan Kamera Rangkaian</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="42"/>
@@ -1578,7 +1578,7 @@
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaGalleryDialog.qml" line="307"/>
         <source>Confirm delete</source>
-        <translation>Sahkan padam</translation>
+        <translation>Sahkan pemadaman</translation>
     </message>
     <message numerus="yes">
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaGalleryDialog.qml" line="315"/>
@@ -1616,7 +1616,7 @@
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="153"/>
         <source>Open externally</source>
-        <translation type="unfinished"></translation>
+        <translation>Buka secara luaran</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="158"/>
@@ -1641,7 +1641,7 @@
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="494"/>
         <source>Delete this picture permanently?</source>
-        <translation type="unfinished"></translation>
+        <translation>Padam gambar ini secara kekal?</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="501"/>
