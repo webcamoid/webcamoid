@@ -3929,12 +3929,12 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="197"/>
         <source>Edit layout</source>
-        <translation>ソース%1</translation>
+        <translation>レイアウトを編集</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="401"/>
         <source>Source %1</source>
-        <translation>画像ファイル（*.png *.jpg *.jpeg *.bmp *.gif *.webp）</translation>
+        <translation>ソース%1</translation>
     </message>
 </context>
 <context>
@@ -6250,7 +6250,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/share/qml/main.qml" line="151"/>
         <source>Choose the backgroud color</source>
-        <translation>仮想カメラ&lt;b&gt;%1&lt;/b&gt;を作成中</translation>
+        <translation>背景色を選択</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorKey/share/qml/main.qml" line="61"/>
@@ -6295,7 +6295,7 @@
     <message>
         <location filename="../qml/main.qml" line="203"/>
         <source>Removing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation>セグメント数</translation>
+        <translation>仮想カメラ&lt;b&gt;%1&lt;/b&gt;を削除中</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="386"/>
@@ -6866,22 +6866,22 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="106"/>
         <source>Freeze</source>
-        <translation>長さ：%1秒</translation>
+        <translation>フリーズ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="118"/>
         <source>Duration: %1 s</source>
-        <translation>ループの最大高さ</translation>
+        <translation>長さ：%1秒</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="138"/>
         <source>Loop maximum height</source>
-        <translation>ループはこの高さ以下で保存され、再生時に拡大されます。推定メモリ使用量：%1 MiB（30 FPS、16:9）。</translation>
+        <translation>ループの最大高さ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="167"/>
         <source>The loop is stored at this height or lower and scaled up when played. Estimated memory: %1 MiB (30 FPS, 16:9).</source>
-        <translation>歪み</translation>
+        <translation>ループはこの高さ以下で保存され、再生時に拡大されます。推定メモリ使用量：%1 MiB（30 FPS、16:9）。</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="30"/>
@@ -7181,7 +7181,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="238"/>
         <source>Sensitivity (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>感度（dB）</translation>
     </message>
 </context>
 </TS>
