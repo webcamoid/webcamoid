@@ -3540,12 +3540,12 @@
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="28"/>
         <source>Video Encoder Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Տեսանյութի կոդավորիչի ընտրանքներ</translation>
     </message>
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="216"/>
         <source>Show advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Ցուցադրել ընդլայնված ընտրանքները</translation>
     </message>
 </context>
 <context>
@@ -3553,17 +3553,17 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="98"/>
         <source>There is no active video source, this effect needs a video source playing to receive audio.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ակտիվ տեսանյութի աղբյուր չկա․ այս էֆեկտին ձայն ստանալու համար անհրաժեշտ է նվագարկվող տեսանյութի աղբյուր։</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="100"/>
         <source>There are no audio inputs, please add an audio input for this effect to work.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ձայնային մուտքեր չկան․ այս էֆեկտն օգտագործելու համար ավելացրեք ձայնային մուտք։</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation type="unfinished"></translation>
+        <translation>Այս տեսանյութի աղբյուրը կապված չէ ձայնային մուտքի հետ։ Էֆեկտն օգտագործելու համար կապակցեք <a href="source">աղբյուրը</a> ձայնային մուտքի հետ։</translation>
     </message>
 </context>
 <context>
@@ -3581,12 +3581,12 @@
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="122"/>
         <source>Reset</source>
-        <translation type="unfinished">Վերականգնել</translation>
+        <translation>Վերականգնել</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="127"/>
         <source>Reset %1 to default values</source>
-        <translation type="unfinished"></translation>
+        <translation>Վերականգնել %1-ը լռելյայն արժեքներին</translation>
     </message>
 </context>
 <context>
@@ -3624,31 +3624,31 @@
         <location filename="../qml/VideoEffectsList.qml" line="284"/>
         <source>Rotate effects</source>
         <extracomment>Change the applied effect periodically, one at a time.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Պտտել էֆեկտները</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="306"/>
         <source>Interval (seconds)</source>
         <extracomment>Time between each effect change.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Միջակայք (վայրկյան)</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="332"/>
         <source>Mode</source>
         <extracomment>How the next effect is chosen.</extracomment>
-        <translation type="unfinished">Լռելյայն</translation>
+        <translation>Ռեժիմ</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="339"/>
         <source>Random</source>
         <extracomment>The next effect is chosen at random.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Պատահական</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="341"/>
         <source>Sequential</source>
         <extracomment>The effects are applied one after another, in order.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Հաջորդական</translation>
     </message>
 </context>
 <context>
@@ -3656,12 +3656,12 @@
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="30"/>
         <source>Select the camera to add</source>
-        <translation type="unfinished"></translation>
+        <translation>Ընտրեք ավելացվող տեսախցիկը</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="55"/>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Տեսախցիկ</translation>
     </message>
 </context>
 <context>
@@ -3669,81 +3669,81 @@
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="97"/>
         <source>Rename text source</source>
-        <translation type="unfinished"></translation>
+        <translation>Վերանվանել տեքստի աղբյուրը</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="103"/>
         <source>Leave empty to use the color</source>
-        <translation type="unfinished"></translation>
+        <translation>Թողեք դատարկ՝ գույնն օգտագործելու համար</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="104"/>
         <source>Rename color source</source>
-        <translation type="unfinished"></translation>
+        <translation>Վերանվանել գույնի աղբյուրը</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="108"/>
         <source>Edit media file source</source>
-        <translation type="unfinished"></translation>
+        <translation>Խմբագրել մեդիա ֆայլի աղբյուրը</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="112"/>
         <source>Edit media URL source</source>
-        <translation type="unfinished"></translation>
+        <translation>Խմբագրել մեդիա URL-ի աղբյուրը</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="116"/>
         <source>Add media file source</source>
-        <translation type="unfinished"></translation>
+        <translation>Ավելացնել մեդիա ֆայլի աղբյուր</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="117"/>
         <source>Add media URL source</source>
-        <translation type="unfinished"></translation>
+        <translation>Ավելացնել մեդիա URL-ի աղբյուր</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="151"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="198"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="243"/>
         <source>Description</source>
-        <translation type="unfinished"></translation>
+        <translation>Նկարագրություն</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="157"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="204"/>
         <source>Source title</source>
-        <translation type="unfinished"></translation>
+        <translation>Աղբյուրի վերնագիր</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="167"/>
         <source>Path</source>
-        <translation type="unfinished"></translation>
+        <translation>Ուղի</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="177"/>
         <source>File path</source>
-        <translation type="unfinished"></translation>
+        <translation>Ֆայլի ուղի</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="178"/>
         <source>Search file to use as source</source>
-        <translation type="unfinished"></translation>
+        <translation>Որոնել աղբյուրի ֆայլը</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="214"/>
         <source>URL</source>
-        <translation type="unfinished"></translation>
+        <translation>URL</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="96"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="249"/>
         <source>Leave empty to use the text</source>
-        <translation type="unfinished"></translation>
+        <translation>Թողեք դատարկ՝ տեքստն օգտագործելու համար</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="309"/>
         <source>Choose the file to add as source</source>
-        <translation type="unfinished"></translation>
+        <translation>Ընտրեք աղբյուր ավելացվող ֆայլը</translation>
     </message>
 </context>
 <context>
@@ -3777,17 +3777,17 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="69"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Ոչ մեկը</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="82"/>
         <source>%1 (not available)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (հասանելի չէ)</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="136"/>
         <source>Rename</source>
-        <translation type="unfinished"></translation>
+        <translation>Վերանվանել</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="137"/>
@@ -3802,42 +3802,42 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="166"/>
         <source>Manage source effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Կառավարել աղբյուրի էֆեկտները</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="178"/>
         <source>Opacity</source>
-        <translation type="unfinished">Թափանցիկություն</translation>
+        <translation>Անթափանցություն</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="196"/>
         <source>Source opacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Աղբյուրի անթափանցություն</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="207"/>
         <source>Aspect ratio mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Կողմերի հարաբերակցության ռեժիմ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="209"/>
         <source>Ignore</source>
-        <translation type="unfinished"></translation>
+        <translation>Անտեսել</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="210"/>
         <source>Keep</source>
-        <translation type="unfinished"></translation>
+        <translation>Պահպանել</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="211"/>
         <source>Keep by expanding</source>
-        <translation type="unfinished"></translation>
+        <translation>Պահպանել՝ ընդլայնելով</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="255"/>
         <source>Associated audio device</source>
-        <translation type="unfinished"></translation>
+        <translation>Կապակցված ձայնային սարք</translation>
     </message>
 </context>
 <context>
@@ -3845,37 +3845,37 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="103"/>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Տեսախցիկ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="105"/>
         <source>Screen</source>
-        <translation type="unfinished">Էկրան</translation>
+        <translation>Էկրան</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="107"/>
         <source>Image</source>
-        <translation type="unfinished">Պատկեր</translation>
+        <translation>Պատկեր</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="109"/>
         <source>Video</source>
-        <translation type="unfinished">Տեսանյութ</translation>
+        <translation>Տեսանյութ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="111"/>
         <source>Text</source>
-        <translation type="unfinished">Տեքստ</translation>
+        <translation>Տեքստ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="113"/>
         <source>Color</source>
-        <translation type="unfinished">Գույն</translation>
+        <translation>Գույն</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="115"/>
         <source>Unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>Անհայտ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="134"/>
@@ -3885,7 +3885,7 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="146"/>
         <source>Add camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Ավելացնել տեսախցիկ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="154"/>
@@ -3915,27 +3915,27 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="183"/>
         <source>Add text</source>
-        <translation type="unfinished"></translation>
+        <translation>Ավելացնել տեքստ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="189"/>
         <source>Add color</source>
-        <translation type="unfinished">Ավելացնել գույն</translation>
+        <translation>Ավելացնել գույն</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="205"/>
         <source>Manage canvas effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Կառավարել կտավի էֆեկտները</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="197"/>
         <source>Edit layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Խմբագրել դասավորությունը</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="401"/>
         <source>Source %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Աղբյուր %1</translation>
     </message>
 </context>
 <context>
@@ -4053,12 +4053,12 @@
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="115"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>Պատկերների ֆայլեր (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="116"/>
         <source>All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Բոլոր ֆայլերը (*)</translation>
     </message>
 </context>
 <context>
@@ -4086,12 +4086,12 @@
     <message>
         <location filename="../qml/VideoOutputs.qml" line="138"/>
         <source>Add network camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Ավելացնել ցանցային տեսախցիկ</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputs.qml" line="197"/>
         <source>Network camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Ցանցային տեսախցիկ</translation>
     </message>
 </context>
 <context>
@@ -4104,7 +4104,7 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="32"/>
         <source>Configure the video recording format and codecs.</source>
-        <translation type="unfinished"></translation>
+        <translation>Կարգավորեք տեսագրման ձևաչափն ու կոդեկները։</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="100"/>
@@ -4134,17 +4134,17 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="153"/>
         <source>File format</source>
-        <translation type="unfinished">Ֆայլի ֆորմատ</translation>
+        <translation>Ֆայլի ձևաչափ</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="165"/>
         <source>Video codec</source>
-        <translation type="unfinished">Տեսանյութի կոդեկ</translation>
+        <translation>Տեսանյութի կոդեկ</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="178"/>
         <source>Audio codec</source>
-        <translation type="unfinished">Ձայնային կոդեկ</translation>
+        <translation>Ձայնային կոդեկ</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="193"/>
@@ -4234,27 +4234,27 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="32"/>
         <source>Using as virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Օգտագործվում է որպես վիրտուալ տեսախցիկ</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="54"/>
         <source>In Windows, you can use the network camera as any other system camera, for doing so, follow the next steps.</source>
-        <translation type="unfinished"></translation>
+        <translation>Windows-ում կարող եք օգտագործել ցանցային տեսախցիկը ինչպես համակարգի ցանկացած այլ տեսախցիկ։ Դա անելու համար հետևեք այս քայլերին։</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="60"/>
         <source>&lt;b&gt;Windows 11&lt;/b&gt;: Go to Settings &gt; Bluetooth &amp; devices &gt; Cameras. It will start searching for the local network cameras, select Search for cameras, then select Webcamoid&apos;s network camera.</source>
-        <translation type="unfinished"></translation>
+        <translation><b>Windows 11</b>․ անցեք Կարգավորումներ > Bluetooth և սարքեր > Տեսախցիկներ։ Կսկսվի տեղական ցանցի տեսախցիկների որոնումը։ Ընտրեք Տեսախցիկների որոնում, ապա՝ Webcamoid-ի ցանցային տեսախցիկը։</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="66"/>
         <source>&lt;b&gt;Windows 10&lt;/b&gt;: Go to Settings &gt; Devices &gt; Bluetooth &amp; other devices. Select Add Bluetooth or other device. In the Add a device popup, select Everything else. Wait for discovery to complete, then select Webcamoid&apos;s network camera.</source>
-        <translation type="unfinished"></translation>
+        <translation><b>Windows 10</b>․ անցեք Կարգավորումներ > Սարքեր > Bluetooth և այլ սարքեր։ Ընտրեք Ավելացնել Bluetooth կամ այլ սարք։ Բացված պատուհանում ընտրեք Այլ ամեն ինչ։ Սպասեք որոնման ավարտին, ապա ընտրեք Webcamoid-ի ցանցային տեսախցիկը։</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Լրացուցիչ տեղեկությունների համար կարդացեք <a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras">Microsoft-ի ցանցային տեսախցիկների փաստաթղթերը</a></translation>
     </message>
 </context>
 <context>
@@ -4981,7 +4981,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="37"/>
         <source>Position</source>
-        <translation type="unfinished"></translation>
+        <translation>Դիրք</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="44"/>
@@ -4993,24 +4993,24 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="67"/>
         <source>Size (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Չափ (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="86"/>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="146"/>
         <source>Minimum level (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>Նվազագույն մակարդակ (դԲ)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="105"/>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="167"/>
         <source>Fall time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>Անկման ժամանակ (մվ)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="124"/>
         <source>Peak hold time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>Գագաթնակետի պահման ժամանակ (մվ)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Crop/share/qml/main.qml" line="118"/>
@@ -5063,7 +5063,7 @@
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/share/qml/main.qml" line="53"/>
         <source>Choose the color</source>
-        <translation type="unfinished"></translation>
+        <translation>Ընտրել գույնը</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/share/qml/main.qml" line="63"/>
@@ -5284,32 +5284,32 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="473"/>
         <source>Pixel grid width</source>
-        <translation type="unfinished"></translation>
+        <translation>Պիքսելային ցանցի լայնություն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="490"/>
         <source>Pixel grid height</source>
-        <translation type="unfinished"></translation>
+        <translation>Պիքսելային ցանցի բարձրություն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="533"/>
         <source>Adjust the size and position of the face marker area.</source>
-        <translation type="unfinished"></translation>
+        <translation>Կարգավորեք դեմքի նշիչի տարածքի չափն ու դիրքը։</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="639"/>
         <source>Detection Loss</source>
-        <translation type="unfinished"></translation>
+        <translation>Հայտնաբերման կորուստ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="644"/>
         <source>Keep the marker in its last position for some time after the face is lost, to avoid showing the face when the detector misses it. Set to 0 to disable.</source>
-        <translation type="unfinished"></translation>
+        <translation>Դեմքի կորստից հետո որոշ ժամանակ պահեք նշիչը վերջին դիրքում՝ խուսափելու համար դեմքը ցուցադրելուց, երբ հայտնաբերիչը բաց է թողնում այն։ Անջատելու համար սահմանեք 0։</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="652"/>
         <source>Hold time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>Պահման ժամանակ (մվ)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="255"/>
@@ -5666,7 +5666,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/share/qml/main.qml" line="117"/>
         <source>Turbulence</source>
-        <translation type="unfinished"></translation>
+        <translation>Տուրբուլենտություն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="44"/>
@@ -5681,48 +5681,48 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="62"/>
         <source>Camera distance</source>
-        <translation type="unfinished"></translation>
+        <translation>Տեսախցիկի հեռավորություն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="80"/>
         <source>Rotation X</source>
-        <translation type="unfinished"></translation>
+        <translation>X պտույտ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="98"/>
         <source>Rotation Y</source>
-        <translation type="unfinished"></translation>
+        <translation>Y պտույտ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="116"/>
         <source>Rotation Z</source>
-        <translation type="unfinished"></translation>
+        <translation>Z պտույտ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="134"/>
         <source>Speed X</source>
-        <translation type="unfinished"></translation>
+        <translation>X արագություն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="152"/>
         <source>Speed Y</source>
-        <translation type="unfinished"></translation>
+        <translation>Y արագություն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="170"/>
         <source>Speed Z</source>
-        <translation type="unfinished"></translation>
+        <translation>Z արագություն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="188"/>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="148"/>
         <source>Keep aspect ratio</source>
-        <translation type="unfinished"></translation>
+        <translation>Պահպանել կողմերի հարաբերակցությունը</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="196"/>
         <source>Shading</source>
-        <translation type="unfinished"></translation>
+        <translation>Ստվերում</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/share/qml/main.qml" line="195"/>
@@ -6286,12 +6286,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/share/qml/main.qml" line="149"/>
         <source>Backgroud color</source>
-        <translation type="unfinished"></translation>
+        <translation>Ֆոնի գույնը</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/share/qml/main.qml" line="151"/>
         <source>Choose the backgroud color</source>
-        <translation type="unfinished"></translation>
+        <translation>Ընտրել ֆոնի գույնը</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="70"/>
@@ -6306,17 +6306,17 @@
     <message>
         <location filename="../qml/main.qml" line="183"/>
         <source>Creating &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Ստեղծվում է <b>%1</b> վիրտուալ տեսախցիկը</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="193"/>
         <source>Editing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Խմբագրվում է <b>%1</b> վիրտուալ տեսախցիկը</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="203"/>
         <source>Removing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Հեռացվում է <b>%1</b> վիրտուալ տեսախցիկը</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="386"/>
@@ -6454,17 +6454,17 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="34"/>
         <source>Segments</source>
-        <translation type="unfinished"></translation>
+        <translation>Հատվածներ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="70"/>
         <source>Rotation</source>
-        <translation type="unfinished"></translation>
+        <translation>Պտույտ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="88"/>
         <source>Rotation speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Պտույտի արագություն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="106"/>
@@ -6481,7 +6481,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="142"/>
         <source>Mirror</source>
-        <translation type="unfinished"></translation>
+        <translation>Հայելի</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Swirl/share/qml/main.qml" line="66"/>
@@ -6491,358 +6491,358 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Nervous/share/qml/main.qml" line="42"/>
         <source>Smooth</source>
-        <translation type="unfinished"></translation>
+        <translation>Հարթ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/share/qml/main.qml" line="45"/>
         <source>Horizontal pan</source>
-        <translation type="unfinished"></translation>
+        <translation>Հորիզոնական տեղաշարժ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/share/qml/main.qml" line="62"/>
         <source>Vertical pan</source>
-        <translation type="unfinished"></translation>
+        <translation>Ուղղահայաց տեղաշարժ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="27"/>
         <source>Red intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>Կարմիրի ինտենսիվություն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="45"/>
         <source>Green intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>Կանաչի ինտենսիվություն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="63"/>
         <source>Blue intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>Կապույտի ինտենսիվություն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="75"/>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="102"/>
         <source>Text</source>
-        <translation type="unfinished">Տեքստ</translation>
+        <translation>Տեքստ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="79"/>
         <source>Text from</source>
-        <translation type="unfinished"></translation>
+        <translation>Տեքստի աղբյուր</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="81"/>
         <source>Text box</source>
-        <translation type="unfinished"></translation>
+        <translation>Տեքստային դաշտ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="81"/>
         <source>File</source>
-        <translation type="unfinished"></translation>
+        <translation>Ֆայլ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="97"/>
         <source>Type the text here</source>
-        <translation type="unfinished"></translation>
+        <translation>Մուտքագրեք տեքստն այստեղ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="114"/>
         <source>Text file path</source>
-        <translation type="unfinished"></translation>
+        <translation>Տեքստային ֆայլի ուղի</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="115"/>
         <source>Search the text file to use</source>
-        <translation type="unfinished"></translation>
+        <translation>Որոնել օգտագործվող տեքստային ֆայլը</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="134"/>
         <source>The text updates automatically when the file changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Տեքստն ինքնաբերաբար թարմացվում է, երբ ֆայլը փոխվում է։</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="148"/>
         <source>Family</source>
-        <translation type="unfinished"></translation>
+        <translation>Տառատեսակների ընտանիք</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="157"/>
         <source>Size (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Չափ (պիքսել)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="165"/>
         <source>Bold</source>
-        <translation type="unfinished"></translation>
+        <translation>Թավ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="173"/>
         <source>Italic</source>
-        <translation type="unfinished"></translation>
+        <translation>Շեղ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="181"/>
         <source>Underline</source>
-        <translation type="unfinished"></translation>
+        <translation>Ընդգծել</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="189"/>
         <source>Strikethrough</source>
-        <translation type="unfinished"></translation>
+        <translation>Գծանշել</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="197"/>
         <source>Letter spacing (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Տառերի միջակայք (պիքսել)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="205"/>
         <source>Line spacing (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>Տողերի միջակայք (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="214"/>
         <source>Antialiasing</source>
-        <translation type="unfinished"></translation>
+        <translation>Հարթեցում</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="225"/>
         <source>Layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Դասավորություն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="228"/>
         <source>Frame width</source>
-        <translation type="unfinished"></translation>
+        <translation>Կադրի լայնություն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="237"/>
         <source>Frame height</source>
-        <translation type="unfinished"></translation>
+        <translation>Կադրի բարձրություն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="246"/>
         <source>Horizontal alignment</source>
-        <translation type="unfinished"></translation>
+        <translation>Հորիզոնական հավասարեցում</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="249"/>
         <source>Center</source>
-        <translation type="unfinished"></translation>
+        <translation>Կենտրոն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="251"/>
         <source>Justify</source>
-        <translation type="unfinished"></translation>
+        <translation>Հավասարաչափ բաշխել</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="258"/>
         <source>Vertical alignment</source>
-        <translation type="unfinished"></translation>
+        <translation>Ուղղահայաց հավասարեցում</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="261"/>
         <source>Middle</source>
-        <translation type="unfinished"></translation>
+        <translation>Մեջտեղ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="269"/>
         <source>Word wrap</source>
-        <translation type="unfinished"></translation>
+        <translation>Տողադարձ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="277"/>
         <source>Padding (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ներքին բացատ (պիքսել)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="288"/>
         <source>Colors</source>
-        <translation type="unfinished"></translation>
+        <translation>Գույներ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="291"/>
         <source>Text color</source>
-        <translation type="unfinished"></translation>
+        <translation>Տեքստի գույն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="293"/>
         <source>Choose the text color</source>
-        <translation type="unfinished"></translation>
+        <translation>Ընտրել տեքստի գույնը</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="305"/>
         <source>Background</source>
-        <translation type="unfinished"></translation>
+        <translation>Ֆոն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="319"/>
         <source>Background fits the text</source>
-        <translation type="unfinished"></translation>
+        <translation>Ֆոնը հարմարեցվում է տեքստին</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="327"/>
         <source>Shape</source>
-        <translation type="unfinished"></translation>
+        <translation>Ձև</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="331"/>
         <source>Cloud (thought)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ամպ (մտքի)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="332"/>
         <source>Burst (shout)</source>
-        <translation type="unfinished"></translation>
+        <translation>Պայթյուն (բացականչություն)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="339"/>
         <source>Corner radius</source>
-        <translation type="unfinished"></translation>
+        <translation>Անկյունի շառավիղ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="348"/>
         <source>Enable border</source>
-        <translation type="unfinished"></translation>
+        <translation>Միացնել եզրագիծը</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="356"/>
         <source>Border color</source>
-        <translation type="unfinished"></translation>
+        <translation>Եզրագծի գույն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="358"/>
         <source>Choose the border color</source>
-        <translation type="unfinished"></translation>
+        <translation>Ընտրել եզրագծի գույնը</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="368"/>
         <source>Border width (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Եզրագծի լայնություն (պիքսել)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="377"/>
         <source>Enable background shadow</source>
-        <translation type="unfinished"></translation>
+        <translation>Միացնել ֆոնի ստվերը</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="385"/>
         <source>Background shadow color</source>
-        <translation type="unfinished"></translation>
+        <translation>Ֆոնի ստվերի գույն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="387"/>
         <source>Choose the background shadow color</source>
-        <translation type="unfinished"></translation>
+        <translation>Ընտրել ֆոնի ստվերի գույնը</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="397"/>
         <source>Background shadow horizontal offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ֆոնի ստվերի հորիզոնական շեղում (պիքսել)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="406"/>
         <source>Background shadow vertical offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ֆոնի ստվերի ուղղահայաց շեղում (պիքսել)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="415"/>
         <source>Background shadow blur (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ֆոնի ստվերի մշուշում (պիքսել)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="427"/>
         <source>Balloon tail</source>
-        <translation type="unfinished"></translation>
+        <translation>Փուչիկի պոչ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="432"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Ոչ մեկը</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="433"/>
         <source>Pointer (speech)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ցուցիչ (խոսք)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="434"/>
         <source>Circles (thought)</source>
-        <translation type="unfinished"></translation>
+        <translation>Շրջաններ (միտք)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="442"/>
         <source>Direction (degrees, 90 = down)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ուղղություն (աստիճան, 90 = ներքև)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="452"/>
         <source>Length (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Երկարություն (պիքսել)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="462"/>
         <source>Width (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Լայնություն (պիքսել)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="478"/>
         <source>Enable outline</source>
-        <translation type="unfinished"></translation>
+        <translation>Միացնել ուրվագիծը</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="486"/>
         <source>Outline color</source>
-        <translation type="unfinished"></translation>
+        <translation>Ուրվագծի գույն</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="488"/>
         <source>Choose the outline color</source>
-        <translation type="unfinished"></translation>
+        <translation>Ընտրել ուրվագծի գույնը</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="498"/>
         <source>Outline width (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ուրվագծի լայնություն (պիքսել)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="513"/>
         <source>Enable shadow</source>
-        <translation type="unfinished"></translation>
+        <translation>Միացնել ստվերը</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="523"/>
         <source>Choose the shadow color</source>
-        <translation type="unfinished"></translation>
+        <translation>Ընտրել ստվերի գույնը</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="533"/>
         <source>Horizontal offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Հորիզոնական շեղում (պիքսել)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="542"/>
         <source>Vertical offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ուղղահայաց շեղում (պիքսել)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="551"/>
         <source>Blur (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>Մշուշում (պիքսել)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="562"/>
         <source>Choose the text file</source>
-        <translation type="unfinished"></translation>
+        <translation>Ընտրել տեքստային ֆայլը</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="564"/>
         <source>Text files</source>
-        <translation type="unfinished"></translation>
+        <translation>Տեքստային ֆայլեր</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="565"/>
         <source>All Files</source>
-        <translation type="unfinished">Բոլոր Ֆայլերը</translation>
+        <translation>Բոլոր ֆայլերը</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="83"/>
