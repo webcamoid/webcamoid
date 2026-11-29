@@ -2382,49 +2382,49 @@
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/v4l2sys/src/plugin.cpp" line="27"/>
         <source>Capture video using V4L2 with wrapper library</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/libV4L2)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Captura vídeo amb V4L2 mitjançant una biblioteca d'embolcall</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/convert/ffmpeg/src/plugin.cpp" line="25"/>
         <source>Convert video frames using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Convert/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Converteix fotogrames de vídeo amb FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/videocapture.cpp" line="25"/>
         <source>Capture video from a camera</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Captura vídeo d'una càmera</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Vignette/src/vignette.cpp" line="25"/>
         <source>Vignette</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Vignette)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Vinyeta</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/akvcam/src/plugin.cpp" line="25"/>
         <source>Create a virtual camera using akvcam driver</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera/Impl/AkVCam)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Crea una càmera virtual amb el controlador akvcam</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/v4l2lb/src/plugin.cpp" line="25"/>
         <source>Create a virtual camera using v4l2loopback driver</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera/Impl/v4l2loopback)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Crea una càmera virtual amb el controlador v4l2loopback</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/virtualcamera.cpp" line="27"/>
         <source>Create a virtual camera to share with other programs</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Crea una càmera virtual per compartir-la amb altres programes</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/src/zoom.cpp" line="25"/>
         <source>Zoom</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Zoom)</extracomment>
-        <translation type="unfinished">Zoom</translation>
+        <translation>Zoom</translation>
     </message>
 </context>
 <context>
@@ -2645,7 +2645,7 @@
     <message>
         <location filename="../../src/videolayer.cpp" line="1409"/>
         <source>Text</source>
-        <translation type="unfinished">Text</translation>
+        <translation>Text</translation>
     </message>
     <message>
         <location filename="../../src/recording.cpp" line="1200"/>
@@ -2655,12 +2655,12 @@
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="184"/>
         <source>Cannot create %1</source>
-        <translation type="unfinished"></translation>
+        <translation>No es pot crear %1</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="200"/>
         <source>Cannot make %1 executable</source>
-        <translation type="unfinished"></translation>
+        <translation>No es pot fer que %1 sigui executable</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="213"/>
@@ -2668,112 +2668,112 @@
         <location filename="../../src/dailybuildinstaller.cpp" line="276"/>
         <location filename="../../src/dailybuildinstaller.cpp" line="293"/>
         <source>Cannot start the installer %1</source>
-        <translation type="unfinished"></translation>
+        <translation>No es pot iniciar l'instal·lador %1</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="236"/>
         <source>Cannot share %1 with the installer</source>
-        <translation type="unfinished"></translation>
+        <translation>No es pot compartir %1 amb l'instal·lador</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="303"/>
         <source>Cannot find %1</source>
-        <translation type="unfinished"></translation>
+        <translation>No es pot trobar %1</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="169"/>
         <source>Invalid download address</source>
-        <translation type="unfinished"></translation>
+        <translation>Adreça de baixada no vàlida</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="176"/>
         <source>You are not signed in</source>
-        <translation type="unfinished"></translation>
+        <translation>No heu iniciat la sessió</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="235"/>
         <source>Cannot write the downloaded file: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>No es pot escriure el fitxer baixat: %1</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="242"/>
         <source>The file is too large</source>
-        <translation type="unfinished"></translation>
+        <translation>El fitxer és massa gran</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="268"/>
         <source>Invalid redirection</source>
-        <translation type="unfinished"></translation>
+        <translation>Redirecció no vàlida</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="275"/>
         <source>Refusing an insecure redirection</source>
-        <translation type="unfinished"></translation>
+        <translation>Es rebutja una redirecció insegura</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="288"/>
         <source>Your account has no access to this build</source>
-        <translation type="unfinished"></translation>
+        <translation>El vostre compte no té accés a aquesta compilació</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="301"/>
         <source>The downloaded file has an unexpected size</source>
-        <translation type="unfinished"></translation>
+        <translation>La mida del fitxer baixat és inesperada</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="311"/>
         <source>The downloaded file is corrupt (checksum mismatch)</source>
-        <translation type="unfinished"></translation>
+        <translation>El fitxer baixat està malmès (la suma de verificació no coincideix)</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="323"/>
         <source>Cannot save the file as %1</source>
-        <translation type="unfinished"></translation>
+        <translation>No es pot desar el fitxer com a %1</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="333"/>
         <location filename="../../src/githubauth.cpp" line="389"/>
         <source>The code expired, please try again</source>
-        <translation type="unfinished"></translation>
+        <translation>El codi ha caducat; torneu-ho a provar</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="369"/>
         <location filename="../../src/githubauth.cpp" line="418"/>
         <location filename="../../src/githubdailybuilds.cpp" line="420"/>
         <source>Invalid response from GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Resposta no vàlida de GitHub</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="392"/>
         <source>Authorization was denied</source>
-        <translation type="unfinished"></translation>
+        <translation>S'ha denegat l'autorització</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="427"/>
         <source>The daily build for this platform is not available right now</source>
-        <translation type="unfinished"></translation>
+        <translation>La compilació diària per a aquesta plataforma no està disponible ara mateix</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="456"/>
         <location filename="../../src/githubdailybuilds.cpp" line="532"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation type="unfinished"></translation>
+        <translation>La vostra sessió de GitHub ha caducat; torneu a iniciar la sessió</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="465"/>
         <source>GitHub rate limit reached, try again later</source>
-        <translation type="unfinished"></translation>
+        <translation>S'ha assolit el límit de sol·licituds de GitHub; torneu-ho a provar més tard</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="468"/>
         <location filename="../../src/githubdailybuilds.cpp" line="476"/>
         <source>Your account has no access to the daily builds</source>
-        <translation type="unfinished"></translation>
+        <translation>El vostre compte no té accés a les compilacions diàries</translation>
     </message>
     <message>
         <location filename="../../src/dailybuilds.cpp" line="416"/>
         <source>Allow Webcamoid to install apps in the Android settings that just opened, then try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Permeteu que Webcamoid instal·li aplicacions a la configuració d'Android que s'acaba d'obrir i torneu-ho a provar.</translation>
     </message>
 </context>
 <context>
@@ -3129,243 +3129,243 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="118"/>
         <source>%1 MB</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="123"/>
         <source>Built on %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Compilat el %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="127"/>
         <source>commit %1</source>
-        <translation type="unfinished"></translation>
+        <translation>commit %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="144"/>
         <source>Downloading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Baixant...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="148"/>
         <source>Update ready to install</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualització a punt per instal·lar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="149"/>
         <source>Download ready</source>
-        <translation type="unfinished">Descarrega a punt</translation>
+        <translation>Baixada preparada</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="153"/>
         <source>A newer daily build was skipped</source>
-        <translation type="unfinished"></translation>
+        <translation>S'ha omès una compilació diària més recent</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="154"/>
         <source>New daily build available</source>
-        <translation type="unfinished"></translation>
+        <translation>Hi ha una compilació diària nova disponible</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="157"/>
         <source>You have the latest daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Ja teniu la compilació diària més recent</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="160"/>
         <source>You are using a build newer than the daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Esteu utilitzant una compilació més nova que la compilació diària</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="162"/>
         <source>Latest daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Última compilació diària</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="169"/>
         <source>Never</source>
-        <translation type="unfinished">Mai</translation>
+        <translation>Mai</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="213"/>
         <source>Update channel</source>
-        <translation type="unfinished"></translation>
+        <translation>Canal d'actualització</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="222"/>
         <source>Stable releases</source>
-        <translation type="unfinished"></translation>
+        <translation>Versions estables</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="230"/>
         <source>Recommended for most people. Available to everyone.</source>
-        <translation type="unfinished"></translation>
+        <translation>Recomanat per a la majoria de persones. Disponible per a tothom.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="247"/>
         <source>Daily builds</source>
-        <translation type="unfinished"></translation>
+        <translation>Compilacions diàries</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="280"/>
         <source>Sponsors</source>
-        <translation type="unfinished"></translation>
+        <translation>Patrocinadors</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation type="unfinished"></translation>
+        <translation>Últimes compilacions de desenvolupament, actualitzades cada dia. Encara no sou patrocinador? &lt;a href=&quot;sponsor&quot;&gt;Feu-vos patrocinador&lt;/a&gt; per desbloquejar-les.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
         <source>GitHub account</source>
-        <translation type="unfinished"></translation>
+        <translation>Compte de GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="313"/>
         <source>Sign in with the GitHub account you sponsor with to download the daily builds.</source>
-        <translation type="unfinished"></translation>
+        <translation>Inicieu la sessió amb el compte de GitHub amb què patrocineu el projecte per baixar les compilacions diàries.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="317"/>
         <source>Sign in with GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Inicia la sessió amb GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="331"/>
         <source>Contacting GitHub...</source>
-        <translation type="unfinished"></translation>
+        <translation>Contactant amb GitHub...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="332"/>
         <source>Open GitHub and enter this code to sign in:</source>
-        <translation type="unfinished"></translation>
+        <translation>Obriu GitHub i introduïu aquest codi per iniciar la sessió:</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="356"/>
         <source>Copy code</source>
-        <translation type="unfinished"></translation>
+        <translation>Copia el codi</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="365"/>
         <source>Open GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Obre GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="384"/>
         <source>Waiting for authorization... the code expires in %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Esperant l'autorització... el codi caduca d'aquí a %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="390"/>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="504"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Cancel·la</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="404"/>
         <source>Signed in with GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Sessió iniciada amb GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="405"/>
         <source>Signed in as &lt;b&gt;%1&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Heu iniciat la sessió com a &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="412"/>
         <source>Sign out</source>
-        <translation type="unfinished"></translation>
+        <translation>Tanca la sessió</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="419"/>
         <source>This system has no secure storage for credentials, so your session will not be saved. You will have to sign in again the next time you check for updates after restarting Webcamoid.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquest sistema no disposa d'emmagatzematge segur per a les credencials, de manera que la sessió no es desarà. Haureu de tornar a iniciar la sessió la propera vegada que cerqueu actualitzacions després de reiniciar Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Assegureu-vos que patrocineu el projecte i que heu acceptat la invitació al repositori privat. &lt;a href=&quot;sponsor&quot;&gt;Feu-vos patrocinador&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>
         <source>Daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Compilació diària</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="464"/>
         <source>Checking for the latest daily build...</source>
-        <translation type="unfinished"></translation>
+        <translation>S'està comprovant si hi ha una compilació diària més recent...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="514"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>La baixada s'ha completat i verificat. Android us demanarà que confirmeu la instal·lació.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="516"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation type="unfinished"></translation>
+        <translation>La baixada s'ha completat i verificat. Webcamoid es tancarà per executar l'instal·lador.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="518"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>La baixada s'ha completat i verificat. La versió nova es compilarà i instal·larà des d'una finestra del terminal; mentrestant podeu continuar utilitzant Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="520"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation type="unfinished"></translation>
+        <translation>La baixada s'ha completat i verificat. Webcamoid es tancarà per executar la versió nova.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="528"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>L'instal·lador s'està executant al terminal. Quan acabi la compilació, us demanarà que tanqueu Webcamoid per completar la instal·lació.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="538"/>
         <source>Run again</source>
-        <translation type="unfinished"></translation>
+        <translation>Torna a executar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="540"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Instal·la</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="541"/>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>Executa</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="551"/>
         <source>Show in folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra a la carpeta</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="564"/>
         <source>Download</source>
-        <translation type="unfinished"></translation>
+        <translation>Baixa</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="573"/>
         <source>Open downloads page</source>
-        <translation type="unfinished"></translation>
+        <translation>Obre la pàgina de baixades</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="580"/>
         <source>Skip this build</source>
-        <translation type="unfinished"></translation>
+        <translation>Omet aquesta compilació</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="599"/>
         <source>&lt;b&gt;Last checked&lt;/b&gt;: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Última comprovació&lt;/b&gt;: %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="605"/>
         <source>Check now</source>
-        <translation type="unfinished"></translation>
+        <translation>Comprova ara</translation>
     </message>
 </context>
 <context>
@@ -3373,7 +3373,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="42"/>
         <source>New daily build available!</source>
-        <translation type="unfinished"></translation>
+        <translation>Hi ha una compilació diària nova disponible!</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="32"/>
@@ -3383,32 +3383,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="36"/>
         <source>Downloading the new daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>S'està baixant la compilació diària nova</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="38"/>
         <source>New daily build ready</source>
-        <translation type="unfinished"></translation>
+        <translation>La compilació diària nova està preparada</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="40"/>
         <source>The download failed</source>
-        <translation type="unfinished"></translation>
+        <translation>La baixada ha fallat</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="116"/>
         <source>%1 MB</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="121"/>
         <source>%1% of %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1% de %2</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="178"/>
         <source>A new daily build is available (commit %1). Download it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Hi ha una compilació diària nova disponible (commit %1). Voleu baixar-la ara?</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="180"/>
@@ -3418,32 +3418,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="188"/>
         <source>Downloading and verifying the new build. You can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>S'està baixant i verificant la compilació nova. Mentrestant podeu continuar utilitzant Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="209"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>La baixada s'ha completat i verificat. Android us demanarà que confirmeu la instal·lació.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="211"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation type="unfinished"></translation>
+        <translation>La baixada s'ha completat i verificat. Webcamoid es tancarà per executar l'instal·lador.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="213"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>La baixada s'ha completat i verificat. La versió nova es compilarà i instal·larà des d'una finestra del terminal; mentrestant podeu continuar utilitzant Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="215"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation type="unfinished"></translation>
+        <translation>La baixada s'ha completat i verificat. Webcamoid es tancarà per executar la versió nova.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="224"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>L'instal·lador s'està executant al terminal. Quan acabi la compilació, us demanarà que tanqueu Webcamoid per completar la instal·lació.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="252"/>
@@ -3453,52 +3453,52 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="276"/>
         <source>Hide</source>
-        <translation type="unfinished"></translation>
+        <translation>Amaga</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="279"/>
         <source>Run again</source>
-        <translation type="unfinished"></translation>
+        <translation>Torna a executar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="284"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>Instal·la</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="285"/>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>Executa</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="287"/>
         <source>Try again</source>
-        <translation type="unfinished"></translation>
+        <translation>Torna-ho a provar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="289"/>
         <source>Yes</source>
-        <translation type="unfinished"></translation>
+        <translation>Sí</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="325"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Cancel·la</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="327"/>
         <source>Later</source>
-        <translation type="unfinished"></translation>
+        <translation>Més tard</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="329"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>Tanca</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="331"/>
         <source>No</source>
-        <translation type="unfinished"></translation>
+        <translation>No</translation>
     </message>
 </context>
 <context>
@@ -3540,12 +3540,12 @@
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="28"/>
         <source>Video Encoder Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Opcions del codificador de vídeo</translation>
     </message>
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="216"/>
         <source>Show advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra les opcions avançades</translation>
     </message>
 </context>
 <context>
@@ -3553,17 +3553,17 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="98"/>
         <source>There is no active video source, this effect needs a video source playing to receive audio.</source>
-        <translation type="unfinished"></translation>
+        <translation>No hi ha cap font de vídeo activa. Aquest efecte necessita que es reprodueixi una font de vídeo per rebre àudio.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="100"/>
         <source>There are no audio inputs, please add an audio input for this effect to work.</source>
-        <translation type="unfinished"></translation>
+        <translation>No hi ha cap entrada d'àudio. Afegiu-ne una perquè aquest efecte funcioni.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aquesta font de vídeo no està associada a cap entrada d'àudio. Associeu la &lt;a href=&quot;source&quot;&gt;font&lt;/a&gt; a una entrada d'àudio perquè aquest efecte funcioni.</translation>
     </message>
 </context>
 <context>
@@ -3581,12 +3581,12 @@
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="122"/>
         <source>Reset</source>
-        <translation type="unfinished">Reinicialitza</translation>
+        <translation>Restableix</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="127"/>
         <source>Reset %1 to default values</source>
-        <translation type="unfinished"></translation>
+        <translation>Restableix %1 als valors predeterminats</translation>
     </message>
 </context>
 <context>
@@ -3624,31 +3624,31 @@
         <location filename="../qml/VideoEffectsList.qml" line="284"/>
         <source>Rotate effects</source>
         <extracomment>Change the applied effect periodically, one at a time.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Gira els efectes</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="306"/>
         <source>Interval (seconds)</source>
         <extracomment>Time between each effect change.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Interval (segons)</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="332"/>
         <source>Mode</source>
         <extracomment>How the next effect is chosen.</extracomment>
-        <translation type="unfinished">Mode</translation>
+        <translation>Mode</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="339"/>
         <source>Random</source>
         <extracomment>The next effect is chosen at random.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Aleatori</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="341"/>
         <source>Sequential</source>
         <extracomment>The effects are applied one after another, in order.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Seqüencial</translation>
     </message>
 </context>
 <context>
@@ -3656,12 +3656,12 @@
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="30"/>
         <source>Select the camera to add</source>
-        <translation type="unfinished"></translation>
+        <translation>Selecciona la càmera que vols afegir</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="55"/>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Càmera</translation>
     </message>
 </context>
 <context>
@@ -3669,81 +3669,81 @@
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="97"/>
         <source>Rename text source</source>
-        <translation type="unfinished"></translation>
+        <translation>Canvia el nom de la font de text</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="103"/>
         <source>Leave empty to use the color</source>
-        <translation type="unfinished"></translation>
+        <translation>Deixa-ho buit per utilitzar el color</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="104"/>
         <source>Rename color source</source>
-        <translation type="unfinished"></translation>
+        <translation>Canvia el nom de la font de color</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="108"/>
         <source>Edit media file source</source>
-        <translation type="unfinished"></translation>
+        <translation>Edita la font de fitxer multimèdia</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="112"/>
         <source>Edit media URL source</source>
-        <translation type="unfinished"></translation>
+        <translation>Edita la font d'URL multimèdia</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="116"/>
         <source>Add media file source</source>
-        <translation type="unfinished"></translation>
+        <translation>Afegeix una font de fitxer multimèdia</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="117"/>
         <source>Add media URL source</source>
-        <translation type="unfinished"></translation>
+        <translation>Afegeix una font d'URL multimèdia</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="151"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="198"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="243"/>
         <source>Description</source>
-        <translation type="unfinished"></translation>
+        <translation>Descripció</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="157"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="204"/>
         <source>Source title</source>
-        <translation type="unfinished"></translation>
+        <translation>Títol de la font</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="167"/>
         <source>Path</source>
-        <translation type="unfinished"></translation>
+        <translation>Camí</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="177"/>
         <source>File path</source>
-        <translation type="unfinished"></translation>
+        <translation>Camí del fitxer</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="178"/>
         <source>Search file to use as source</source>
-        <translation type="unfinished"></translation>
+        <translation>Cerca el fitxer que vols utilitzar com a font</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="214"/>
         <source>URL</source>
-        <translation type="unfinished"></translation>
+        <translation>URL</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="96"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="249"/>
         <source>Leave empty to use the text</source>
-        <translation type="unfinished"></translation>
+        <translation>Deixa-ho buit per utilitzar el text</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="309"/>
         <source>Choose the file to add as source</source>
-        <translation type="unfinished"></translation>
+        <translation>Tria el fitxer que vols afegir com a font</translation>
     </message>
 </context>
 <context>
@@ -3777,17 +3777,17 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="69"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Cap</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="82"/>
         <source>%1 (not available)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (no disponible)</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="136"/>
         <source>Rename</source>
-        <translation type="unfinished"></translation>
+        <translation>Canvia el nom</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="137"/>
@@ -3802,27 +3802,27 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="166"/>
         <source>Manage source effects</source>
-        <translation type="unfinished"></translation>
+        <translation>Gestiona els efectes de la font</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="178"/>
         <source>Opacity</source>
-        <translation type="unfinished">Opacitat</translation>
+        <translation>Opacitat</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="196"/>
         <source>Source opacity</source>
-        <translation type="unfinished"></translation>
+        <translation>Opacitat de la font</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="207"/>
         <source>Aspect ratio mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Mode de relació d'aspecte</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="209"/>
         <source>Ignore</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignora</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="210"/>
