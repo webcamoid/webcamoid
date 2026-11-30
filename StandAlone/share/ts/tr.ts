@@ -869,22 +869,22 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="54"/>
         <source>Android will ask you to confirm the installation, and Webcamoid will close when it starts. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation >Android yüklemeyi onaylamanızı isteyecek ve yükleme başladığında Webcamoid kapanacak. Yayın yapıyor, kayıt alıyor veya önemli bir işlem yürütüyorsanız önce tamamlayın.&lt;br /&gt;&lt;br /&gt;Yeni sürümü şimdi yüklemek istiyor musunuz?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="56"/>
         <source>Webcamoid will close and the installer will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation >Webcamoid kapanacak ve yükleyici başlayacak. Yayın yapıyor, kayıt alıyor veya önemli bir işlem yürütüyorsanız önce tamamlayın.&lt;br /&gt;&lt;br /&gt;Yeni sürümü şimdi yüklemek istiyor musunuz?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="58"/>
         <source>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</source>
-        <translation type="unfinished"></translation>
+        <translation >Mac'inizde yeni sürümü derleyip yüklemek için bir Terminal penceresi açılacak. Bu işlem uzun sürebilir ve yönetici parolanızı isteyebilir. Bu sırada Webcamoid'i kullanmaya devam edebilirsiniz; derleme tamamlandığında yükleyici, kurulumu bitirmek için programı kapatmanızı isteyecek.&lt;br /&gt;&lt;br /&gt;Şimdi başlatmak istiyor musunuz?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="60"/>
         <source>Webcamoid will close and the new version will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to run the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation >Webcamoid kapanacak ve yeni sürüm başlayacak. Yayın yapıyor, kayıt alıyor veya önemli bir işlem yürütüyorsanız önce tamamlayın.&lt;br /&gt;&lt;br /&gt;Yeni sürümü şimdi çalıştırmak istiyor musunuz?</translation>
     </message>
 </context>
 <context>
@@ -3492,7 +3492,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="329"/>
         <source>Close</source>
-        <translation type="unfinished">Kapat</translation>
+        <translation >Kapat</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="331"/>
@@ -3869,7 +3869,7 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="113"/>
         <source>Color</source>
-        <translation type="unfinished">Renk</translation>
+        <translation >Renk</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="115"/>
