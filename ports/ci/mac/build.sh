@@ -18,7 +18,7 @@ fi
 
 brew update || true
 brew upgrade || true
-brew install makeself
+brew install makeself xz
 
 # Distribute a static version of DeployTools with Webcamoid source code
 
