@@ -39,6 +39,8 @@ set(LANGUAGES
     el
     en
     es
+    es_AR
+    es_MX
     et
     eu
     fa
