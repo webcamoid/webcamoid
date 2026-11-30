@@ -1184,7 +1184,7 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="107"/>
         <source>Cannot write %1: %2</source>
-        <translation>No podés escribir %1: %2</translation>
+        <translation>No se puede escribir %1: %2</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="137"/>
@@ -2655,12 +2655,12 @@
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="184"/>
         <source>Cannot create %1</source>
-        <translation>No podés crear %1</translation>
+        <translation>No se puede crear %1</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="200"/>
         <source>Cannot make %1 executable</source>
-        <translation>No podés hacer que %1 sea ejecutable</translation>
+        <translation>No se puede hacer que %1 sea ejecutable</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="213"/>
@@ -2668,17 +2668,17 @@
         <location filename="../../src/dailybuildinstaller.cpp" line="276"/>
         <location filename="../../src/dailybuildinstaller.cpp" line="293"/>
         <source>Cannot start the installer %1</source>
-        <translation>No podés iniciar el instalador %1</translation>
+        <translation>No se puede iniciar el instalador %1</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="236"/>
         <source>Cannot share %1 with the installer</source>
-        <translation>No podés compartir %1 con el instalador</translation>
+        <translation>No se puede compartir %1 con el instalador</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="303"/>
         <source>Cannot find %1</source>
-        <translation>No podés encontrar %1</translation>
+        <translation>No se puede encontrar %1</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="169"/>
@@ -2693,7 +2693,7 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="235"/>
         <source>Cannot write the downloaded file: %1</source>
-        <translation>No podés escribir el archivo descargado: %1</translation>
+        <translation>No se puede escribir el archivo descargado: %1</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="242"/>
@@ -2728,7 +2728,7 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="323"/>
         <source>Cannot save the file as %1</source>
-        <translation>No podés guardar el archivo como %1</translation>
+        <translation>No se puede guardar el archivo como %1</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="333"/>
@@ -3989,12 +3989,12 @@
     <message>
         <location filename="../qml/VideoOutputAddEdit.qml" line="172"/>
         <source>Can&apos;t edit the virtual camera</source>
-        <translation>No podés editar la cámara virtual</translation>
+        <translation>No se puede editar la cámara virtual</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputAddEdit.qml" line="173"/>
         <source>Can&apos;t add the virtual camera</source>
-        <translation>No podés añadir la cámara virtual</translation>
+        <translation>No se puede añadir la cámara virtual</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputAddEdit.qml" line="115"/>
@@ -4038,7 +4038,7 @@
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="97"/>
         <source>Can&apos;t set virtual camera picture</source>
-        <translation>No podés establecer la imagen de la cámara virtual</translation>
+        <translation>No se puede establecer la imagen de la cámara virtual</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="101"/>
@@ -4180,7 +4180,7 @@
     <message>
         <location filename="../qml/VirtualCameraOptions.qml" line="90"/>
         <source>Can&apos;t Edit The Virtual Camera</source>
-        <translation>No podés editar la cámara virtual</translation>
+        <translation>No se puede editar la cámara virtual</translation>
     </message>
     <message>
         <location filename="../qml/VirtualCameraOptions.qml" line="97"/>
@@ -4200,7 +4200,7 @@
     <message>
         <location filename="../qml/VirtualCameraOptions.qml" line="120"/>
         <source>Can&apos;t Remove The Virtual Camera</source>
-        <translation>No podés eliminar la cámara virtual</translation>
+        <translation>No se puede eliminar la cámara virtual</translation>
     </message>
 </context>
 <context>
@@ -6321,7 +6321,7 @@
     <message>
         <location filename="../qml/main.qml" line="427"/>
         <source>You must add at least one streaming platform to the video outputs</source>
-        <translation>Tenés que añadir al menos una plataforma de transmisión a las salidas de video</translation>
+        <translation>Debe añadir al menos una plataforma de transmisión a las salidas de video</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="429"/>
