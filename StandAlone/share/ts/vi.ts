@@ -1901,529 +1901,529 @@
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/src/kaleidoscope.cpp" line="25"/>
         <source>Kaleidoscope</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Kaleidoscope)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Kính vạn hoa</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/src/lensdistortion.cpp" line="25"/>
         <source>Lens Distortion</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/LensDistortion)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Biến dạng ống kính</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Life/src/life.cpp" line="25"/>
         <source>Life Game</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Life)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Trò chơi sự sống</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LocalStreaming/ffmpeg/src/localstreamingffmpeg.cpp" line="25"/>
         <source>Local video streaming using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (LocalStreaming/Framework/FFmpegLocal)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Phát trực tuyến video cục bộ bằng FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Matrix/src/matrix.cpp" line="25"/>
         <source>Matrix</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Matrix)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Ma trận</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/MatrixTransform/src/matrixtransform.cpp" line="25"/>
         <source>Matrix Transform</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/MatrixTransform)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Biến đổi ma trận</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Nervous/src/nervous.cpp" line="25"/>
         <source>Nervous</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Nervous)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Bồn chồn</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/OilPaint/src/oilpaint.cpp" line="25"/>
         <source>Oil Paint</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/OilPaint)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tranh sơn dầu</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Otsu/src/otsu.cpp" line="25"/>
         <source>Otsu threshold</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Otsu)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Ngưỡng Otsu</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Photocopy/src/photocopy.cpp" line="25"/>
         <source>PhotoCopy</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/PhotoCopy)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Photocopy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Quark/src/quark.cpp" line="25"/>
         <source>Quark</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Quark)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Quark</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/src/radar.cpp" line="25"/>
         <source>Radar</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Radar)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Ra-đa</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radiactive/src/radiactive.cpp" line="27"/>
         <source>Radiactivity</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Radiactive)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Phóng xạ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Ripple/src/ripple.cpp" line="27"/>
         <source>Water</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Ripple)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Nước</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Saturated/src/saturated.cpp" line="25"/>
         <source>Saturated Colors</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Saturated)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Màu bão hòa</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ScanLines/src/scanlines.cpp" line="25"/>
         <source>Scan Lines</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ScanLines)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Đường quét</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/src/shagadelic.cpp" line="25"/>
         <source>Psychedelic</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Shagadelic)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Ảo giác</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Streaming/ffmpeg/src/videostreamingffmpeg.cpp" line="25"/>
         <source>FFmpeg video streaming</source>
         <extracomment>Name of the plugin or video effect (VideoStreaming/Framework/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Phát trực tuyến video bằng FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Swirl/src/swirl.cpp" line="25"/>
         <source>Swirl</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Swirl)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Xoáy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/src/temple.cpp" line="25"/>
         <source>Temple</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Temple)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Temple</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/src/tetromino.cpp" line="25"/>
         <source>Tetromino</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Tetromino)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tetromino</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Warhol/src/warhol.cpp" line="25"/>
         <source>Warhol</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Warhol)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Warhol</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Warp/src/warp.cpp" line="25"/>
         <source>Warp</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Warp)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Uốn cong</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/src/wave.cpp" line="25"/>
         <source>Wave</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Wave)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Sóng</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AdjustHSL/src/adjusthsl.cpp" line="25"/>
         <source>Adjust HSL</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AdjustHSL)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Điều chỉnh HSL</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AspectRatio/src/aspectratio.cpp" line="25"/>
         <source>Aspect ratio</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AspectRatio)</extracomment>
-        <translation type="unfinished">Tỷ lệ khung hình</translation>
+        <translation>Tỷ lệ khung hình</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/alsa/src/plugin.cpp" line="25"/>
         <source>Capture audio using ALSA</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/ALSA)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Thu âm thanh bằng ALSA</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/androidaudio/src/plugin.cpp" line="25"/>
         <source>Play and capture audio using Android JNI Audio API</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/AndroidJNI)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Phát và thu âm thanh bằng Android JNI Audio API</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/audiodevice.cpp" line="25"/>
         <source>Capture audio from system devices</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Thu âm thanh từ thiết bị hệ thống</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/ndkaudio/src/plugin.cpp" line="25"/>
         <source>Play and capture audio using Android NDK Audio API</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/NDKAudio)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Phát và thu âm thanh bằng Android NDK Audio API</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/pipewire/src/plugin.cpp" line="27"/>
         <source>Capture audio using PipeWire</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PipeWire)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Thu âm thanh bằng PipeWire</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/portaudio/src/plugin.cpp" line="25"/>
         <source>Capture audio using PortAudio</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PortAudio)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Thu âm thanh bằng PortAudio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/pulseaudio/src/plugin.cpp" line="25"/>
         <source>Capture audio using PulseAudio</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PulseAudio)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Thu âm thanh bằng PulseAudio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/wasapi/src/plugin.cpp" line="25"/>
         <source>Capture audio using WASAPI</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/WASAPI)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Thu âm thanh bằng WASAPI</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Blur/src/blur.cpp" line="25"/>
         <source>Blur</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Blur)</extracomment>
-        <translation type="unfinished">Làm mờ</translation>
+        <translation>Làm mờ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ChangeHSL/src/changehsl.cpp" line="25"/>
         <source>HSL Transform</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ChangeHSL)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Biến đổi HSL</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Audio/Encoders/ffmpeg/src/audioencoderffmpeg.cpp" line="25"/>
         <source>FFmpeg audio encoders</source>
         <extracomment>Name of the plugin or video effect (AudioEncoder/Framework/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Bộ mã hóa âm thanh FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Format/Muxers/ffmpeg/src/videomuxerffmpeg.cpp" line="25"/>
         <source>FFmpeg video muxer</source>
         <extracomment>Name of the plugin or video effect (VideoMuxer/Framework/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Bộ ghép kênh video FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Video/Encoders/ffmpeg/src/videoencoderffmpeg.cpp" line="25"/>
         <source>FFmpeg video encoders</source>
         <extracomment>Name of the plugin or video effect (VideoEncoder/Framework/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Bộ mã hóa video FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/src/colorsrc.cpp" line="25"/>
         <source>Use a solid color as a source</source>
         <extracomment>Name of the plugin or video effect (VideoSource/ColorSrc)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Dùng màu đơn sắc làm nguồn</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Contrast/src/contrast.cpp" line="25"/>
         <source>Contrast</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Contrast)</extracomment>
-        <translation type="unfinished">Độ tương phản</translation>
+        <translation>Độ tương phản</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Crop/src/crop.cpp" line="25"/>
         <source>Crop</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Crop)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Cắt</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/desktopcapture.cpp" line="25"/>
         <source>Capture video frames from the screen</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Chụp khung hình video từ màn hình</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/ffmpeg/src/plugin.cpp" line="27"/>
         <source>Capture screen using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Chụp màn hình bằng FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/pipewire/src/plugin.cpp" line="28"/>
         <source>Capture screen using PipeWire framework</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/PipeWire)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Chụp màn hình bằng framework PipeWire</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/qtscreen/src/plugin.cpp" line="25"/>
         <source>Capture screen using Qt framework</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/QtScreen)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Chụp màn hình bằng framework Qt</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/wlroots/src/plugin.cpp" line="29"/>
         <source>Capture screen on wlroots-based Wayland compositors using wlr-screencopy protocol</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/wlroots)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Chụp màn hình trên trình tổng hợp Wayland dựa trên wlroots bằng giao thức wlr-screencopy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/xlib/src/plugin.cpp" line="31"/>
         <source>Capture screen using Xlib</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/Xlib)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Chụp màn hình bằng Xlib</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Edge/src/edge.cpp" line="25"/>
         <source>Edge Detection</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Edge)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Phát hiện cạnh</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Emboss/src/emboss.cpp" line="25"/>
         <source>Emboss</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Emboss)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Dập nổi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/FillAudioGaps/src/fillaudiogaps.cpp" line="25"/>
         <source>Fill audio frames with the missing samples</source>
         <extracomment>Name of the plugin or video effect (AudioFilter/FillAudioGaps)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Điền các mẫu còn thiếu vào khung âm thanh</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Flip/src/flip.cpp" line="25"/>
         <source>Flip</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Flip)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Lật</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Gamma/src/gamma.cpp" line="25"/>
         <source>Gamma</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Gamma)</extracomment>
-        <translation type="unfinished">Gamma</translation>
+        <translation>Gamma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/GrayScale/src/grayscale.cpp" line="25"/>
         <source>Black &amp; White</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/GrayScale)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Đen trắng</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ImageSrc/src/imagesrc.cpp" line="25"/>
         <source>Use a static picture as a source</source>
         <extracomment>Name of the plugin or video effect (VideoSource/ImageSrc)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Dùng ảnh tĩnh làm nguồn</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Invert/src/invert.cpp" line="25"/>
         <source>Invert</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Invert)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Đảo ngược</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/MultiSrc/src/ffmpeg/src/plugin.cpp" line="25"/>
         <source>Capture video and audio from a file using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (MultimediaSource/MultiSrc/Impl/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Thu video và âm thanh từ tệp bằng FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/MultiSrc/src/multisrc.cpp" line="25"/>
         <source>Capture video and audio from a file</source>
         <extracomment>Name of the plugin or video effect (MultimediaSource/MultiSrc)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Thu video và âm thanh từ tệp</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Normalize/src/normalize.cpp" line="25"/>
         <source>Normalize</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Normalize)</extracomment>
-        <translation type="unfinished">Chuẩn hóa</translation>
+        <translation>Chuẩn hóa</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/PacketSync/src/packetsync.cpp" line="25"/>
         <source>Sort audio and video packets in time</source>
         <extracomment>Name of the plugin or video effect (Utils/PacketSync)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Sắp xếp các gói âm thanh và video theo thời gian</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Pixelate/src/pixelate.cpp" line="25"/>
         <source>Pixelate</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Pixelate)</extracomment>
-        <translation type="unfinished">Pixel hóa</translation>
+        <translation>Tạo hiệu ứng pixel</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="25"/>
         <source>AVX optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/AVX)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tối ưu AVX cho thư viện lõi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="27"/>
         <source>AVX2 optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/AVX2)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tối ưu AVX2 cho thư viện lõi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="29"/>
         <source>MMX optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/MMX)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tối ưu MMX cho thư viện lõi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="31"/>
         <source>NEON optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/NEON)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tối ưu NEON cho thư viện lõi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="33"/>
         <source>RISC-V Vector Extension optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/RVV)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tối ưu RISC-V Vector Extension cho thư viện lõi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="35"/>
         <source>SSE optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tối ưu SSE cho thư viện lõi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="37"/>
         <source>SSE2 optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE2)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tối ưu SSE2 cho thư viện lõi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="39"/>
         <source>SSE4.1 optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE4.1)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tối ưu SSE4.1 cho thư viện lõi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="41"/>
         <source>SVE optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SVE)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tối ưu SVE cho thư viện lõi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SwapRB/src/swaprb.cpp" line="25"/>
         <source>Swap red and blue</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/SwapRB)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Hoán đổi kênh đỏ và xanh dương</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Temperature/src/temperature.cpp" line="25"/>
         <source>Temperature</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Temperature)</extracomment>
-        <translation type="unfinished">Nhiệt độ màu</translation>
+        <translation>Nhiệt độ màu</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/src/textsrc.cpp" line="27"/>
         <source>Use styled text as a source</source>
         <extracomment>Name of the plugin or video effect (VideoSource/TextSrc)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Dùng văn bản có kiểu làm nguồn</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/androidcamera/src/plugin.cpp" line="25"/>
         <source>Capture video using Android JNI Camera API</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/AndroidJNI)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Thu video bằng Android JNI Camera API</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/dshow/src/plugin.cpp" line="25"/>
         <source>Capture video using DirectShow</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/DirectShow)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Thu video bằng DirectShow</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/mediafoundation/src/plugin.cpp" line="25"/>
         <source>Capture video using Microsoft Media Foundation</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/MicrosoftMediaFoundation)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Thu video bằng Microsoft Media Foundation</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/ndkcamera/src/plugin.cpp" line="25"/>
         <source>Capture video using Android NDK Camera API</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/AndroidNDK)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Thu video bằng Android NDK Camera API</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/pipewire/src/plugin.cpp" line="27"/>
         <source>Capture video using PipeWire</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/PipeWire)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Thu video bằng PipeWire</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/qtcamera/src/plugin.cpp" line="25"/>
         <source>Capture camera using Qt framework</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/QtCamera)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Thu hình ảnh camera bằng framework Qt</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/v4l2sys/src/plugin.cpp" line="25"/>
         <source>Capture video using V4L2</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/V4L2)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Thu video bằng V4L2</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/v4l2sys/src/plugin.cpp" line="27"/>
         <source>Capture video using V4L2 with wrapper library</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/libV4L2)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Thu video bằng V4L2 với thư viện bao bọc</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/convert/ffmpeg/src/plugin.cpp" line="25"/>
         <source>Convert video frames using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Convert/FFmpeg)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Chuyển đổi khung hình video bằng FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/videocapture.cpp" line="25"/>
         <source>Capture video from a camera</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Thu video từ camera</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Vignette/src/vignette.cpp" line="25"/>
         <source>Vignette</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Vignette)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Làm tối góc ảnh</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/akvcam/src/plugin.cpp" line="25"/>
         <source>Create a virtual camera using akvcam driver</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera/Impl/AkVCam)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tạo camera ảo bằng trình điều khiển akvcam</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/v4l2lb/src/plugin.cpp" line="25"/>
         <source>Create a virtual camera using v4l2loopback driver</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera/Impl/v4l2loopback)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tạo camera ảo bằng trình điều khiển v4l2loopback</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/virtualcamera.cpp" line="27"/>
         <source>Create a virtual camera to share with other programs</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>Tạo camera ảo để chia sẻ với các chương trình khác</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/src/zoom.cpp" line="25"/>
         <source>Zoom</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Zoom)</extracomment>
-        <translation type="unfinished">Thu phóng</translation>
+        <translation>Thu phóng</translation>
     </message>
 </context>
 <context>
@@ -2644,7 +2644,7 @@
     <message>
         <location filename="../../src/videolayer.cpp" line="1409"/>
         <source>Text</source>
-        <translation type="unfinished">Văn bản</translation>
+        <translation>Văn bản</translation>
     </message>
     <message>
         <location filename="../../src/recording.cpp" line="1200"/>
@@ -2654,12 +2654,12 @@
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="184"/>
         <source>Cannot create %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Không thể tạo %1</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="200"/>
         <source>Cannot make %1 executable</source>
-        <translation type="unfinished"></translation>
+        <translation>Không thể đặt quyền thực thi cho %1</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="213"/>
@@ -2667,112 +2667,112 @@
         <location filename="../../src/dailybuildinstaller.cpp" line="276"/>
         <location filename="../../src/dailybuildinstaller.cpp" line="293"/>
         <source>Cannot start the installer %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Không thể khởi chạy trình cài đặt %1</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="236"/>
         <source>Cannot share %1 with the installer</source>
-        <translation type="unfinished"></translation>
+        <translation>Không thể chia sẻ %1 với trình cài đặt</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="303"/>
         <source>Cannot find %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Không tìm thấy %1</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="169"/>
         <source>Invalid download address</source>
-        <translation type="unfinished"></translation>
+        <translation>Địa chỉ tải xuống không hợp lệ</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="176"/>
         <source>You are not signed in</source>
-        <translation type="unfinished"></translation>
+        <translation>Bạn chưa đăng nhập</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="235"/>
         <source>Cannot write the downloaded file: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Không thể ghi tệp đã tải xuống: %1</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="242"/>
         <source>The file is too large</source>
-        <translation type="unfinished"></translation>
+        <translation>Tệp quá lớn</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="268"/>
         <source>Invalid redirection</source>
-        <translation type="unfinished"></translation>
+        <translation>Chuyển hướng không hợp lệ</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="275"/>
         <source>Refusing an insecure redirection</source>
-        <translation type="unfinished"></translation>
+        <translation>Từ chối chuyển hướng không an toàn</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="288"/>
         <source>Your account has no access to this build</source>
-        <translation type="unfinished"></translation>
+        <translation>Tài khoản của bạn không có quyền truy cập bản dựng này</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="301"/>
         <source>The downloaded file has an unexpected size</source>
-        <translation type="unfinished"></translation>
+        <translation>Kích thước tệp đã tải xuống không như mong đợi</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="311"/>
         <source>The downloaded file is corrupt (checksum mismatch)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tệp đã tải xuống bị hỏng (checksum không khớp)</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="323"/>
         <source>Cannot save the file as %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Không thể lưu tệp dưới tên %1</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="333"/>
         <location filename="../../src/githubauth.cpp" line="389"/>
         <source>The code expired, please try again</source>
-        <translation type="unfinished"></translation>
+        <translation>Mã đã hết hạn, vui lòng thử lại</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="369"/>
         <location filename="../../src/githubauth.cpp" line="418"/>
         <location filename="../../src/githubdailybuilds.cpp" line="420"/>
         <source>Invalid response from GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Phản hồi từ GitHub không hợp lệ</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="392"/>
         <source>Authorization was denied</source>
-        <translation type="unfinished"></translation>
+        <translation>Ủy quyền bị từ chối</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="427"/>
         <source>The daily build for this platform is not available right now</source>
-        <translation type="unfinished"></translation>
+        <translation>Bản dựng hằng ngày cho nền tảng này hiện không khả dụng</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="456"/>
         <location filename="../../src/githubdailybuilds.cpp" line="532"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation type="unfinished"></translation>
+        <translation>Phiên đăng nhập GitHub của bạn đã hết hạn, vui lòng đăng nhập lại</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="465"/>
         <source>GitHub rate limit reached, try again later</source>
-        <translation type="unfinished"></translation>
+        <translation>Đã đạt giới hạn yêu cầu GitHub, hãy thử lại sau</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="468"/>
         <location filename="../../src/githubdailybuilds.cpp" line="476"/>
         <source>Your account has no access to the daily builds</source>
-        <translation type="unfinished"></translation>
+        <translation>Tài khoản của bạn không có quyền truy cập các bản dựng hằng ngày</translation>
     </message>
     <message>
         <location filename="../../src/dailybuilds.cpp" line="416"/>
         <source>Allow Webcamoid to install apps in the Android settings that just opened, then try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Cho phép Webcamoid cài đặt ứng dụng trong phần cài đặt Android vừa mở, sau đó thử lại.</translation>
     </message>
 </context>
 <context>
@@ -3128,143 +3128,143 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="118"/>
         <source>%1 MB</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="123"/>
         <source>Built on %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Được xây dựng vào %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="127"/>
         <source>commit %1</source>
-        <translation type="unfinished"></translation>
+        <translation>commit %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="144"/>
         <source>Downloading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Đang tải xuống...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="148"/>
         <source>Update ready to install</source>
-        <translation type="unfinished"></translation>
+        <translation>Bản cập nhật đã sẵn sàng để cài đặt</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="149"/>
         <source>Download ready</source>
-        <translation type="unfinished">Tải xuống hoàn tất</translation>
+        <translation>Tệp tải xuống đã sẵn sàng</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="153"/>
         <source>A newer daily build was skipped</source>
-        <translation type="unfinished"></translation>
+        <translation>Đã bỏ qua một bản dựng hằng ngày mới hơn</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="154"/>
         <source>New daily build available</source>
-        <translation type="unfinished"></translation>
+        <translation>Có bản dựng hằng ngày mới</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="157"/>
         <source>You have the latest daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Bạn đang sử dụng bản dựng hằng ngày mới nhất</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="160"/>
         <source>You are using a build newer than the daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Bạn đang sử dụng bản dựng mới hơn bản dựng hằng ngày</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="162"/>
         <source>Latest daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>Bản dựng hằng ngày mới nhất</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="169"/>
         <source>Never</source>
-        <translation type="unfinished">Không bao giờ</translation>
+        <translation>Không bao giờ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="213"/>
         <source>Update channel</source>
-        <translation type="unfinished"></translation>
+        <translation>Kênh cập nhật</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="222"/>
         <source>Stable releases</source>
-        <translation type="unfinished"></translation>
+        <translation>Bản phát hành ổn định</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="230"/>
         <source>Recommended for most people. Available to everyone.</source>
-        <translation type="unfinished"></translation>
+        <translation>Được khuyến nghị cho hầu hết mọi người. Mọi người đều có thể sử dụng.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="247"/>
         <source>Daily builds</source>
-        <translation type="unfinished"></translation>
+        <translation>Bản dựng hằng ngày</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="280"/>
         <source>Sponsors</source>
-        <translation type="unfinished"></translation>
+        <translation>Nhà tài trợ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation type="unfinished"></translation>
+        <translation>Các bản dựng phát triển mới nhất, được cập nhật mỗi ngày. Bạn chưa tài trợ? &lt;a href=&quot;sponsor&quot;&gt;Trở thành nhà tài trợ&lt;/a&gt; để mở khóa.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
         <source>GitHub account</source>
-        <translation type="unfinished"></translation>
+        <translation>Tài khoản GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="313"/>
         <source>Sign in with the GitHub account you sponsor with to download the daily builds.</source>
-        <translation type="unfinished"></translation>
+        <translation>Đăng nhập bằng tài khoản GitHub mà bạn dùng để tài trợ để tải xuống các bản dựng hằng ngày.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="317"/>
         <source>Sign in with GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Đăng nhập bằng GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="331"/>
         <source>Contacting GitHub...</source>
-        <translation type="unfinished"></translation>
+        <translation>Đang kết nối với GitHub...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="332"/>
         <source>Open GitHub and enter this code to sign in:</source>
-        <translation type="unfinished"></translation>
+        <translation>Mở GitHub và nhập mã này để đăng nhập:</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="356"/>
         <source>Copy code</source>
-        <translation type="unfinished"></translation>
+        <translation>Sao chép mã</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="365"/>
         <source>Open GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Mở GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="384"/>
         <source>Waiting for authorization... the code expires in %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Đang chờ cấp quyền... mã sẽ hết hạn sau %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="390"/>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="504"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Hủy</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="404"/>
         <source>Signed in with GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>Đã đăng nhập bằng GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="405"/>
