@@ -869,22 +869,22 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="54"/>
         <source>Android will ask you to confirm the installation, and Webcamoid will close when it starts. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation >Android จะขอให้คุณยืนยันการติดตั้ง และ Webcamoid จะปิดเมื่อเริ่มติดตั้ง หากคุณกำลังสตรีม บันทึก หรือทำงานสำคัญ โปรดดำเนินการให้เสร็จก่อน&lt;br /&gt;&lt;br /&gt;ต้องการติดตั้งเวอร์ชันใหม่ตอนนี้หรือไม่?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="56"/>
         <source>Webcamoid will close and the installer will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation >Webcamoid จะปิดและโปรแกรมติดตั้งจะเริ่มทำงาน หากคุณกำลังสตรีม บันทึก หรือทำงานสำคัญ โปรดดำเนินการให้เสร็จก่อน&lt;br /&gt;&lt;br /&gt;ต้องการติดตั้งเวอร์ชันใหม่ตอนนี้หรือไม่?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="58"/>
         <source>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</source>
-        <translation type="unfinished"></translation>
+        <translation >หน้าต่าง Terminal จะเปิดขึ้นเพื่อคอมไพล์และติดตั้งเวอร์ชันใหม่บน Mac ของคุณ ซึ่งอาจใช้เวลานานและอาจขอรหัสผ่านผู้ดูแลระบบ ระหว่างนี้คุณยังใช้ Webcamoid ต่อไปได้ เมื่อคอมไพล์เสร็จ โปรแกรมติดตั้งจะขอให้คุณปิดโปรแกรมเพื่อให้การติดตั้งเสร็จสมบูรณ์&lt;br /&gt;&lt;br /&gt;ต้องการเริ่มตอนนี้หรือไม่?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="60"/>
         <source>Webcamoid will close and the new version will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to run the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation >Webcamoid จะปิดและเวอร์ชันใหม่จะเริ่มทำงาน หากคุณกำลังสตรีม บันทึก หรือทำงานสำคัญ โปรดดำเนินการให้เสร็จก่อน&lt;br /&gt;&lt;br /&gt;ต้องการเรียกใช้เวอร์ชันใหม่ตอนนี้หรือไม่?</translation>
     </message>
 </context>
 <context>
@@ -1098,7 +1098,7 @@
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="41"/>
         <source>It was not found any connected camera.&lt;br/&gt;Fallingback to the screen capture.</source>
-        <translation type="unfinished"></translation>
+        <translation >ไม่พบกล้องที่เชื่อมต่ออยู่&lt;br/&gt;กำลังเปลี่ยนไปใช้การจับภาพหน้าจอ</translation>
     </message>
 </context>
 <context>
@@ -3218,7 +3218,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
         <source>GitHub account</source>
-        <translation type="unfinished"></translation>
+        <translation >บัญชี GitHub</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="313"/>
@@ -3924,12 +3924,12 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="205"/>
         <source>Manage canvas effects</source>
-        <translation type="unfinished"></translation>
+        <translation >จัดการเอฟเฟกต์ผืนงาน</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="197"/>
         <source>Edit layout</source>
-        <translation type="unfinished"></translation>
+        <translation >แก้ไขเค้าโครง</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="401"/>
@@ -4238,22 +4238,22 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="54"/>
         <source>In Windows, you can use the network camera as any other system camera, for doing so, follow the next steps.</source>
-        <translation type="unfinished"></translation>
+        <translation >ใน Windows คุณสามารถใช้กล้องเครือข่ายได้เช่นเดียวกับกล้องของระบบทั่วไป โดยทำตามขั้นตอนต่อไปนี้</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="60"/>
         <source>&lt;b&gt;Windows 11&lt;/b&gt;: Go to Settings &gt; Bluetooth &amp; devices &gt; Cameras. It will start searching for the local network cameras, select Search for cameras, then select Webcamoid&apos;s network camera.</source>
-        <translation type="unfinished"></translation>
+        <translation >&lt;b&gt;Windows 11&lt;/b&gt;: ไปที่ Settings &gt; Bluetooth &amp; devices &gt; Cameras ระบบจะเริ่มค้นหากล้องในเครือข่ายภายใน เลือก Search for cameras จากนั้นเลือกกล้องเครือข่ายของ Webcamoid</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="66"/>
         <source>&lt;b&gt;Windows 10&lt;/b&gt;: Go to Settings &gt; Devices &gt; Bluetooth &amp; other devices. Select Add Bluetooth or other device. In the Add a device popup, select Everything else. Wait for discovery to complete, then select Webcamoid&apos;s network camera.</source>
-        <translation type="unfinished"></translation>
+        <translation >&lt;b&gt;Windows 10&lt;/b&gt;: ไปที่ Settings &gt; Devices &gt; Bluetooth &amp; other devices เลือก Add Bluetooth or other device ในหน้าต่าง Add a device ที่ปรากฏขึ้น ให้เลือก Everything else รอให้การค้นหาเสร็จสิ้น จากนั้นเลือกกล้องเครือข่ายของ Webcamoid</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation >ดูข้อมูลเพิ่มเติมได้จาก &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;เอกสารเกี่ยวกับกล้องเครือข่ายของ Microsoft&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -4998,18 +4998,18 @@
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="86"/>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="146"/>
         <source>Minimum level (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation >ระดับต่ำสุด (dB)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="105"/>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="167"/>
         <source>Fall time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation >เวลาลดระดับ (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="124"/>
         <source>Peak hold time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation >เวลาคงค่ายอดสูงสุด (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Crop/share/qml/main.qml" line="118"/>
@@ -5288,17 +5288,17 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="490"/>
         <source>Pixel grid height</source>
-        <translation type="unfinished"></translation>
+        <translation >ความสูงของตารางพิกเซล</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="533"/>
         <source>Adjust the size and position of the face marker area.</source>
-        <translation type="unfinished"></translation>
+        <translation >ปรับขนาดและตำแหน่งของพื้นที่เครื่องหมายใบหน้า</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="639"/>
         <source>Detection Loss</source>
-        <translation type="unfinished"></translation>
+        <translation >การสูญเสียการตรวจจับ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="644"/>
@@ -5308,7 +5308,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="652"/>
         <source>Hold time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation >เวลาคงค่า (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="255"/>
@@ -5685,43 +5685,43 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="80"/>
         <source>Rotation X</source>
-        <translation type="unfinished"></translation>
+        <translation >การหมุนแกน X</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="98"/>
         <source>Rotation Y</source>
-        <translation type="unfinished"></translation>
+        <translation >การหมุนแกน Y</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="116"/>
         <source>Rotation Z</source>
-        <translation type="unfinished"></translation>
+        <translation >การหมุนแกน Z</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="134"/>
         <source>Speed X</source>
-        <translation type="unfinished"></translation>
+        <translation >ความเร็วแกน X</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="152"/>
         <source>Speed Y</source>
-        <translation type="unfinished"></translation>
+        <translation >ความเร็วแกน Y</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="170"/>
         <source>Speed Z</source>
-        <translation type="unfinished"></translation>
+        <translation >ความเร็วแกน Z</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="188"/>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="148"/>
         <source>Keep aspect ratio</source>
-        <translation type="unfinished"></translation>
+        <translation >คงอัตราส่วนภาพ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="196"/>
         <source>Shading</source>
-        <translation type="unfinished"></translation>
+        <translation >การแรเงา</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/share/qml/main.qml" line="195"/>
@@ -6290,7 +6290,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/share/qml/main.qml" line="151"/>
         <source>Choose the backgroud color</source>
-        <translation type="unfinished"></translation>
+        <translation >เลือกสีพื้นหลัง</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="70"/>
@@ -6453,7 +6453,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="34"/>
         <source>Segments</source>
-        <translation type="unfinished"></translation>
+        <translation >ส่วนแบ่ง</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="70"/>
@@ -6463,7 +6463,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="88"/>
         <source>Rotation speed</source>
-        <translation type="unfinished"></translation>
+        <translation >ความเร็วในการหมุน</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="106"/>
@@ -6480,7 +6480,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="142"/>
         <source>Mirror</source>
-        <translation type="unfinished"></translation>
+        <translation >กระจกเงา</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Swirl/share/qml/main.qml" line="66"/>
@@ -6490,7 +6490,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Nervous/share/qml/main.qml" line="42"/>
         <source>Smooth</source>
-        <translation type="unfinished"></translation>
+        <translation >ทำให้เรียบ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/share/qml/main.qml" line="45"/>
@@ -6856,12 +6856,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="96"/>
         <source>Loop: while Freeze is off, the last seconds of video are kept in memory. When Freeze is on, they are played back and forth.</source>
-        <translation type="unfinished"></translation>
+        <translation >วนซ้ำ: เมื่อปิด Freeze วิดีโอช่วงสองสามวินาทีสุดท้ายจะถูกเก็บไว้ในหน่วยความจำ เมื่อเปิด Freeze วิดีโอส่วนนั้นจะเล่นย้อนกลับไปมา</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="97"/>
         <source>Still: when Freeze is on, the current frame is kept on the output.</source>
-        <translation type="unfinished"></translation>
+        <translation >ภาพนิ่ง: เมื่อเปิด Freeze เฟรมปัจจุบันจะถูกคงไว้ที่เอาต์พุต</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="106"/>
@@ -6881,7 +6881,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="167"/>
         <source>The loop is stored at this height or lower and scaled up when played. Estimated memory: %1 MiB (30 FPS, 16:9).</source>
-        <translation type="unfinished"></translation>
+        <translation >ลำดับภาพวนซ้ำจะถูกจัดเก็บที่ความสูงนี้หรือต่ำกว่า และขยายขนาดเมื่อเล่น หน่วยความจำที่คาดว่าจะใช้: %1 MiB (30 FPS, 16:9)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="30"/>
@@ -7081,7 +7081,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="156"/>
         <source>Stretch to the frame</source>
-        <translation type="unfinished"></translation>
+        <translation >ยืดให้เต็มเฟรม</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="37"/>
