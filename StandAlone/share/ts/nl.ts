@@ -2418,7 +2418,7 @@
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/virtualcamera.cpp" line="27"/>
         <source>Create a virtual camera to share with other programs</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera)</extracomment>
-        <translation>Een virtuele camera maken om met andere programma's te delen</translation>
+        <translation>Een virtuele camera maken om met andere programma&apos;s te delen</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/src/zoom.cpp" line="25"/>
@@ -4244,7 +4244,7 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="60"/>
         <source>&lt;b&gt;Windows 11&lt;/b&gt;: Go to Settings &gt; Bluetooth &amp; devices &gt; Cameras. It will start searching for the local network cameras, select Search for cameras, then select Webcamoid&apos;s network camera.</source>
-        <translation>&lt;b&gt;Windows 11&lt;/b&gt;: Ga naar Settings &gt; Bluetooth &amp; devices &gt; Cameras. Het systeem zoekt naar lokale netwerkcamera's. Selecteer Search for cameras en kies vervolgens de netwerkcamera van Webcamoid.</translation>
+        <translation>&lt;b&gt;Windows 11&lt;/b&gt;: Ga naar Settings &gt; Bluetooth &amp; devices &gt; Cameras. Het systeem zoekt naar lokale netwerkcamera&apos;s. Selecteer Search for cameras en kies vervolgens de netwerkcamera van Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="66"/>
@@ -4254,7 +4254,7 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation>Lees voor meer informatie de &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;documentatie van Microsoft over netwerkcamera's&lt;/a&gt;</translation>
+        <translation>Lees voor meer informatie de &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;documentatie van Microsoft over netwerkcamera&apos;s&lt;/a&gt;</translation>
     </message>
 </context>
 <context>

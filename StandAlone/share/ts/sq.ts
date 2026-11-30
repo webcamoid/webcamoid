@@ -869,7 +869,7 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="54"/>
         <source>Android will ask you to confirm the installation, and Webcamoid will close when it starts. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation>Android do t'ju kërkojë të konfirmoni instalimin dhe Webcamoid do të mbyllet kur ai të fillojë. Nëse po transmetoni, regjistroni ose bëni diçka të rëndësishme, përfundojeni më parë.&lt;br /&gt;&lt;br /&gt;Dëshironi ta instaloni versionin e ri tani?</translation>
+        <translation>Android do t&apos;ju kërkojë të konfirmoni instalimin dhe Webcamoid do të mbyllet kur ai të fillojë. Nëse po transmetoni, regjistroni ose bëni diçka të rëndësishme, përfundojeni më parë.&lt;br /&gt;&lt;br /&gt;Dëshironi ta instaloni versionin e ri tani?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="56"/>
@@ -879,7 +879,7 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="58"/>
         <source>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</source>
-        <translation>Do të hapet një dritare Terminali për të përpiluar dhe instaluar versionin e ri në Mac-un tuaj. Kjo mund të zgjasë shumë dhe mund t'ju kërkohet fjalëkalimi i administratorit. Ndërkohë mund të vazhdoni të përdorni Webcamoid; kur përpilimi të përfundojë, instaluesi do t'ju kërkojë ta mbyllni për të përfunduar instalimin.&lt;br /&gt;&lt;br /&gt;Dëshironi të filloni tani?</translation>
+        <translation>Do të hapet një dritare Terminali për të përpiluar dhe instaluar versionin e ri në Mac-un tuaj. Kjo mund të zgjasë shumë dhe mund t&apos;ju kërkohet fjalëkalimi i administratorit. Ndërkohë mund të vazhdoni të përdorni Webcamoid; kur përpilimi të përfundojë, instaluesi do t&apos;ju kërkojë ta mbyllni për të përfunduar instalimin.&lt;br /&gt;&lt;br /&gt;Dëshironi të filloni tani?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="60"/>
@@ -3214,7 +3214,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation>Versionet më të fundit të zhvillimit, të përditësuara çdo ditë. Nuk jeni ende sponsor? Bëhuni &lt;a href=&quot;sponsor&quot;&gt;sponsor&lt;/a&gt; për t'i zhbllokuar.</translation>
+        <translation>Versionet më të fundit të zhvillimit, të përditësuara çdo ditë. Nuk jeni ende sponsor? Bëhuni &lt;a href=&quot;sponsor&quot;&gt;sponsor&lt;/a&gt; për t&apos;i zhbllokuar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
@@ -3239,7 +3239,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="332"/>
         <source>Open GitHub and enter this code to sign in:</source>
-        <translation>Hapni GitHub dhe vendosni këtë kod për t'u identifikuar:</translation>
+        <translation>Hapni GitHub dhe vendosni këtë kod për t&apos;u identifikuar:</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="356"/>
@@ -3280,7 +3280,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="419"/>
         <source>This system has no secure storage for credentials, so your session will not be saved. You will have to sign in again the next time you check for updates after restarting Webcamoid.</source>
-        <translation>Ky sistem nuk ka hapësirë të sigurt për ruajtjen e kredencialeve, prandaj sesioni juaj nuk do të ruhet. Do t'ju duhet të identifikoheni përsëri herën tjetër që kontrolloni për përditësime pas rinisjes së Webcamoid.</translation>
+        <translation>Ky sistem nuk ka hapësirë të sigurt për ruajtjen e kredencialeve, prandaj sesioni juaj nuk do të ruhet. Do t&apos;ju duhet të identifikoheni përsëri herën tjetër që kontrolloni për përditësime pas rinisjes së Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
@@ -3300,7 +3300,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="514"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation>Shkarkimi përfundoi dhe u verifikua. Android do t'ju kërkojë të konfirmoni instalimin.</translation>
+        <translation>Shkarkimi përfundoi dhe u verifikua. Android do t&apos;ju kërkojë të konfirmoni instalimin.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="516"/>
@@ -3320,7 +3320,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="528"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation>Instaluesi po ekzekutohet në Terminal. Kur përpilimi të përfundojë, do t'ju kërkojë të mbyllni Webcamoid për të përfunduar instalimin.</translation>
+        <translation>Instaluesi po ekzekutohet në Terminal. Kur përpilimi të përfundojë, do t&apos;ju kërkojë të mbyllni Webcamoid për të përfunduar instalimin.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="538"/>
@@ -3423,7 +3423,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="209"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation>Shkarkimi përfundoi dhe u verifikua. Android do t'ju kërkojë të konfirmoni instalimin.</translation>
+        <translation>Shkarkimi përfundoi dhe u verifikua. Android do t&apos;ju kërkojë të konfirmoni instalimin.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="211"/>
@@ -3443,7 +3443,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="224"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation>Instaluesi po ekzekutohet në Terminal. Kur përpilimi të përfundojë, do t'ju kërkojë të mbyllni Webcamoid për të përfunduar instalimin.</translation>
+        <translation>Instaluesi po ekzekutohet në Terminal. Kur përpilimi të përfundojë, do t&apos;ju kërkojë të mbyllni Webcamoid për të përfunduar instalimin.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="252"/>

@@ -3214,7 +3214,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation>Hər gün yenilənən ən son inkişaf yığımları. Hələ sponsor deyilsiniz? Onların kilidini açmaq üçün &lt;a href="sponsor"&gt;sponsor olun&lt;/a&gt;.</translation>
+        <translation>Hər gün yenilənən ən son inkişaf yığımları. Hələ sponsor deyilsiniz? Onların kilidini açmaq üçün &lt;a href=&quot;sponsor&quot;&gt;sponsor olun&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
@@ -3285,7 +3285,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation>Layihəyə sponsorluq etdiyinizə və şəxsi repozitoriyaya dəvəti qəbul etdiyinizə əmin olun. &lt;a href="sponsor"&gt;Sponsor olun&lt;/a&gt;</translation>
+        <translation>Layihəyə sponsorluq etdiyinizə və şəxsi repozitoriyaya dəvəti qəbul etdiyinizə əmin olun. &lt;a href=&quot;sponsor&quot;&gt;Sponsor olun&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>
@@ -3563,7 +3563,7 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation>Bu video mənbəyi audio girişi ilə əlaqələndirilməyib; effektin işləməsi üçün &lt;a href="source"&gt;mənbəni&lt;/a&gt; audio girişi ilə əlaqələndirin.</translation>
+        <translation>Bu video mənbəyi audio girişi ilə əlaqələndirilməyib; effektin işləməsi üçün &lt;a href=&quot;source&quot;&gt;mənbəni&lt;/a&gt; audio girişi ilə əlaqələndirin.</translation>
     </message>
 </context>
 <context>
@@ -4254,7 +4254,7 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation>Ətraflı məlumat üçün &lt;a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras"&gt;Microsoft-un şəbəkə kameraları sənədlərini&lt;/a&gt; oxuya bilərsiniz.</translation>
+        <translation>Ətraflı məlumat üçün &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft-un şəbəkə kameraları sənədlərini&lt;/a&gt; oxuya bilərsiniz.</translation>
     </message>
 </context>
 <context>

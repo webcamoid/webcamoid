@@ -3214,7 +3214,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation>প্রতিদিন আপডেট হওয়া সর্বশেষ ডেভেলপমেন্ট বিল্ড। এখনও স্পনসর নন? এগুলো আনলক করতে &lt;a href="sponsor"&gt;স্পনসর হন&lt;/a&gt;।</translation>
+        <translation>প্রতিদিন আপডেট হওয়া সর্বশেষ ডেভেলপমেন্ট বিল্ড। এখনও স্পনসর নন? এগুলো আনলক করতে &lt;a href=&quot;sponsor&quot;&gt;স্পনসর হন&lt;/a&gt;।</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
@@ -3285,7 +3285,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation>নিশ্চিত করুন যে আপনি প্রকল্পটি স্পনসর করছেন এবং ব্যক্তিগত রিপোজিটরির আমন্ত্রণ গ্রহণ করেছেন। &lt;a href="sponsor"&gt;স্পনসর হন&lt;/a&gt;</translation>
+        <translation>নিশ্চিত করুন যে আপনি প্রকল্পটি স্পনসর করছেন এবং ব্যক্তিগত রিপোজিটরির আমন্ত্রণ গ্রহণ করেছেন। &lt;a href=&quot;sponsor&quot;&gt;স্পনসর হন&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>
@@ -3563,7 +3563,7 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation>এই ভিডিও উৎসটি কোনো অডিও ইনপুটের সঙ্গে যুক্ত নয়; ইফেক্টটি কাজ করাতে &lt;a href="source"&gt;উৎসটিকে&lt;/a&gt; একটি অডিও ইনপুটের সঙ্গে যুক্ত করুন।</translation>
+        <translation>এই ভিডিও উৎসটি কোনো অডিও ইনপুটের সঙ্গে যুক্ত নয়; ইফেক্টটি কাজ করাতে &lt;a href=&quot;source&quot;&gt;উৎসটিকে&lt;/a&gt; একটি অডিও ইনপুটের সঙ্গে যুক্ত করুন।</translation>
     </message>
 </context>
 <context>
@@ -4254,7 +4254,7 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation>আরও তথ্যের জন্য &lt;a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras"&gt;নেটওয়ার্ক ক্যামেরা সম্পর্কিত Microsoft-এর নথি&lt;/a&gt; পড়তে পারেন।</translation>
+        <translation>আরও তথ্যের জন্য &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;নেটওয়ার্ক ক্যামেরা সম্পর্কিত Microsoft-এর নথি&lt;/a&gt; পড়তে পারেন।</translation>
     </message>
 </context>
 <context>

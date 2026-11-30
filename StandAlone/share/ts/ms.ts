@@ -4253,7 +4253,7 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation>Untuk maklumat lanjut, baca &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;dokumentasi kamera rangkaian Microsoft&lt;/a></translation>
+        <translation>Untuk maklumat lanjut, baca &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;dokumentasi kamera rangkaian Microsoft&lt;/a&gt;</translation>
     </message>
 </context>
 <context>

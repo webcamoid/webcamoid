@@ -869,7 +869,7 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="54"/>
         <source>Android will ask you to confirm the installation, and Webcamoid will close when it starts. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation>Android chiederà di confermare l'installazione e Webcamoid verrà chiuso all'avvio. Se stai trasmettendo in streaming, registrando o facendo qualcosa di importante, termina prima. &lt;br /&gt;&lt;br /&gt;Vuoi installare subito la nuova versione?</translation>
+        <translation>Android chiederà di confermare l&apos;installazione e Webcamoid verrà chiuso all&apos;avvio. Se stai trasmettendo in streaming, registrando o facendo qualcosa di importante, termina prima. &lt;br /&gt;&lt;br /&gt;Vuoi installare subito la nuova versione?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="56"/>
@@ -879,7 +879,7 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="58"/>
         <source>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</source>
-        <translation>Si aprirà una finestra del Terminale per compilare e installare la nuova versione sul Mac. L'operazione può richiedere molto tempo e potrebbe essere richiesta la password di amministratore. Nel frattempo puoi continuare a usare Webcamoid: al termine della compilazione, il programma di installazione ti chiederà di chiuderlo per completare l'installazione. &lt;br /&gt;&lt;br /&gt;Vuoi iniziare ora?</translation>
+        <translation>Si aprirà una finestra del Terminale per compilare e installare la nuova versione sul Mac. L&apos;operazione può richiedere molto tempo e potrebbe essere richiesta la password di amministratore. Nel frattempo puoi continuare a usare Webcamoid: al termine della compilazione, il programma di installazione ti chiederà di chiuderlo per completare l&apos;installazione. &lt;br /&gt;&lt;br /&gt;Vuoi iniziare ora?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="60"/>
@@ -1044,13 +1044,13 @@
         <location filename="../qml/EncodingConfig.qml" line="221"/>
         <location filename="../qml/EncodingConfig.qml" line="394"/>
         <source>Configure the encoder</source>
-        <translation>Configura l'encoder</translation>
+        <translation>Configura l&apos;encoder</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="229"/>
         <location filename="../qml/EncodingConfig.qml" line="402"/>
         <source>Configure the %1 encoder</source>
-        <translation>Configura l'encoder %1</translation>
+        <translation>Configura l&apos;encoder %1</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="243"/>
@@ -1098,7 +1098,7 @@
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="41"/>
         <source>It was not found any connected camera.&lt;br/&gt;Fallingback to the screen capture.</source>
-        <translation>Nessuna fotocamera collegata trovata.&lt;br/&gt;Si passerà all'acquisizione dello schermo.</translation>
+        <translation>Nessuna fotocamera collegata trovata.&lt;br/&gt;Si passerà all&apos;acquisizione dello schermo.</translation>
     </message>
 </context>
 <context>
@@ -1215,7 +1215,7 @@
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="273"/>
         <source>You are not signed in</source>
-        <translation>Non hai effettuato l'accesso</translation>
+        <translation>Non hai effettuato l&apos;accesso</translation>
     </message>
 </context>
 <context>
@@ -1368,7 +1368,7 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="76"/>
         <source>Image shown while there is no video. If it is empty, random noise is shown. The audio is silence.</source>
-        <translation>Immagine mostrata quando non è presente alcun video. Se è vuota, viene mostrato rumore casuale. L'audio è silenzioso.</translation>
+        <translation>Immagine mostrata quando non è presente alcun video. Se è vuota, viene mostrato rumore casuale. L&apos;audio è silenzioso.</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="91"/>
@@ -1388,7 +1388,7 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="123"/>
         <source>Search an image to be used as placeholder</source>
-        <translation>Cerca un'immagine da usare come segnaposto</translation>
+        <translation>Cerca un&apos;immagine da usare come segnaposto</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="128"/>
@@ -1398,12 +1398,12 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="140"/>
         <source>Remove the placeholder image</source>
-        <translation>Rimuovi l'immagine segnaposto</translation>
+        <translation>Rimuovi l&apos;immagine segnaposto</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="150"/>
         <source>Select the placeholder image</source>
-        <translation>Seleziona l'immagine segnaposto</translation>
+        <translation>Seleziona l&apos;immagine segnaposto</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="152"/>
@@ -1484,7 +1484,7 @@
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="309"/>
         <source>Copy the URL to the clipboard</source>
-        <translation>Copia l'URL negli appunti</translation>
+        <translation>Copia l&apos;URL negli appunti</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="317"/>
@@ -2226,7 +2226,7 @@
         <location filename="../../../libAvKys/Plugins/ImageSrc/src/imagesrc.cpp" line="25"/>
         <source>Use a static picture as a source</source>
         <extracomment>Name of the plugin or video effect (VideoSource/ImageSrc)</extracomment>
-        <translation>Usa un'immagine statica come sorgente</translation>
+        <translation>Usa un&apos;immagine statica come sorgente</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Invert/src/invert.cpp" line="25"/>
@@ -2688,7 +2688,7 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="176"/>
         <source>You are not signed in</source>
-        <translation>Non hai effettuato l'accesso</translation>
+        <translation>Non hai effettuato l&apos;accesso</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="235"/>
@@ -3149,7 +3149,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="148"/>
         <source>Update ready to install</source>
-        <translation>Aggiornamento pronto per l'installazione</translation>
+        <translation>Aggiornamento pronto per l&apos;installazione</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="149"/>
@@ -3169,7 +3169,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="157"/>
         <source>You have the latest daily build</source>
-        <translation>Hai già l'ultima build giornaliera</translation>
+        <translation>Hai già l&apos;ultima build giornaliera</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="160"/>
@@ -3224,7 +3224,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="313"/>
         <source>Sign in with the GitHub account you sponsor with to download the daily builds.</source>
-        <translation>Accedi con l'account GitHub con cui sponsorizzi il progetto per scaricare le build giornaliere.</translation>
+        <translation>Accedi con l&apos;account GitHub con cui sponsorizzi il progetto per scaricare le build giornaliere.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="317"/>
@@ -3285,7 +3285,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation>Assicurati di sponsorizzare il progetto e di aver accettato l'invito al repository privato. &lt;a href=&quot;sponsor&quot;&gt;Diventa sponsor&lt;/a&gt;</translation>
+        <translation>Assicurati di sponsorizzare il progetto e di aver accettato l&apos;invito al repository privato. &lt;a href=&quot;sponsor&quot;&gt;Diventa sponsor&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>
@@ -3295,12 +3295,12 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="464"/>
         <source>Checking for the latest daily build...</source>
-        <translation>Ricerca dell'ultima build giornaliera...</translation>
+        <translation>Ricerca dell&apos;ultima build giornaliera...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="514"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation>Download completato e verificato. Android ti chiederà di confermare l'installazione.</translation>
+        <translation>Download completato e verificato. Android ti chiederà di confermare l&apos;installazione.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="516"/>
@@ -3320,7 +3320,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="528"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation>Il programma di installazione è in esecuzione nel Terminale. Al termine della compilazione ti chiederà di chiudere Webcamoid per completare l'installazione.</translation>
+        <translation>Il programma di installazione è in esecuzione nel Terminale. Al termine della compilazione ti chiederà di chiudere Webcamoid per completare l&apos;installazione.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="538"/>
@@ -3423,7 +3423,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="209"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation>Download completato e verificato. Android ti chiederà di confermare l'installazione.</translation>
+        <translation>Download completato e verificato. Android ti chiederà di confermare l&apos;installazione.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="211"/>
@@ -3443,7 +3443,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="224"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation>Il programma di installazione è in esecuzione nel Terminale. Al termine della compilazione ti chiederà di chiudere Webcamoid per completare l'installazione.</translation>
+        <translation>Il programma di installazione è in esecuzione nel Terminale. Al termine della compilazione ti chiederà di chiudere Webcamoid per completare l&apos;installazione.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="252"/>
@@ -3553,7 +3553,7 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="98"/>
         <source>There is no active video source, this effect needs a video source playing to receive audio.</source>
-        <translation>Non è presente alcuna sorgente video attiva; questo effetto richiede una sorgente video in riproduzione per ricevere l'audio.</translation>
+        <translation>Non è presente alcuna sorgente video attiva; questo effetto richiede una sorgente video in riproduzione per ricevere l&apos;audio.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="100"/>
@@ -3563,7 +3563,7 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation>Questa sorgente video non è associata a un ingresso audio; per far funzionare l'effetto, associa la &lt;a href=&quot;source&quot;&gt;sorgente&lt;/a&gt; a un ingresso audio.</translation>
+        <translation>Questa sorgente video non è associata a un ingresso audio; per far funzionare l&apos;effetto, associa la &lt;a href=&quot;source&quot;&gt;sorgente&lt;/a&gt; a un ingresso audio.</translation>
     </message>
 </context>
 <context>
@@ -5231,7 +5231,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="533"/>
         <source>Adjust the size and position of the face marker area.</source>
-        <translation>Regola le dimensioni e la posizione dell'area del marcatore del volto.</translation>
+        <translation>Regola le dimensioni e la posizione dell&apos;area del marcatore del volto.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="562"/>
@@ -5251,7 +5251,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="644"/>
         <source>Keep the marker in its last position for some time after the face is lost, to avoid showing the face when the detector misses it. Set to 0 to disable.</source>
-        <translation>Mantieni il marcatore nella sua ultima posizione per un po' di tempo dopo la scomparsa del volto, per evitare di mostrarlo quando il rilevatore non riesce a rilevarlo. Imposta 0 per disabilitare.</translation>
+        <translation>Mantieni il marcatore nella sua ultima posizione per un po&apos; di tempo dopo la scomparsa del volto, per evitare di mostrarlo quando il rilevatore non riesce a rilevarlo. Imposta 0 per disabilitare.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="652"/>
@@ -6727,27 +6727,27 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="385"/>
         <source>Background shadow color</source>
-        <translation>Colore dell'ombra dello sfondo</translation>
+        <translation>Colore dell&apos;ombra dello sfondo</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="387"/>
         <source>Choose the background shadow color</source>
-        <translation>Scegli il colore dell'ombra dello sfondo</translation>
+        <translation>Scegli il colore dell&apos;ombra dello sfondo</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="397"/>
         <source>Background shadow horizontal offset (pixels)</source>
-        <translation>Offset orizzontale dell'ombra dello sfondo (pixel)</translation>
+        <translation>Offset orizzontale dell&apos;ombra dello sfondo (pixel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="406"/>
         <source>Background shadow vertical offset (pixels)</source>
-        <translation>Offset verticale dell'ombra dello sfondo (pixel)</translation>
+        <translation>Offset verticale dell&apos;ombra dello sfondo (pixel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="415"/>
         <source>Background shadow blur (pixels)</source>
-        <translation>Sfocatura dell'ombra dello sfondo (pixel)</translation>
+        <translation>Sfocatura dell&apos;ombra dello sfondo (pixel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="427"/>
@@ -6812,7 +6812,7 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="523"/>
         <source>Choose the shadow color</source>
-        <translation>Scegli il colore dell'ombra</translation>
+        <translation>Scegli il colore dell&apos;ombra</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="533"/>
@@ -7022,7 +7022,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="134"/>
         <source>Explosion power</source>
-        <translation>Potenza dell'esplosione</translation>
+        <translation>Potenza dell&apos;esplosione</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="152"/>
@@ -7067,12 +7067,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="94"/>
         <source>Elephant speed</source>
-        <translation>Velocità dell'elefante</translation>
+        <translation>Velocità dell&apos;elefante</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="112"/>
         <source>Elephant size</source>
-        <translation>Dimensione dell'elefante</translation>
+        <translation>Dimensione dell&apos;elefante</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="130"/>
@@ -7092,7 +7092,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="44"/>
         <source>Waveform</source>
-        <translation>Forma d'onda</translation>
+        <translation>Forma d&apos;onda</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="48"/>

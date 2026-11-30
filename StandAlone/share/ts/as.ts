@@ -150,7 +150,7 @@
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="28"/>
         <source>Audio Encoder Options</source>
-        <translation>অডিঅ' এনক'ডাৰৰ বিকল্পসমূহ</translation>
+        <translation>অডিঅ&apos; এনক&apos;ডাৰৰ বিকল্পসমূহ</translation>
     </message>
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="205"/>
@@ -735,7 +735,7 @@
     <message>
         <location filename="../qml/CompositionConfig.qml" line="29"/>
         <source>Configure the canvas, the output resolution, and the frame rate.</source>
-        <translation>কেনভাছ, আউটপুটৰ ৰিজ'লিউচন আৰু ফ্ৰেমৰেট বিন্যাস কৰক।</translation>
+        <translation>কেনভাছ, আউটপুটৰ ৰিজ&apos;লিউচন আৰু ফ্ৰেমৰেট বিন্যাস কৰক।</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="130"/>
@@ -756,7 +756,7 @@
         <location filename="../qml/CompositionConfig.qml" line="158"/>
         <location filename="../qml/CompositionConfig.qml" line="177"/>
         <source>Canvas resolution</source>
-        <translation>কেনভাছৰ ৰিজ'লিউচন</translation>
+        <translation>কেনভাছৰ ৰিজ&apos;লিউচন</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="215"/>
@@ -772,7 +772,7 @@
         <location filename="../qml/CompositionConfig.qml" line="231"/>
         <location filename="../qml/CompositionConfig.qml" line="250"/>
         <source>Output resolution</source>
-        <translation>আউটপুটৰ ৰিজ'লিউচন</translation>
+        <translation>আউটপুটৰ ৰিজ&apos;লিউচন</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="219"/>
@@ -827,7 +827,7 @@
     <message>
         <location filename="../qml/CompositionConfig.qml" line="417"/>
         <source>Enable asynchronous read</source>
-        <translation>এছিংক্ৰ'নাছ ৰিড সক্ৰিয় কৰক</translation>
+        <translation>এছিংক্ৰ&apos;নাছ ৰিড সক্ৰিয় কৰক</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="433"/>
@@ -869,22 +869,22 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="54"/>
         <source>Android will ask you to confirm the installation, and Webcamoid will close when it starts. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation>Android-এ ইনষ্টলেচন নিশ্চিত কৰিবলৈ ক'ব, আৰু আৰম্ভ হ'লে Webcamoid বন্ধ হ'ব। যদি আপুনি ষ্ট্ৰীমিং, ৰেকৰ্ডিং বা আন কোনো গুৰুত্বপূৰ্ণ কাম কৰি আছে, প্ৰথমে সেয়া শেষ কৰক।&lt;br /&gt;&lt;br /&gt;এতিয়াই নতুন সংস্কৰণটো ইনষ্টল কৰিবনে?</translation>
+        <translation>Android-এ ইনষ্টলেচন নিশ্চিত কৰিবলৈ ক&apos;ব, আৰু আৰম্ভ হ&apos;লে Webcamoid বন্ধ হ&apos;ব। যদি আপুনি ষ্ট্ৰীমিং, ৰেকৰ্ডিং বা আন কোনো গুৰুত্বপূৰ্ণ কাম কৰি আছে, প্ৰথমে সেয়া শেষ কৰক।&lt;br /&gt;&lt;br /&gt;এতিয়াই নতুন সংস্কৰণটো ইনষ্টল কৰিবনে?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="56"/>
         <source>Webcamoid will close and the installer will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation>Webcamoid বন্ধ হ'ব আৰু ইনষ্টলাৰ আৰম্ভ হ'ব। যদি আপুনি ষ্ট্ৰীমিং, ৰেকৰ্ডিং বা আন কোনো গুৰুত্বপূৰ্ণ কাম কৰি আছে, প্ৰথমে সেয়া শেষ কৰক।&lt;br /&gt;&lt;br /&gt;এতিয়াই নতুন সংস্কৰণটো ইনষ্টল কৰিবনে?</translation>
+        <translation>Webcamoid বন্ধ হ&apos;ব আৰু ইনষ্টলাৰ আৰম্ভ হ&apos;ব। যদি আপুনি ষ্ট্ৰীমিং, ৰেকৰ্ডিং বা আন কোনো গুৰুত্বপূৰ্ণ কাম কৰি আছে, প্ৰথমে সেয়া শেষ কৰক।&lt;br /&gt;&lt;br /&gt;এতিয়াই নতুন সংস্কৰণটো ইনষ্টল কৰিবনে?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="58"/>
         <source>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</source>
-        <translation>আপোনাৰ Mac-ত নতুন সংস্কৰণটো কম্পাইল আৰু ইনষ্টল কৰিবলৈ এটা Terminal উইণ্ড' খোল খাব। ইয়াৰ বাবে বহু সময় লাগিব পাৰে আৰু প্ৰশাসকৰ পাছৱৰ্ড বিচাৰিব পাৰে। এই সময়ছোৱাত আপুনি Webcamoid ব্যৱহাৰ কৰি থাকিব পাৰিব: কম্পাইল শেষ হ'লে ইনষ্টলাৰে ইনষ্টলেচন সম্পূৰ্ণ কৰিবলৈ Webcamoid বন্ধ কৰিবলৈ ক'ব।&lt;br /&gt;&lt;br /&gt;এতিয়াই আৰম্ভ কৰিবনে?</translation>
+        <translation>আপোনাৰ Mac-ত নতুন সংস্কৰণটো কম্পাইল আৰু ইনষ্টল কৰিবলৈ এটা Terminal উইণ্ড&apos; খোল খাব। ইয়াৰ বাবে বহু সময় লাগিব পাৰে আৰু প্ৰশাসকৰ পাছৱৰ্ড বিচাৰিব পাৰে। এই সময়ছোৱাত আপুনি Webcamoid ব্যৱহাৰ কৰি থাকিব পাৰিব: কম্পাইল শেষ হ&apos;লে ইনষ্টলাৰে ইনষ্টলেচন সম্পূৰ্ণ কৰিবলৈ Webcamoid বন্ধ কৰিবলৈ ক&apos;ব।&lt;br /&gt;&lt;br /&gt;এতিয়াই আৰম্ভ কৰিবনে?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="60"/>
         <source>Webcamoid will close and the new version will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to run the new version now?</source>
-        <translation>Webcamoid বন্ধ হ'ব আৰু নতুন সংস্কৰণটো আৰম্ভ হ'ব। যদি আপুনি ষ্ট্ৰীমিং, ৰেকৰ্ডিং বা আন কোনো গুৰুত্বপূৰ্ণ কাম কৰি আছে, প্ৰথমে সেয়া শেষ কৰক।&lt;br /&gt;&lt;br /&gt;এতিয়াই নতুন সংস্কৰণটো চলাবনে?</translation>
+        <translation>Webcamoid বন্ধ হ&apos;ব আৰু নতুন সংস্কৰণটো আৰম্ভ হ&apos;ব। যদি আপুনি ষ্ট্ৰীমিং, ৰেকৰ্ডিং বা আন কোনো গুৰুত্বপূৰ্ণ কাম কৰি আছে, প্ৰথমে সেয়া শেষ কৰক।&lt;br /&gt;&lt;br /&gt;এতিয়াই নতুন সংস্কৰণটো চলাবনে?</translation>
     </message>
 </context>
 <context>
@@ -1003,12 +1003,12 @@
     <message>
         <location filename="../qml/EncodingConfig.qml" line="29"/>
         <source>Encoding</source>
-        <translation>এনক'ডিং</translation>
+        <translation>এনক&apos;ডিং</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="30"/>
         <source>Configure the video and audio encoding shared by recording and streaming.</source>
-        <translation>ৰেকৰ্ডিং আৰু ষ্ট্ৰীমিঙত ব্যৱহৃত ভিডিঅ' আৰু অডিঅ' এনক'ডিং বিন্যাস কৰক।</translation>
+        <translation>ৰেকৰ্ডিং আৰু ষ্ট্ৰীমিঙত ব্যৱহৃত ভিডিঅ&apos; আৰু অডিঅ&apos; এনক&apos;ডিং বিন্যাস কৰক।</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="49"/>
@@ -1018,12 +1018,12 @@
     <message>
         <location filename="../qml/EncodingConfig.qml" line="106"/>
         <source>Video</source>
-        <translation>ভিডিঅ'</translation>
+        <translation>ভিডিঅ&apos;</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="124"/>
         <source>Video bitrate (kbps)</source>
-        <translation>ভিডিঅ' বিটৰেট (kbps)</translation>
+        <translation>ভিডিঅ&apos; বিটৰেট (kbps)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="141"/>
@@ -1033,24 +1033,24 @@
     <message>
         <location filename="../qml/EncodingConfig.qml" line="159"/>
         <source>Advanced video options</source>
-        <translation>উন্নত ভিডিঅ' বিকল্পসমূহ</translation>
+        <translation>উন্নত ভিডিঅ&apos; বিকল্পসমূহ</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="171"/>
         <source>Video codec associations</source>
-        <translation>ভিডিঅ' ক'ডেকৰ সংযোগসমূহ</translation>
+        <translation>ভিডিঅ&apos; ক&apos;ডেকৰ সংযোগসমূহ</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="221"/>
         <location filename="../qml/EncodingConfig.qml" line="394"/>
         <source>Configure the encoder</source>
-        <translation>এনক'ডাৰ বিন্যাস কৰক</translation>
+        <translation>এনক&apos;ডাৰ বিন্যাস কৰক</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="229"/>
         <location filename="../qml/EncodingConfig.qml" line="402"/>
         <source>Configure the %1 encoder</source>
-        <translation>%1 এনক'ডাৰ বিন্যাস কৰক</translation>
+        <translation>%1 এনক&apos;ডাৰ বিন্যাস কৰক</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="243"/>
@@ -1065,27 +1065,27 @@
     <message>
         <location filename="../qml/EncodingConfig.qml" line="279"/>
         <source>Audio</source>
-        <translation>অডিঅ'</translation>
+        <translation>অডিঅ&apos;</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="297"/>
         <source>Audio bitrate (kbps)</source>
-        <translation>অডিঅ' বিটৰেট (kbps)</translation>
+        <translation>অডিঅ&apos; বিটৰেট (kbps)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="314"/>
         <source>Audio sampling rate (Hz)</source>
-        <translation>অডিঅ' ছেম্পলিং ৰেট (Hz)</translation>
+        <translation>অডিঅ&apos; ছেম্পলিং ৰেট (Hz)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="332"/>
         <source>Advanced audio options</source>
-        <translation>উন্নত অডিঅ' বিকল্পসমূহ</translation>
+        <translation>উন্নত অডিঅ&apos; বিকল্পসমূহ</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="344"/>
         <source>Audio codec associations</source>
-        <translation>অডিঅ' ক'ডেকৰ সংযোগসমূহ</translation>
+        <translation>অডিঅ&apos; ক&apos;ডেকৰ সংযোগসমূহ</translation>
     </message>
 </context>
 <context>
@@ -1093,12 +1093,12 @@
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="31"/>
         <source>Camera not found</source>
-        <translation>কেমেৰা পোৱা নগ'ল</translation>
+        <translation>কেমেৰা পোৱা নগ&apos;ল</translation>
     </message>
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="41"/>
         <source>It was not found any connected camera.&lt;br/&gt;Fallingback to the screen capture.</source>
-        <translation>কোনো সংযুক্ত কেমেৰা পোৱা নগ'ল।&lt;br/&gt;স্ক্ৰীণ কেপচাৰ ব্যৱহাৰ কৰা হ'ব।</translation>
+        <translation>কোনো সংযুক্ত কেমেৰা পোৱা নগ&apos;ল।&lt;br/&gt;স্ক্ৰীণ কেপচাৰ ব্যৱহাৰ কৰা হ&apos;ব।</translation>
     </message>
 </context>
 <context>
@@ -1141,7 +1141,7 @@
     <message>
         <location filename="../qml/GeneralConfig.qml" line="140"/>
         <source>System default</source>
-        <translation>চিস্টেমৰ ডিফ'ল্ট</translation>
+        <translation>চিস্টেমৰ ডিফ&apos;ল্ট</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="182"/>
@@ -1189,7 +1189,7 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="137"/>
         <source>Download canceled</source>
-        <translation>ডাউনল'ড বাতিল কৰা হ'ল</translation>
+        <translation>ডাউনল&apos;ড বাতিল কৰা হ&apos;ল</translation>
     </message>
 </context>
 <context>
@@ -1368,7 +1368,7 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="76"/>
         <source>Image shown while there is no video. If it is empty, random noise is shown. The audio is silence.</source>
-        <translation>ভিডিঅ' নথকা সময়ত দেখুওৱা ছবি। খালী থাকিলে যাদৃচ্ছিক নয়েজ দেখুওৱা হয়। অডিঅ' নীৰৱ থাকে।</translation>
+        <translation>ভিডিঅ&apos; নথকা সময়ত দেখুওৱা ছবি। খালী থাকিলে যাদৃচ্ছিক নয়েজ দেখুওৱা হয়। অডিঅ&apos; নীৰৱ থাকে।</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="91"/>
@@ -1436,18 +1436,18 @@
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="94"/>
         <source>HTTP port</source>
-        <translation>HTTP প'ৰ্ট</translation>
+        <translation>HTTP প&apos;ৰ্ট</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="121"/>
         <source>RTSP port</source>
-        <translation>RTSP প'ৰ্ট</translation>
+        <translation>RTSP প&apos;ৰ্ট</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="149"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="166"/>
         <source>Resource name</source>
-        <translation>ৰিছ'ৰ্চৰ নাম</translation>
+        <translation>ৰিছ&apos;ৰ্চৰ নাম</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="189"/>
@@ -1484,7 +1484,7 @@
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="309"/>
         <source>Copy the URL to the clipboard</source>
-        <translation>URL-টো ক্লিপব'ৰ্ডলৈ কপি কৰক</translation>
+        <translation>URL-টো ক্লিপব&apos;ৰ্ডলৈ কপি কৰক</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="317"/>
@@ -1647,7 +1647,7 @@
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="501"/>
         <source>This action can&apos;t be undone.</source>
-        <translation>এই কাৰ্য্য উভতাই ল'ব নোৱাৰি।</translation>
+        <translation>এই কাৰ্য্য উভতাই ল&apos;ব নোৱাৰি।</translation>
     </message>
 </context>
 <context>
@@ -1728,13 +1728,13 @@
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/src/audiometer.cpp" line="25"/>
         <source>Audio Level Meter</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioMeter)</extracomment>
-        <translation>অডিঅ' স্তৰৰ মিটাৰ</translation>
+        <translation>অডিঅ&apos; স্তৰৰ মিটাৰ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/src/audiowarp.cpp" line="25"/>
         <source>Audio Radial Warp</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioWarp)</extracomment>
-        <translation>অডিঅ' ৰেডিয়েল ৱাৰ্প</translation>
+        <translation>অডিঅ&apos; ৰেডিয়েল ৱাৰ্প</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cartoon/src/cartoon.cpp" line="25"/>
@@ -1890,7 +1890,7 @@
         <location filename="../../../libAvKys/ExtraPlugins/Hypnotic/src/hypnotic.cpp" line="27"/>
         <source>Hypnotic</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Hypnotic)</extracomment>
-        <translation>হিপন'টিক</translation>
+        <translation>হিপন&apos;টিক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Implode/src/implode.cpp" line="25"/>
@@ -1902,7 +1902,7 @@
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/src/kaleidoscope.cpp" line="25"/>
         <source>Kaleidoscope</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Kaleidoscope)</extracomment>
-        <translation>কেলেইড'স্কোপ</translation>
+        <translation>কেলেইড&apos;স্কোপ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/src/lensdistortion.cpp" line="25"/>
@@ -1920,7 +1920,7 @@
         <location filename="../../../libAvKys/ExtraPlugins/LocalStreaming/ffmpeg/src/localstreamingffmpeg.cpp" line="25"/>
         <source>Local video streaming using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (LocalStreaming/Framework/FFmpegLocal)</extracomment>
-        <translation>FFmpeg ব্যৱহাৰ কৰি স্থানীয় ভিডিঅ' ষ্ট্ৰীমিং</translation>
+        <translation>FFmpeg ব্যৱহাৰ কৰি স্থানীয় ভিডিঅ&apos; ষ্ট্ৰীমিং</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Matrix/src/matrix.cpp" line="25"/>
@@ -1950,7 +1950,7 @@
         <location filename="../../../libAvKys/ExtraPlugins/Otsu/src/otsu.cpp" line="25"/>
         <source>Otsu threshold</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Otsu)</extracomment>
-        <translation>Otsu থ্ৰেছহ'ল্ড</translation>
+        <translation>Otsu থ্ৰেছহ&apos;ল্ড</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Photocopy/src/photocopy.cpp" line="25"/>
@@ -2004,7 +2004,7 @@
         <location filename="../../../libAvKys/ExtraPlugins/Streaming/ffmpeg/src/videostreamingffmpeg.cpp" line="25"/>
         <source>FFmpeg video streaming</source>
         <extracomment>Name of the plugin or video effect (VideoStreaming/Framework/FFmpeg)</extracomment>
-        <translation>FFmpeg ভিডিঅ' ষ্ট্ৰীমিং</translation>
+        <translation>FFmpeg ভিডিঅ&apos; ষ্ট্ৰীমিং</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Swirl/src/swirl.cpp" line="25"/>
@@ -2022,13 +2022,13 @@
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/src/tetromino.cpp" line="25"/>
         <source>Tetromino</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Tetromino)</extracomment>
-        <translation>টেট্ৰ'মিনো</translation>
+        <translation>টেট্ৰ&apos;মিনো</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Warhol/src/warhol.cpp" line="25"/>
         <source>Warhol</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Warhol)</extracomment>
-        <translation>ৱাৰহ'ল</translation>
+        <translation>ৱাৰহ&apos;ল</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Warp/src/warp.cpp" line="25"/>
@@ -2058,49 +2058,49 @@
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/alsa/src/plugin.cpp" line="25"/>
         <source>Capture audio using ALSA</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/ALSA)</extracomment>
-        <translation>ALSA ব্যৱহাৰ কৰি অডিঅ' কেপচাৰ কৰক</translation>
+        <translation>ALSA ব্যৱহাৰ কৰি অডিঅ&apos; কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/androidaudio/src/plugin.cpp" line="25"/>
         <source>Play and capture audio using Android JNI Audio API</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/AndroidJNI)</extracomment>
-        <translation>Android JNI Audio API ব্যৱহাৰ কৰি অডিঅ' চলাওক আৰু কেপচাৰ কৰক</translation>
+        <translation>Android JNI Audio API ব্যৱহাৰ কৰি অডিঅ&apos; চলাওক আৰু কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/audiodevice.cpp" line="25"/>
         <source>Capture audio from system devices</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice)</extracomment>
-        <translation>চিস্টেম ডিভাইচৰ পৰা অডিঅ' কেপচাৰ কৰক</translation>
+        <translation>চিস্টেম ডিভাইচৰ পৰা অডিঅ&apos; কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/ndkaudio/src/plugin.cpp" line="25"/>
         <source>Play and capture audio using Android NDK Audio API</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/NDKAudio)</extracomment>
-        <translation>Android NDK Audio API ব্যৱহাৰ কৰি অডিঅ' চলাওক আৰু কেপচাৰ কৰক</translation>
+        <translation>Android NDK Audio API ব্যৱহাৰ কৰি অডিঅ&apos; চলাওক আৰু কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/pipewire/src/plugin.cpp" line="27"/>
         <source>Capture audio using PipeWire</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PipeWire)</extracomment>
-        <translation>PipeWire ব্যৱহাৰ কৰি অডিঅ' কেপচাৰ কৰক</translation>
+        <translation>PipeWire ব্যৱহাৰ কৰি অডিঅ&apos; কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/portaudio/src/plugin.cpp" line="25"/>
         <source>Capture audio using PortAudio</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PortAudio)</extracomment>
-        <translation>PortAudio ব্যৱহাৰ কৰি অডিঅ' কেপচাৰ কৰক</translation>
+        <translation>PortAudio ব্যৱহাৰ কৰি অডিঅ&apos; কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/pulseaudio/src/plugin.cpp" line="25"/>
         <source>Capture audio using PulseAudio</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PulseAudio)</extracomment>
-        <translation>PulseAudio ব্যৱহাৰ কৰি অডিঅ' কেপচাৰ কৰক</translation>
+        <translation>PulseAudio ব্যৱহাৰ কৰি অডিঅ&apos; কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/wasapi/src/plugin.cpp" line="25"/>
         <source>Capture audio using WASAPI</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/WASAPI)</extracomment>
-        <translation>WASAPI ব্যৱহাৰ কৰি অডিঅ' কেপচাৰ কৰক</translation>
+        <translation>WASAPI ব্যৱহাৰ কৰি অডিঅ&apos; কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Blur/src/blur.cpp" line="25"/>
@@ -2118,19 +2118,19 @@
         <location filename="../../../libAvKys/Plugins/Codecs/Audio/Encoders/ffmpeg/src/audioencoderffmpeg.cpp" line="25"/>
         <source>FFmpeg audio encoders</source>
         <extracomment>Name of the plugin or video effect (AudioEncoder/Framework/FFmpeg)</extracomment>
-        <translation>FFmpeg অডিঅ' এনক'ডাৰসমূহ</translation>
+        <translation>FFmpeg অডিঅ&apos; এনক&apos;ডাৰসমূহ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Format/Muxers/ffmpeg/src/videomuxerffmpeg.cpp" line="25"/>
         <source>FFmpeg video muxer</source>
         <extracomment>Name of the plugin or video effect (VideoMuxer/Framework/FFmpeg)</extracomment>
-        <translation>FFmpeg ভিডিঅ' মাল্টিপ্লেক্সাৰ</translation>
+        <translation>FFmpeg ভিডিঅ&apos; মাল্টিপ্লেক্সাৰ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Video/Encoders/ffmpeg/src/videoencoderffmpeg.cpp" line="25"/>
         <source>FFmpeg video encoders</source>
         <extracomment>Name of the plugin or video effect (VideoEncoder/Framework/FFmpeg)</extracomment>
-        <translation>FFmpeg ভিডিঅ' এনক'ডাৰসমূহ</translation>
+        <translation>FFmpeg ভিডিঅ&apos; এনক&apos;ডাৰসমূহ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/src/colorsrc.cpp" line="25"/>
@@ -2154,7 +2154,7 @@
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/desktopcapture.cpp" line="25"/>
         <source>Capture video frames from the screen</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture)</extracomment>
-        <translation>স্ক্ৰীণৰ পৰা ভিডিঅ' ফ্ৰেম কেপচাৰ কৰক</translation>
+        <translation>স্ক্ৰীণৰ পৰা ভিডিঅ&apos; ফ্ৰেম কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/ffmpeg/src/plugin.cpp" line="27"/>
@@ -2178,7 +2178,7 @@
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/wlroots/src/plugin.cpp" line="29"/>
         <source>Capture screen on wlroots-based Wayland compositors using wlr-screencopy protocol</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/wlroots)</extracomment>
-        <translation>wlr-screencopy প্ৰট'কল ব্যৱহাৰ কৰি wlroots-ভিত্তিক Wayland কম্প'জিটৰত স্ক্ৰীণ কেপচাৰ কৰক</translation>
+        <translation>wlr-screencopy প্ৰট&apos;কল ব্যৱহাৰ কৰি wlroots-ভিত্তিক Wayland কম্প&apos;জিটৰত স্ক্ৰীণ কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/xlib/src/plugin.cpp" line="31"/>
@@ -2202,7 +2202,7 @@
         <location filename="../../../libAvKys/Plugins/FillAudioGaps/src/fillaudiogaps.cpp" line="25"/>
         <source>Fill audio frames with the missing samples</source>
         <extracomment>Name of the plugin or video effect (AudioFilter/FillAudioGaps)</extracomment>
-        <translation>অনুপস্থিত নমুনাৰে অডিঅ' ফ্ৰেম পূৰণ কৰক</translation>
+        <translation>অনুপস্থিত নমুনাৰে অডিঅ&apos; ফ্ৰেম পূৰণ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Flip/src/flip.cpp" line="25"/>
@@ -2220,7 +2220,7 @@
         <location filename="../../../libAvKys/Plugins/GrayScale/src/grayscale.cpp" line="25"/>
         <source>Black &amp; White</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/GrayScale)</extracomment>
-        <translation>ক'লা আৰু বগা</translation>
+        <translation>ক&apos;লা আৰু বগা</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ImageSrc/src/imagesrc.cpp" line="25"/>
@@ -2238,13 +2238,13 @@
         <location filename="../../../libAvKys/Plugins/MultiSrc/src/ffmpeg/src/plugin.cpp" line="25"/>
         <source>Capture video and audio from a file using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (MultimediaSource/MultiSrc/Impl/FFmpeg)</extracomment>
-        <translation>FFmpeg ব্যৱহাৰ কৰি ফাইলৰ পৰা ভিডিঅ' আৰু অডিঅ' কেপচাৰ কৰক</translation>
+        <translation>FFmpeg ব্যৱহাৰ কৰি ফাইলৰ পৰা ভিডিঅ&apos; আৰু অডিঅ&apos; কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/MultiSrc/src/multisrc.cpp" line="25"/>
         <source>Capture video and audio from a file</source>
         <extracomment>Name of the plugin or video effect (MultimediaSource/MultiSrc)</extracomment>
-        <translation>ফাইলৰ পৰা ভিডিঅ' আৰু অডিঅ' কেপচাৰ কৰক</translation>
+        <translation>ফাইলৰ পৰা ভিডিঅ&apos; আৰু অডিঅ&apos; কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Normalize/src/normalize.cpp" line="25"/>
@@ -2256,7 +2256,7 @@
         <location filename="../../../libAvKys/Plugins/PacketSync/src/packetsync.cpp" line="25"/>
         <source>Sort audio and video packets in time</source>
         <extracomment>Name of the plugin or video effect (Utils/PacketSync)</extracomment>
-        <translation>ভিডিঅ' আৰু অডিঅ' পেকেটসমূহ সময় অনুসৰি সজাওক</translation>
+        <translation>ভিডিঅ&apos; আৰু অডিঅ&apos; পেকেটসমূহ সময় অনুসৰি সজাওক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Pixelate/src/pixelate.cpp" line="25"/>
@@ -2340,31 +2340,31 @@
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/androidcamera/src/plugin.cpp" line="25"/>
         <source>Capture video using Android JNI Camera API</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/AndroidJNI)</extracomment>
-        <translation>Android JNI Camera API ব্যৱহাৰ কৰি ভিডিঅ' কেপচাৰ কৰক</translation>
+        <translation>Android JNI Camera API ব্যৱহাৰ কৰি ভিডিঅ&apos; কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/dshow/src/plugin.cpp" line="25"/>
         <source>Capture video using DirectShow</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/DirectShow)</extracomment>
-        <translation>DirectShow ব্যৱহাৰ কৰি ভিডিঅ' কেপচাৰ কৰক</translation>
+        <translation>DirectShow ব্যৱহাৰ কৰি ভিডিঅ&apos; কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/mediafoundation/src/plugin.cpp" line="25"/>
         <source>Capture video using Microsoft Media Foundation</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/MicrosoftMediaFoundation)</extracomment>
-        <translation>Microsoft Media Foundation ব্যৱহাৰ কৰি ভিডিঅ' কেপচাৰ কৰক</translation>
+        <translation>Microsoft Media Foundation ব্যৱহাৰ কৰি ভিডিঅ&apos; কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/ndkcamera/src/plugin.cpp" line="25"/>
         <source>Capture video using Android NDK Camera API</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/AndroidNDK)</extracomment>
-        <translation>Android NDK Camera API ব্যৱহাৰ কৰি ভিডিঅ' কেপচাৰ কৰক</translation>
+        <translation>Android NDK Camera API ব্যৱহাৰ কৰি ভিডিঅ&apos; কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/pipewire/src/plugin.cpp" line="27"/>
         <source>Capture video using PipeWire</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/PipeWire)</extracomment>
-        <translation>PipeWire ব্যৱহাৰ কৰি ভিডিঅ' কেপচাৰ কৰক</translation>
+        <translation>PipeWire ব্যৱহাৰ কৰি ভিডিঅ&apos; কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/qtcamera/src/plugin.cpp" line="25"/>
@@ -2376,25 +2376,25 @@
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/v4l2sys/src/plugin.cpp" line="25"/>
         <source>Capture video using V4L2</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/V4L2)</extracomment>
-        <translation>V4L2 ব্যৱহাৰ কৰি ভিডিঅ' কেপচাৰ কৰক</translation>
+        <translation>V4L2 ব্যৱহাৰ কৰি ভিডিঅ&apos; কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/v4l2sys/src/plugin.cpp" line="27"/>
         <source>Capture video using V4L2 with wrapper library</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/libV4L2)</extracomment>
-        <translation>ৰেপাৰ লাইব্ৰেৰীসহ V4L2 ব্যৱহাৰ কৰি ভিডিঅ' কেপচাৰ কৰক</translation>
+        <translation>ৰেপাৰ লাইব্ৰেৰীসহ V4L2 ব্যৱহাৰ কৰি ভিডিঅ&apos; কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/convert/ffmpeg/src/plugin.cpp" line="25"/>
         <source>Convert video frames using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Convert/FFmpeg)</extracomment>
-        <translation>FFmpeg ব্যৱহাৰ কৰি ভিডিঅ' ফ্ৰেম ৰূপান্তৰ কৰক</translation>
+        <translation>FFmpeg ব্যৱহাৰ কৰি ভিডিঅ&apos; ফ্ৰেম ৰূপান্তৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/videocapture.cpp" line="25"/>
         <source>Capture video from a camera</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture)</extracomment>
-        <translation>কেমেৰাৰ পৰা ভিডিঅ' কেপচাৰ কৰক</translation>
+        <translation>কেমেৰাৰ পৰা ভিডিঅ&apos; কেপচাৰ কৰক</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Vignette/src/vignette.cpp" line="25"/>
@@ -2678,12 +2678,12 @@
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="303"/>
         <source>Cannot find %1</source>
-        <translation>%1 বিচাৰি পোৱা নগ'ল</translation>
+        <translation>%1 বিচাৰি পোৱা নগ&apos;ল</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="169"/>
         <source>Invalid download address</source>
-        <translation>ডাউনল'ড ঠিকনা অবৈধ</translation>
+        <translation>ডাউনল&apos;ড ঠিকনা অবৈধ</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="176"/>
@@ -2693,7 +2693,7 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="235"/>
         <source>Cannot write the downloaded file: %1</source>
-        <translation>ডাউনল'ড কৰা ফাইলটো লিখিব নোৱাৰি: %1</translation>
+        <translation>ডাউনল&apos;ড কৰা ফাইলটো লিখিব নোৱাৰি: %1</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="242"/>
@@ -2708,7 +2708,7 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="275"/>
         <source>Refusing an insecure redirection</source>
-        <translation>সুৰক্ষাহীন ৰিডাইৰেকচন গ্ৰহণ কৰা নহ'ল</translation>
+        <translation>সুৰক্ষাহীন ৰিডাইৰেকচন গ্ৰহণ কৰা নহ&apos;ল</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="288"/>
@@ -2718,12 +2718,12 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="301"/>
         <source>The downloaded file has an unexpected size</source>
-        <translation>ডাউনল'ড কৰা ফাইলটোৰ আকাৰ আশা কৰা ধৰণৰ নহয়</translation>
+        <translation>ডাউনল&apos;ড কৰা ফাইলটোৰ আকাৰ আশা কৰা ধৰণৰ নহয়</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="311"/>
         <source>The downloaded file is corrupt (checksum mismatch)</source>
-        <translation>ডাউনল'ড কৰা ফাইলটো নষ্ট হৈছে (চেকছাম মিলা নাই)</translation>
+        <translation>ডাউনল&apos;ড কৰা ফাইলটো নষ্ট হৈছে (চেকছাম মিলা নাই)</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="323"/>
@@ -2734,7 +2734,7 @@
         <location filename="../../src/githubauth.cpp" line="333"/>
         <location filename="../../src/githubauth.cpp" line="389"/>
         <source>The code expired, please try again</source>
-        <translation>ক'ডৰ ম্যাদ উকলিল, অনুগ্ৰহ কৰি পুনৰ চেষ্টা কৰক</translation>
+        <translation>ক&apos;ডৰ ম্যাদ উকলিল, অনুগ্ৰহ কৰি পুনৰ চেষ্টা কৰক</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="369"/>
@@ -2746,7 +2746,7 @@
     <message>
         <location filename="../../src/githubauth.cpp" line="392"/>
         <source>Authorization was denied</source>
-        <translation>অনুমোদন নাকচ কৰা হ'ল</translation>
+        <translation>অনুমোদন নাকচ কৰা হ&apos;ল</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="427"/>
@@ -3144,7 +3144,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="144"/>
         <source>Downloading...</source>
-        <translation>ডাউনল'ড হৈ আছে...</translation>
+        <translation>ডাউনল&apos;ড হৈ আছে...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="148"/>
@@ -3154,12 +3154,12 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="149"/>
         <source>Download ready</source>
-        <translation>ডাউনল'ড সাজু</translation>
+        <translation>ডাউনল&apos;ড সাজু</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="153"/>
         <source>A newer daily build was skipped</source>
-        <translation>এটা নতুন দৈনিক বিল্ড এৰি দিয়া হ'ল</translation>
+        <translation>এটা নতুন দৈনিক বিল্ড এৰি দিয়া হ&apos;ল</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="154"/>
@@ -3214,7 +3214,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation>প্ৰতিদিনে আপডেট কৰা শেহতীয়া বিকাশমূলক বিল্ডসমূহ। এতিয়াও পৃষ্ঠপোষক হোৱা নাই নেকি? এইবোৰ আনলক কৰিবলৈ &lt;a href="sponsor"&gt;পৃষ্ঠপোষক হওক&lt;/a&gt;</translation>
+        <translation>প্ৰতিদিনে আপডেট কৰা শেহতীয়া বিকাশমূলক বিল্ডসমূহ। এতিয়াও পৃষ্ঠপোষক হোৱা নাই নেকি? এইবোৰ আনলক কৰিবলৈ &lt;a href=&quot;sponsor&quot;&gt;পৃষ্ঠপোষক হওক&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
@@ -3224,7 +3224,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="313"/>
         <source>Sign in with the GitHub account you sponsor with to download the daily builds.</source>
-        <translation>দৈনিক বিল্ড ডাউনল'ড কৰিবলৈ আপুনি প্ৰকল্পটোৰ যি GitHub একাউণ্টেৰে পৃষ্ঠপোষকতা কৰে, সেই একাউণ্টেৰে ছাইন ইন কৰক।</translation>
+        <translation>দৈনিক বিল্ড ডাউনল&apos;ড কৰিবলৈ আপুনি প্ৰকল্পটোৰ যি GitHub একাউণ্টেৰে পৃষ্ঠপোষকতা কৰে, সেই একাউণ্টেৰে ছাইন ইন কৰক।</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="317"/>
@@ -3239,12 +3239,12 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="332"/>
         <source>Open GitHub and enter this code to sign in:</source>
-        <translation>ছাইন ইন কৰিবলৈ GitHub খোলক আৰু এই ক'ডটো দিয়ক:</translation>
+        <translation>ছাইন ইন কৰিবলৈ GitHub খোলক আৰু এই ক&apos;ডটো দিয়ক:</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="356"/>
         <source>Copy code</source>
-        <translation>ক'ড কপি কৰক</translation>
+        <translation>ক&apos;ড কপি কৰক</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="365"/>
@@ -3254,7 +3254,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="384"/>
         <source>Waiting for authorization... the code expires in %1</source>
-        <translation>অনুমোদনৰ বাবে অপেক্ষা কৰা হৈছে... ক'ডৰ ম্যাদ %1-ত উকলিব</translation>
+        <translation>অনুমোদনৰ বাবে অপেক্ষা কৰা হৈছে... ক&apos;ডৰ ম্যাদ %1-ত উকলিব</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="390"/>
@@ -3280,12 +3280,12 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="419"/>
         <source>This system has no secure storage for credentials, so your session will not be saved. You will have to sign in again the next time you check for updates after restarting Webcamoid.</source>
-        <translation>এই চিস্টেমত প্ৰমাণপত্ৰৰ বাবে সুৰক্ষিত সংৰক্ষণ নাই, সেয়ে আপোনাৰ ছেছন সংৰক্ষণ কৰা নহ'ব। Webcamoid পুনৰ আৰম্ভ কৰাৰ পিছত আপডেট পৰীক্ষা কৰোঁতে আপুনি পুনৰ ছাইন ইন কৰিব লাগিব।</translation>
+        <translation>এই চিস্টেমত প্ৰমাণপত্ৰৰ বাবে সুৰক্ষিত সংৰক্ষণ নাই, সেয়ে আপোনাৰ ছেছন সংৰক্ষণ কৰা নহ&apos;ব। Webcamoid পুনৰ আৰম্ভ কৰাৰ পিছত আপডেট পৰীক্ষা কৰোঁতে আপুনি পুনৰ ছাইন ইন কৰিব লাগিব।</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation>আপুনি প্ৰকল্পটোৰ পৃষ্ঠপোষকতা কৰি আছে আৰু ব্যক্তিগত ৰিপ'জিটৰীৰ আমন্ত্ৰণ গ্ৰহণ কৰিছে নে নাই নিশ্চিত কৰক। &lt;a href="sponsor"&gt;পৃষ্ঠপোষক হওক&lt;/a&gt;</translation>
+        <translation>আপুনি প্ৰকল্পটোৰ পৃষ্ঠপোষকতা কৰি আছে আৰু ব্যক্তিগত ৰিপ&apos;জিটৰীৰ আমন্ত্ৰণ গ্ৰহণ কৰিছে নে নাই নিশ্চিত কৰক। &lt;a href=&quot;sponsor&quot;&gt;পৃষ্ঠপোষক হওক&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>
@@ -3300,27 +3300,27 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="514"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation>ডাউনল'ড সম্পূৰ্ণ আৰু পৰীক্ষা কৰা হৈছে। Android-এ ইনষ্টলেচন নিশ্চিত কৰিবলৈ ক'ব।</translation>
+        <translation>ডাউনল&apos;ড সম্পূৰ্ণ আৰু পৰীক্ষা কৰা হৈছে। Android-এ ইনষ্টলেচন নিশ্চিত কৰিবলৈ ক&apos;ব।</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="516"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation>ডাউনল'ড সম্পূৰ্ণ আৰু পৰীক্ষা কৰা হৈছে। ইনষ্টলাৰ চলাবলৈ Webcamoid বন্ধ হ'ব।</translation>
+        <translation>ডাউনল&apos;ড সম্পূৰ্ণ আৰু পৰীক্ষা কৰা হৈছে। ইনষ্টলাৰ চলাবলৈ Webcamoid বন্ধ হ&apos;ব।</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="518"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation>ডাউনল'ড সম্পূৰ্ণ আৰু পৰীক্ষা কৰা হৈছে। নতুন সংস্কৰণটো Terminal উইণ্ড'ৰ পৰা কম্পাইল আৰু ইনষ্টল কৰা হ'ব; এই সময়ছোৱাত আপুনি Webcamoid ব্যৱহাৰ কৰি থাকিব পাৰিব।</translation>
+        <translation>ডাউনল&apos;ড সম্পূৰ্ণ আৰু পৰীক্ষা কৰা হৈছে। নতুন সংস্কৰণটো Terminal উইণ্ড&apos;ৰ পৰা কম্পাইল আৰু ইনষ্টল কৰা হ&apos;ব; এই সময়ছোৱাত আপুনি Webcamoid ব্যৱহাৰ কৰি থাকিব পাৰিব।</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="520"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation>ডাউনল'ড সম্পূৰ্ণ আৰু পৰীক্ষা কৰা হৈছে। নতুন সংস্কৰণটো চলাবলৈ Webcamoid বন্ধ হ'ব।</translation>
+        <translation>ডাউনল&apos;ড সম্পূৰ্ণ আৰু পৰীক্ষা কৰা হৈছে। নতুন সংস্কৰণটো চলাবলৈ Webcamoid বন্ধ হ&apos;ব।</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="528"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation>ইনষ্টলাৰ Terminal-ত চলি আছে। কম্পাইল শেষ হ'লে ইনষ্টলেচন সম্পূৰ্ণ কৰিবলৈ Webcamoid বন্ধ কৰিবলৈ ক'ব।</translation>
+        <translation>ইনষ্টলাৰ Terminal-ত চলি আছে। কম্পাইল শেষ হ&apos;লে ইনষ্টলেচন সম্পূৰ্ণ কৰিবলৈ Webcamoid বন্ধ কৰিবলৈ ক&apos;ব।</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="538"/>
@@ -3340,17 +3340,17 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="551"/>
         <source>Show in folder</source>
-        <translation>ফ'ল্ডাৰত দেখুৱাওক</translation>
+        <translation>ফ&apos;ল্ডাৰত দেখুৱাওক</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="564"/>
         <source>Download</source>
-        <translation>ডাউনল'ড কৰক</translation>
+        <translation>ডাউনল&apos;ড কৰক</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="573"/>
         <source>Open downloads page</source>
-        <translation>ডাউনল'ড পৃষ্ঠা খোলক</translation>
+        <translation>ডাউনল&apos;ড পৃষ্ঠা খোলক</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="580"/>
@@ -3383,7 +3383,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="36"/>
         <source>Downloading the new daily build</source>
-        <translation>নতুন দৈনিক বিল্ড ডাউনল'ড কৰা হৈছে</translation>
+        <translation>নতুন দৈনিক বিল্ড ডাউনল&apos;ড কৰা হৈছে</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="38"/>
@@ -3393,7 +3393,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="40"/>
         <source>The download failed</source>
-        <translation>ডাউনল'ড বিফল হ'ল</translation>
+        <translation>ডাউনল&apos;ড বিফল হ&apos;ল</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="116"/>
@@ -3408,7 +3408,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="178"/>
         <source>A new daily build is available (commit %1). Download it now?</source>
-        <translation>এটা নতুন দৈনিক বিল্ড উপলব্ধ (কমিট %1)। এতিয়াই ডাউনল'ড কৰিবনে?</translation>
+        <translation>এটা নতুন দৈনিক বিল্ড উপলব্ধ (কমিট %1)। এতিয়াই ডাউনল&apos;ড কৰিবনে?</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="180"/>
@@ -3418,32 +3418,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="188"/>
         <source>Downloading and verifying the new build. You can keep using Webcamoid meanwhile.</source>
-        <translation>নতুন বিল্ডটো ডাউনল'ড আৰু পৰীক্ষা কৰা হৈছে। এই সময়ছোৱাত আপুনি Webcamoid ব্যৱহাৰ কৰি থাকিব পাৰিব।</translation>
+        <translation>নতুন বিল্ডটো ডাউনল&apos;ড আৰু পৰীক্ষা কৰা হৈছে। এই সময়ছোৱাত আপুনি Webcamoid ব্যৱহাৰ কৰি থাকিব পাৰিব।</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="209"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation>ডাউনল'ড সম্পূৰ্ণ আৰু পৰীক্ষা কৰা হৈছে। Android-এ ইনষ্টলেচন নিশ্চিত কৰিবলৈ ক'ব।</translation>
+        <translation>ডাউনল&apos;ড সম্পূৰ্ণ আৰু পৰীক্ষা কৰা হৈছে। Android-এ ইনষ্টলেচন নিশ্চিত কৰিবলৈ ক&apos;ব।</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="211"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation>ডাউনল'ড সম্পূৰ্ণ আৰু পৰীক্ষা কৰা হৈছে। ইনষ্টলাৰ চলাবলৈ Webcamoid বন্ধ হ'ব।</translation>
+        <translation>ডাউনল&apos;ড সম্পূৰ্ণ আৰু পৰীক্ষা কৰা হৈছে। ইনষ্টলাৰ চলাবলৈ Webcamoid বন্ধ হ&apos;ব।</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="213"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation>ডাউনল'ড সম্পূৰ্ণ আৰু পৰীক্ষা কৰা হৈছে। নতুন সংস্কৰণটো Terminal উইণ্ড'ৰ পৰা কম্পাইল আৰু ইনষ্টল কৰা হ'ব; এই সময়ছোৱাত আপুনি Webcamoid ব্যৱহাৰ কৰি থাকিব পাৰিব।</translation>
+        <translation>ডাউনল&apos;ড সম্পূৰ্ণ আৰু পৰীক্ষা কৰা হৈছে। নতুন সংস্কৰণটো Terminal উইণ্ড&apos;ৰ পৰা কম্পাইল আৰু ইনষ্টল কৰা হ&apos;ব; এই সময়ছোৱাত আপুনি Webcamoid ব্যৱহাৰ কৰি থাকিব পাৰিব।</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="215"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation>ডাউনল'ড সম্পূৰ্ণ আৰু পৰীক্ষা কৰা হৈছে। নতুন সংস্কৰণটো চলাবলৈ Webcamoid বন্ধ হ'ব।</translation>
+        <translation>ডাউনল&apos;ড সম্পূৰ্ণ আৰু পৰীক্ষা কৰা হৈছে। নতুন সংস্কৰণটো চলাবলৈ Webcamoid বন্ধ হ&apos;ব।</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="224"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation>ইনষ্টলাৰ Terminal-ত চলি আছে। কম্পাইল শেষ হ'লে ইনষ্টলেচন সম্পূৰ্ণ কৰিবলৈ Webcamoid বন্ধ কৰিবলৈ ক'ব।</translation>
+        <translation>ইনষ্টলাৰ Terminal-ত চলি আছে। কম্পাইল শেষ হ&apos;লে ইনষ্টলেচন সম্পূৰ্ণ কৰিবলৈ Webcamoid বন্ধ কৰিবলৈ ক&apos;ব।</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="252"/>
@@ -3540,7 +3540,7 @@
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="28"/>
         <source>Video Encoder Options</source>
-        <translation>ভিডিঅ' এনক'ডাৰৰ বিকল্পসমূহ</translation>
+        <translation>ভিডিঅ&apos; এনক&apos;ডাৰৰ বিকল্পসমূহ</translation>
     </message>
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="216"/>
@@ -3553,17 +3553,17 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="98"/>
         <source>There is no active video source, this effect needs a video source playing to receive audio.</source>
-        <translation>কোনো সক্ৰিয় ভিডিঅ' উৎস নাই; এই ইফেক্টে অডিঅ' গ্ৰহণ কৰিবলৈ চলি থকা ভিডিঅ' উৎসৰ প্ৰয়োজন।</translation>
+        <translation>কোনো সক্ৰিয় ভিডিঅ&apos; উৎস নাই; এই ইফেক্টে অডিঅ&apos; গ্ৰহণ কৰিবলৈ চলি থকা ভিডিঅ&apos; উৎসৰ প্ৰয়োজন।</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="100"/>
         <source>There are no audio inputs, please add an audio input for this effect to work.</source>
-        <translation>কোনো অডিঅ' ইনপুট নাই; এই ইফেক্টে কাম কৰিবলৈ অনুগ্ৰহ কৰি এটা অডিঅ' ইনপুট যোগ কৰক।</translation>
+        <translation>কোনো অডিঅ&apos; ইনপুট নাই; এই ইফেক্টে কাম কৰিবলৈ অনুগ্ৰহ কৰি এটা অডিঅ&apos; ইনপুট যোগ কৰক।</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation>এই ভিডিঅ' উৎসটো কোনো অডিঅ' ইনপুটৰ সৈতে সংযুক্ত নহয়; এই ইফেক্টে কাম কৰিবলৈ অনুগ্ৰহ কৰি &lt;a href="source"&gt;উৎসটো&lt;/a&gt; এটা অডিঅ' ইনপুটৰ সৈতে সংযুক্ত কৰক।</translation>
+        <translation>এই ভিডিঅ&apos; উৎসটো কোনো অডিঅ&apos; ইনপুটৰ সৈতে সংযুক্ত নহয়; এই ইফেক্টে কাম কৰিবলৈ অনুগ্ৰহ কৰি &lt;a href=&quot;source&quot;&gt;উৎসটো&lt;/a&gt; এটা অডিঅ&apos; ইনপুটৰ সৈতে সংযুক্ত কৰক।</translation>
     </message>
 </context>
 <context>
@@ -3586,7 +3586,7 @@
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="127"/>
         <source>Reset %1 to default values</source>
-        <translation>%1-ক ডিফ'ল্ট মানলৈ পুনৰ ছেট কৰক</translation>
+        <translation>%1-ক ডিফ&apos;ল্ট মানলৈ পুনৰ ছেট কৰক</translation>
     </message>
 </context>
 <context>
@@ -3837,7 +3837,7 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="255"/>
         <source>Associated audio device</source>
-        <translation>সংযুক্ত অডিঅ' ডিভাইচ</translation>
+        <translation>সংযুক্ত অডিঅ&apos; ডিভাইচ</translation>
     </message>
 </context>
 <context>
@@ -3860,7 +3860,7 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="109"/>
         <source>Video</source>
-        <translation>ভিডিঅ'</translation>
+        <translation>ভিডিঅ&apos;</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="111"/>
@@ -4104,7 +4104,7 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="32"/>
         <source>Configure the video recording format and codecs.</source>
-        <translation>ভিডিঅ' ৰেকৰ্ডিঙৰ ফৰ্মেট আৰু ক'ডেক বিন্যাস কৰক।</translation>
+        <translation>ভিডিঅ&apos; ৰেকৰ্ডিঙৰ ফৰ্মেট আৰু ক&apos;ডেক বিন্যাস কৰক।</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="100"/>
@@ -4139,12 +4139,12 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="165"/>
         <source>Video codec</source>
-        <translation>ভিডিঅ' ক'ডেক</translation>
+        <translation>ভিডিঅ&apos; ক&apos;ডেক</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="178"/>
         <source>Audio codec</source>
-        <translation>অডিঅ' ক'ডেক</translation>
+        <translation>অডিঅ&apos; ক&apos;ডেক</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="193"/>
@@ -4254,7 +4254,7 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation>অধিক তথ্যৰ বাবে আপুনি &lt;a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras"&gt;Microsoft-ৰ নেটৱৰ্ক কেমেৰা সম্পৰ্কীয় নথিপত্ৰ&lt;/a&gt; পঢ়িব পাৰে</translation>
+        <translation>অধিক তথ্যৰ বাবে আপুনি &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft-ৰ নেটৱৰ্ক কেমেৰা সম্পৰ্কীয় নথিপত্ৰ&lt;/a&gt; পঢ়িব পাৰে</translation>
     </message>
 </context>
 <context>
@@ -5017,7 +5017,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="644"/>
         <source>Keep the marker in its last position for some time after the face is lost, to avoid showing the face when the detector misses it. Set to 0 to disable.</source>
-        <translation>মুখটো হেৰুওৱাৰ পিছত কিছু সময়লৈ মাৰ্কাৰটো শেষ অৱস্থানত ৰাখক, যাতে ডিটেক্টৰে মুখ চিনাক্ত কৰাত ব্যৰ্থ হ'লে মুখটো দেখা নাযায়। নিষ্ক্ৰিয় কৰিবলৈ 0 দিয়ক।</translation>
+        <translation>মুখটো হেৰুওৱাৰ পিছত কিছু সময়লৈ মাৰ্কাৰটো শেষ অৱস্থানত ৰাখক, যাতে ডিটেক্টৰে মুখ চিনাক্ত কৰাত ব্যৰ্থ হ&apos;লে মুখটো দেখা নাযায়। নিষ্ক্ৰিয় কৰিবলৈ 0 দিয়ক।</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="652"/>
@@ -6557,7 +6557,7 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="134"/>
         <source>The text updates automatically when the file changes.</source>
-        <translation>ফাইল সলনি হ'লে লিখনী স্বয়ংক্ৰিয়ভাৱে আপডেট হয়।</translation>
+        <translation>ফাইল সলনি হ&apos;লে লিখনী স্বয়ংক্ৰিয়ভাৱে আপডেট হয়।</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="148"/>
@@ -6857,7 +6857,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="96"/>
         <source>Loop: while Freeze is off, the last seconds of video are kept in memory. When Freeze is on, they are played back and forth.</source>
-        <translation>লুপ: Freeze বন্ধ থাকোঁতে ভিডিঅ'ৰ শেষৰ কেইছেকেণ্ডমান মেমৰিত ৰখা হয়। Freeze সক্ৰিয় কৰিলে সেইবোৰ আগলৈ-পিছলৈ চলোৱা হয়।</translation>
+        <translation>লুপ: Freeze বন্ধ থাকোঁতে ভিডিঅ&apos;ৰ শেষৰ কেইছেকেণ্ডমান মেমৰিত ৰখা হয়। Freeze সক্ৰিয় কৰিলে সেইবোৰ আগলৈ-পিছলৈ চলোৱা হয়।</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="97"/>
@@ -7042,12 +7042,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="34"/>
         <source>Window frame</source>
-        <translation>উইণ্ড' ফ্ৰেম</translation>
+        <translation>উইণ্ড&apos; ফ্ৰেম</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="42"/>
         <source>Elephants in their own window</source>
-        <translation>নিজৰ নিজৰ উইণ্ড'ত হাতী</translation>
+        <translation>নিজৰ নিজৰ উইণ্ড&apos;ত হাতী</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="50"/>
@@ -7057,7 +7057,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="58"/>
         <source>Camera window size</source>
-        <translation>কেমেৰা উইণ্ড'ৰ আকাৰ</translation>
+        <translation>কেমেৰা উইণ্ড&apos;ৰ আকাৰ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="76"/>
@@ -7167,7 +7167,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="181"/>
         <source>Strobe (%)</source>
-        <translation>ষ্ট্ৰ'ব (%)</translation>
+        <translation>ষ্ট্ৰ&apos;ব (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="200"/>
@@ -7177,7 +7177,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="219"/>
         <source>Video in the mirrors (%)</source>
-        <translation>দাপোণত ভিডিঅ' (%)</translation>
+        <translation>দাপোণত ভিডিঅ&apos; (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="238"/>

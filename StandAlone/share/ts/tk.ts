@@ -150,12 +150,12 @@
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="28"/>
         <source>Audio Encoder Options</source>
-        <translation >Ses kodlaýjy sazlamalary</translation>
+        <translation>Ses kodlaýjy sazlamalary</translation>
     </message>
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="205"/>
         <source>Show advanced options</source>
-        <translation >Giňişleýin sazlamalary görkez</translation>
+        <translation>Giňişleýin sazlamalary görkez</translation>
     </message>
 </context>
 <context>
@@ -405,19 +405,19 @@
         <location filename="../qml/ColorSchemeAddEdit.qml" line="639"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="919"/>
         <source>Ok</source>
-        <translation >Bolýar</translation>
+        <translation>Bolýar</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="647"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="927"/>
         <source>Warning</source>
-        <translation >Duýduryş</translation>
+        <translation>Duýduryş</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="655"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="935"/>
         <source>Error</source>
-        <translation >Ýalňyşlyk</translation>
+        <translation>Ýalňyşlyk</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="680"/>
@@ -464,7 +464,7 @@
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="688"/>
         <source>Status</source>
-        <translation >Ýagdaý</translation>
+        <translation>Ýagdaý</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="704"/>
@@ -730,109 +730,109 @@
     <message>
         <location filename="../qml/CompositionConfig.qml" line="28"/>
         <source>Composition</source>
-        <translation >Kompozisiýa</translation>
+        <translation>Kompozisiýa</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="29"/>
         <source>Configure the canvas, the output resolution, and the frame rate.</source>
-        <translation >Iş meýdançasyny, çykyş ölçegini we kadr ýygylygyny sazlaň.</translation>
+        <translation>Iş meýdançasyny, çykyş ölçegini we kadr ýygylygyny sazlaň.</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="130"/>
         <source>Orientation</source>
-        <translation >Ugrukdyrylyş</translation>
+        <translation>Ugrukdyrylyş</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="131"/>
         <source>Landscape</source>
-        <translation >Kese</translation>
+        <translation>Kese</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="131"/>
         <source>Portrait</source>
-        <translation >Dik</translation>
+        <translation>Dik</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="158"/>
         <location filename="../qml/CompositionConfig.qml" line="177"/>
         <source>Canvas resolution</source>
-        <translation >Iş meýdançasynyň ölçegi</translation>
+        <translation>Iş meýdançasynyň ölçegi</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="215"/>
         <source>Custom</source>
-        <translation >Ýörite</translation>
+        <translation>Ýörite</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="264"/>
         <source>%1×%2 @ %3 FPS</source>
-        <translation >%1×%2 @ %3 FPS</translation>
+        <translation>%1×%2 @ %3 FPS</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="231"/>
         <location filename="../qml/CompositionConfig.qml" line="250"/>
         <source>Output resolution</source>
-        <translation >Çykyş ölçegi</translation>
+        <translation>Çykyş ölçegi</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="219"/>
         <source>%1×%2</source>
-        <translation >%1×%2</translation>
+        <translation>%1×%2</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="270"/>
         <source>same as the canvas</source>
-        <translation >iş meýdançasy bilen birmeňzeş</translation>
+        <translation>iş meýdançasy bilen birmeňzeş</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="277"/>
         <source>Canvas color</source>
-        <translation >Iş meýdançasynyň reňki</translation>
+        <translation>Iş meýdançasynyň reňki</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="279"/>
         <source>Choose the canvas color</source>
-        <translation >Iş meýdançasynyň reňkini saýlaň</translation>
+        <translation>Iş meýdançasynyň reňkini saýlaň</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="293"/>
         <source>Advanced settings</source>
-        <translation >Giňişleýin sazlamalar</translation>
+        <translation>Giňişleýin sazlamalar</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="306"/>
         <source>Canvas size</source>
-        <translation >Iş meýdançasynyň ölçegi</translation>
+        <translation>Iş meýdançasynyň ölçegi</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="324"/>
         <source>Width</source>
-        <translation >Ini</translation>
+        <translation>Ini</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="353"/>
         <source>Height</source>
-        <translation >Boýy</translation>
+        <translation>Boýy</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="382"/>
         <source>Frame rate</source>
-        <translation >Kadr ýygylygy</translation>
+        <translation>Kadr ýygylygy</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="406"/>
         <source>Canvas output buffers</source>
-        <translation >Iş meýdançasynyň çykyş buferleri</translation>
+        <translation>Iş meýdançasynyň çykyş buferleri</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="417"/>
         <source>Enable asynchronous read</source>
-        <translation >Asinhron okamagy işjeňleşdir</translation>
+        <translation>Asinhron okamagy işjeňleşdir</translation>
     </message>
     <message>
         <location filename="../qml/CompositionConfig.qml" line="433"/>
         <source>Output buffers</source>
-        <translation >Çykyş buferleri</translation>
+        <translation>Çykyş buferleri</translation>
     </message>
 </context>
 <context>
@@ -859,32 +859,32 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="30"/>
         <source>Install the new version?</source>
-        <translation >Täze wersiýa gurulsynmy?</translation>
+        <translation>Täze wersiýa gurulsynmy?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="31"/>
         <source>Run the new version?</source>
-        <translation >Täze wersiýa işe girizilsinmi?</translation>
+        <translation>Täze wersiýa işe girizilsinmi?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="54"/>
         <source>Android will ask you to confirm the installation, and Webcamoid will close when it starts. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation >Android gurnamany tassyklamagyňyzy sorar, gurnama başlanda Webcamoid ýapylar. Akym geçirýän, ýazgy edýän ýa-da möhüm iş bilen meşgullanýan bolsaňyz, ilki ony tamamlaň.&lt;br /&gt;&lt;br /&gt;Täze wersiýany häzir gurmak isleýärsiňizmi?</translation>
+        <translation>Android gurnamany tassyklamagyňyzy sorar, gurnama başlanda Webcamoid ýapylar. Akym geçirýän, ýazgy edýän ýa-da möhüm iş bilen meşgullanýan bolsaňyz, ilki ony tamamlaň.&lt;br /&gt;&lt;br /&gt;Täze wersiýany häzir gurmak isleýärsiňizmi?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="56"/>
         <source>Webcamoid will close and the installer will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation >Webcamoid ýapylar we gurnaýjy işe başlar. Akym geçirýän, ýazgy edýän ýa-da möhüm iş bilen meşgullanýan bolsaňyz, ilki ony tamamlaň.&lt;br /&gt;&lt;br /&gt;Täze wersiýany häzir gurmak isleýärsiňizmi?</translation>
+        <translation>Webcamoid ýapylar we gurnaýjy işe başlar. Akym geçirýän, ýazgy edýän ýa-da möhüm iş bilen meşgullanýan bolsaňyz, ilki ony tamamlaň.&lt;br /&gt;&lt;br /&gt;Täze wersiýany häzir gurmak isleýärsiňizmi?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="58"/>
         <source>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</source>
-        <translation >Mac kompýuteriňizde täze wersiýany düzmek we gurmak üçin Terminal penjiresi açylar. Bu köp wagt alyp biler we administrator parolyny sorap biler. Şol wagt Webcamoid-i ulanmagy dowam etdirip bilersiňiz; düzme tamamlananda, gurnamany gutarmak üçin gurnaýjy programmany ýapmagyňyzy sorar.&lt;br /&gt;&lt;br /&gt;Indi başlamak isleýärsiňizmi?</translation>
+        <translation>Mac kompýuteriňizde täze wersiýany düzmek we gurmak üçin Terminal penjiresi açylar. Bu köp wagt alyp biler we administrator parolyny sorap biler. Şol wagt Webcamoid-i ulanmagy dowam etdirip bilersiňiz; düzme tamamlananda, gurnamany gutarmak üçin gurnaýjy programmany ýapmagyňyzy sorar.&lt;br /&gt;&lt;br /&gt;Indi başlamak isleýärsiňizmi?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="60"/>
         <source>Webcamoid will close and the new version will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to run the new version now?</source>
-        <translation >Webcamoid ýapylar we täze wersiýa işe başlar. Akym geçirýän, ýazgy edýän ýa-da möhüm iş bilen meşgullanýan bolsaňyz, ilki ony tamamlaň.&lt;br /&gt;&lt;br /&gt;Täze wersiýany häzir işletmek isleýärsiňizmi?</translation>
+        <translation>Webcamoid ýapylar we täze wersiýa işe başlar. Akym geçirýän, ýazgy edýän ýa-da möhüm iş bilen meşgullanýan bolsaňyz, ilki ony tamamlaň.&lt;br /&gt;&lt;br /&gt;Täze wersiýany häzir işletmek isleýärsiňizmi?</translation>
     </message>
 </context>
 <context>
@@ -893,7 +893,7 @@
         <location filename="../../src/dailybuilds.cpp" line="374"/>
         <location filename="../../src/dailybuilds.cpp" line="543"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation >GitHub sessiýaňyzyň möhleti gutardy, täzeden giriň</translation>
+        <translation>GitHub sessiýaňyzyň möhleti gutardy, täzeden giriň</translation>
     </message>
 </context>
 <context>
@@ -1003,89 +1003,89 @@
     <message>
         <location filename="../qml/EncodingConfig.qml" line="29"/>
         <source>Encoding</source>
-        <translation >Kodlama</translation>
+        <translation>Kodlama</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="30"/>
         <source>Configure the video and audio encoding shared by recording and streaming.</source>
-        <translation >Ýazgy we akym üçin umumy wideo hem-de ses kodlamasyny sazlaň.</translation>
+        <translation>Ýazgy we akym üçin umumy wideo hem-de ses kodlamasyny sazlaň.</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="49"/>
         <source>%1 (hardware)</source>
-        <translation >%1 (apparat üpjünçiligi)</translation>
+        <translation>%1 (apparat üpjünçiligi)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="106"/>
         <source>Video</source>
-        <translation >Wideo</translation>
+        <translation>Wideo</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="124"/>
         <source>Video bitrate (kbps)</source>
-        <translation >Wideo bit tizligi (kbps)</translation>
+        <translation>Wideo bit tizligi (kbps)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="141"/>
         <source>Keyframes interval (ms)</source>
-        <translation >Esasy kadrlaryň aralygy (ms)</translation>
+        <translation>Esasy kadrlaryň aralygy (ms)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="159"/>
         <source>Advanced video options</source>
-        <translation >Giňişleýin wideo sazlamalary</translation>
+        <translation>Giňişleýin wideo sazlamalary</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="171"/>
         <source>Video codec associations</source>
-        <translation >Wideo kodek baglanyşyklary</translation>
+        <translation>Wideo kodek baglanyşyklary</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="221"/>
         <location filename="../qml/EncodingConfig.qml" line="394"/>
         <source>Configure the encoder</source>
-        <translation >Kodlaýjyny sazlaň</translation>
+        <translation>Kodlaýjyny sazlaň</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="229"/>
         <location filename="../qml/EncodingConfig.qml" line="402"/>
         <source>Configure the %1 encoder</source>
-        <translation >%1 kodlaýjysyny sazlaň</translation>
+        <translation>%1 kodlaýjysyny sazlaň</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="243"/>
         <source>MJPEG quality: %1</source>
-        <translation >MJPEG hili: %1</translation>
+        <translation>MJPEG hili: %1</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="265"/>
         <source>MJPEG quality</source>
-        <translation >MJPEG hili</translation>
+        <translation>MJPEG hili</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="279"/>
         <source>Audio</source>
-        <translation >Ses</translation>
+        <translation>Ses</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="297"/>
         <source>Audio bitrate (kbps)</source>
-        <translation >Ses bit tizligi (kbps)</translation>
+        <translation>Ses bit tizligi (kbps)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="314"/>
         <source>Audio sampling rate (Hz)</source>
-        <translation >Ses nusga alyş ýygylygy (Hz)</translation>
+        <translation>Ses nusga alyş ýygylygy (Hz)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="332"/>
         <source>Advanced audio options</source>
-        <translation >Giňişleýin ses sazlamalary</translation>
+        <translation>Giňişleýin ses sazlamalary</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="344"/>
         <source>Audio codec associations</source>
-        <translation >Ses kodek baglanyşyklary</translation>
+        <translation>Ses kodek baglanyşyklary</translation>
     </message>
 </context>
 <context>
@@ -1093,12 +1093,12 @@
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="31"/>
         <source>Camera not found</source>
-        <translation >Kamera tapylmady</translation>
+        <translation>Kamera tapylmady</translation>
     </message>
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="41"/>
         <source>It was not found any connected camera.&lt;br/&gt;Fallingback to the screen capture.</source>
-        <translation >Hiç bir birikdirilen kamera tapylmady.&lt;br/&gt;Ekrany surata almak usulyna geçilýär.</translation>
+        <translation>Hiç bir birikdirilen kamera tapylmady.&lt;br/&gt;Ekrany surata almak usulyna geçilýär.</translation>
     </message>
 </context>
 <context>
@@ -1131,17 +1131,17 @@
     <message>
         <location filename="../qml/GeneralConfig.qml" line="110"/>
         <source>Show current FPS in title bar</source>
-        <translation >Häzirki FPS-i sözbaşy setirinde görkez</translation>
+        <translation>Häzirki FPS-i sözbaşy setirinde görkez</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="123"/>
         <source>Language</source>
-        <translation >Dil</translation>
+        <translation>Dil</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="140"/>
         <source>System default</source>
-        <translation >Ulgam boýunça başlangyç</translation>
+        <translation>Ulgam boýunça başlangyç</translation>
     </message>
     <message>
         <location filename="../qml/GeneralConfig.qml" line="182"/>
@@ -1184,12 +1184,12 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="107"/>
         <source>Cannot write %1: %2</source>
-        <translation >%1 ýazyp bolmaýar: %2</translation>
+        <translation>%1 ýazyp bolmaýar: %2</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="137"/>
         <source>Download canceled</source>
-        <translation >Ýükleme ýatyryldy</translation>
+        <translation>Ýükleme ýatyryldy</translation>
     </message>
 </context>
 <context>
@@ -1197,12 +1197,12 @@
     <message>
         <location filename="../../src/githubauth.cpp" line="188"/>
         <source>Missing GitHub client ID</source>
-        <translation >GitHub müşderi ID-si ýok</translation>
+        <translation>GitHub müşderi ID-si ýok</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="220"/>
         <source>No valid refresh token</source>
-        <translation >Dogry täzeleme tokeni ýok</translation>
+        <translation>Dogry täzeleme tokeni ýok</translation>
     </message>
 </context>
 <context>
@@ -1210,12 +1210,12 @@
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="263"/>
         <source>Daily builds are not available for this platform</source>
-        <translation >Bu platforma üçin gündelik ýygnamalar elýeterli däl</translation>
+        <translation>Bu platforma üçin gündelik ýygnamalar elýeterli däl</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="273"/>
         <source>You are not signed in</source>
-        <translation >Siz ulgama girmediňiz</translation>
+        <translation>Siz ulgama girmediňiz</translation>
     </message>
 </context>
 <context>
@@ -1303,22 +1303,22 @@
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="95"/>
         <source>Source %1</source>
-        <translation >%1 çeşmesi</translation>
+        <translation>%1 çeşmesi</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="235"/>
         <source>Source</source>
-        <translation >Çeşme</translation>
+        <translation>Çeşme</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="265"/>
         <source>Reset</source>
-        <translation >Täzeden düz</translation>
+        <translation>Täzeden düz</translation>
     </message>
     <message>
         <location filename="../qml/LayoutEditorDialog.qml" line="280"/>
         <source>Close</source>
-        <translation >Ýap</translation>
+        <translation>Ýap</translation>
     </message>
 </context>
 <context>
@@ -1358,62 +1358,62 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="32"/>
         <source>Network camera advanced options</source>
-        <translation >Tor kamerasynyň giňişleýin sazlamalary</translation>
+        <translation>Tor kamerasynyň giňişleýin sazlamalary</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="67"/>
         <source>Placeholder</source>
-        <translation >Ýer tutujy</translation>
+        <translation>Ýer tutujy</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="76"/>
         <source>Image shown while there is no video. If it is empty, random noise is shown. The audio is silence.</source>
-        <translation >Wideo ýok wagty görkezilýän surat. Boş bolsa, tötänleýin seslenme şekili görkezilýär. Ses bolsa sessizlikdir.</translation>
+        <translation>Wideo ýok wagty görkezilýän surat. Boş bolsa, tötänleýin seslenme şekili görkezilýär. Ses bolsa sessizlikdir.</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="91"/>
         <source>Image file</source>
-        <translation >Surat faýly</translation>
+        <translation>Surat faýly</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="94"/>
         <source>Placeholder image</source>
-        <translation >Ýer tutujy surat</translation>
+        <translation>Ýer tutujy surat</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="111"/>
         <source>Browse</source>
-        <translation >Göz aýla</translation>
+        <translation>Göz aýla</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="123"/>
         <source>Search an image to be used as placeholder</source>
-        <translation >Ýer tutujy hökmünde ulanyljak suraty gözle</translation>
+        <translation>Ýer tutujy hökmünde ulanyljak suraty gözle</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="128"/>
         <source>Clear</source>
-        <translation >Arassala</translation>
+        <translation>Arassala</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="140"/>
         <source>Remove the placeholder image</source>
-        <translation >Ýer tutujy suraty aýyr</translation>
+        <translation>Ýer tutujy suraty aýyr</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="150"/>
         <source>Select the placeholder image</source>
-        <translation >Ýer tutujy suraty saýla</translation>
+        <translation>Ýer tutujy suraty saýla</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="152"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation >Surat faýllary (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
+        <translation>Surat faýllary (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="153"/>
         <source>All files (*)</source>
-        <translation >Ähli faýllar (*)</translation>
+        <translation>Ähli faýllar (*)</translation>
     </message>
 </context>
 <context>
@@ -1421,75 +1421,75 @@
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="58"/>
         <source>Remove</source>
-        <translation >Aýyr</translation>
+        <translation>Aýyr</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="71"/>
         <source>Use as virtual camera</source>
-        <translation >Wirtual kamera hökmünde ulan</translation>
+        <translation>Wirtual kamera hökmünde ulan</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="78"/>
         <source>Use the network camera as a virtual camera</source>
-        <translation >Tor kamerasyny wirtual kamera hökmünde ulan</translation>
+        <translation>Tor kamerasyny wirtual kamera hökmünde ulan</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="94"/>
         <source>HTTP port</source>
-        <translation >HTTP porty</translation>
+        <translation>HTTP porty</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="121"/>
         <source>RTSP port</source>
-        <translation >RTSP porty</translation>
+        <translation>RTSP porty</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="149"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="166"/>
         <source>Resource name</source>
-        <translation >Resursyň ady</translation>
+        <translation>Resursyň ady</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="189"/>
         <source>Enable authentication</source>
-        <translation >Hakykylygyny tassyklamagy işjeňleşdir</translation>
+        <translation>Hakykylygyny tassyklamagy işjeňleşdir</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="206"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="219"/>
         <source>User</source>
-        <translation >Ulanyjy</translation>
+        <translation>Ulanyjy</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="237"/>
         <location filename="../qml/LocalStreamingOptions.qml" line="250"/>
         <source>Password</source>
-        <translation >Parol</translation>
+        <translation>Parol</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="271"/>
         <source>Streaming URL</source>
-        <translation >Akym URL-si</translation>
+        <translation>Akym URL-si</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="290"/>
         <source>Open URL in the webbrowser</source>
-        <translation >URL-ni web brauzerde aç</translation>
+        <translation>URL-ni web brauzerde aç</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="297"/>
         <source>Copy</source>
-        <translation >Göçür</translation>
+        <translation>Göçür</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="309"/>
         <source>Copy the URL to the clipboard</source>
-        <translation >URL-ni gysgyja göçür</translation>
+        <translation>URL-ni gysgyja göçür</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="317"/>
         <source>Advanced options</source>
-        <translation >Giňişleýin sazlamalar</translation>
+        <translation>Giňişleýin sazlamalar</translation>
     </message>
 </context>
 <context>
@@ -1520,12 +1520,12 @@
     <message>
         <location filename="../qml/MainPanel.qml" line="32"/>
         <source>Canvas effects</source>
-        <translation >Iş meýdançasynyň effektleri</translation>
+        <translation>Iş meýdançasynyň effektleri</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="33"/>
         <source>Source effects</source>
-        <translation >Çeşme effektleri</translation>
+        <translation>Çeşme effektleri</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="35"/>
@@ -1545,7 +1545,7 @@
     <message>
         <location filename="../qml/MainPanel.qml" line="41"/>
         <source>Network Camera Options</source>
-        <translation >Tor kamerasynyň sazlamalary</translation>
+        <translation>Tor kamerasynyň sazlamalary</translation>
     </message>
     <message>
         <location filename="../qml/MainPanel.qml" line="42"/>
@@ -1617,7 +1617,7 @@
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="153"/>
         <source>Open externally</source>
-        <translation >Daşarky programmada aç</translation>
+        <translation>Daşarky programmada aç</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="158"/>
@@ -1637,17 +1637,17 @@
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="486"/>
         <source>Confirm delete</source>
-        <translation >Pozmagy tassykla</translation>
+        <translation>Pozmagy tassykla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="494"/>
         <source>Delete this picture permanently?</source>
-        <translation >Bu surat hemişelik pozulsynmy?</translation>
+        <translation>Bu surat hemişelik pozulsynmy?</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Lib/share/qml/AkControls/MediaViewerDialog.qml" line="501"/>
         <source>This action can&apos;t be undone.</source>
-        <translation >Bu hereketi yzyna gaýtaryp bolmaýar.</translation>
+        <translation>Bu hereketi yzyna gaýtaryp bolmaýar.</translation>
     </message>
 </context>
 <context>
@@ -1716,715 +1716,715 @@
         <location filename="../../../libAvKys/ExtraPlugins/Aging/src/aging.cpp" line="25"/>
         <source>Aging</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Aging)</extracomment>
-        <translation >Garratma</translation>
+        <translation>Garratma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AnalogTV/src/analogtv.cpp" line="25"/>
         <source>Analog TV</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AnalogTV)</extracomment>
-        <translation >Analog telewideniýe</translation>
+        <translation>Analog telewideniýe</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/src/audiometer.cpp" line="25"/>
         <source>Audio Level Meter</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioMeter)</extracomment>
-        <translation >Ses derejesiniň ölçeýjisi</translation>
+        <translation>Ses derejesiniň ölçeýjisi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/src/audiowarp.cpp" line="25"/>
         <source>Audio Radial Warp</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioWarp)</extracomment>
-        <translation >Radial ses deformasiýasy</translation>
+        <translation>Radial ses deformasiýasy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cartoon/src/cartoon.cpp" line="25"/>
         <source>Cartoonify</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cartoon)</extracomment>
-        <translation >Multfilm görnüşine öwür</translation>
+        <translation>Multfilm görnüşine öwür</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Charify/src/charify.cpp" line="27"/>
         <source>ASCII art</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Charify)</extracomment>
-        <translation >ASCII sungaty</translation>
+        <translation>ASCII sungaty</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cinema/src/cinema.cpp" line="25"/>
         <source>Cinema</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cinema)</extracomment>
-        <translation >Kino</translation>
+        <translation>Kino</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorFilter/src/colorfilter.cpp" line="25"/>
         <source>Color Filter</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorFilter)</extracomment>
-        <translation >Reňk süzgüji</translation>
+        <translation>Reňk süzgüji</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorKey/src/colorkey.cpp" line="27"/>
         <source>Color Key</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorKey)</extracomment>
-        <translation >Reňk açary</translation>
+        <translation>Reňk açary</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorReplace/src/colorreplace.cpp" line="25"/>
         <source>Replace Color</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorReplace)</extracomment>
-        <translation >Reňki çalyş</translation>
+        <translation>Reňki çalyş</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorTap/src/colortap.cpp" line="25"/>
         <source>Color from Palette</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorTap)</extracomment>
-        <translation >Palitradan reňk</translation>
+        <translation>Palitradan reňk</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ColorTransform/src/colortransform.cpp" line="25"/>
         <source>Color Matrix Transform</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ColorTransform)</extracomment>
-        <translation >Reňk matrisasyny özgert</translation>
+        <translation>Reňk matrisasyny özgert</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Convolve/src/convolve.cpp" line="25"/>
         <source>Convolve Matrix</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Convolve)</extracomment>
-        <translation >Konwolýusiýa matrisasy</translation>
+        <translation>Konwolýusiýa matrisasy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/src/cube.cpp" line="25"/>
         <source>Cube</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Cube)</extracomment>
-        <translation >Kub</translation>
+        <translation>Kub</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DelayGrab/src/delaygrab.cpp" line="27"/>
         <source>Delay Grab</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/DelayGrab)</extracomment>
-        <translation >Surat almagy gijikdir</translation>
+        <translation>Surat almagy gijikdir</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Denoise/src/denoise.cpp" line="25"/>
         <source>Denoise</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Denoise)</extracomment>
-        <translation >Şowhuny aýyr</translation>
+        <translation>Şowhuny aýyr</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Dice/src/dice.cpp" line="25"/>
         <source>Dice</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Dice)</extracomment>
-        <translation >Kublar</translation>
+        <translation>Kublar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/src/discoball.cpp" line="25"/>
         <source>Disco Ball</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/DiscoBall)</extracomment>
-        <translation >Disko şary</translation>
+        <translation>Disko şary</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Distort/src/distort.cpp" line="25"/>
         <source>Distort</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Distort)</extracomment>
-        <translation >Ýoý</translation>
+        <translation>Ýoý</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Dizzy/src/dizzy.cpp" line="25"/>
         <source>Stoned</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Dizzy)</extracomment>
-        <translation >Serhoş</translation>
+        <translation>Serhoş</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Equalize/src/equalize.cpp" line="25"/>
         <source>Equalize</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Equalize)</extracomment>
-        <translation >Deňle</translation>
+        <translation>Deňle</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/src/facedetect.cpp" line="27"/>
         <source>Face Detection</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FaceDetect)</extracomment>
-        <translation >Ýüzi anykla</translation>
+        <translation>Ýüzi anykla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceTrack/src/facetrack.cpp" line="25"/>
         <source>Face Tracking</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FaceTrack)</extracomment>
-        <translation >Ýüzi yzarla</translation>
+        <translation>Ýüzi yzarla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FalseColor/src/falsecolor.cpp" line="25"/>
         <source>False Color</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FalseColor)</extracomment>
-        <translation >Ýalan reňk</translation>
+        <translation>Ýalan reňk</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/src/fire.cpp" line="27"/>
         <source>Fire</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Fire)</extracomment>
-        <translation >Ot</translation>
+        <translation>Ot</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FrameOverlap/src/frameoverlap.cpp" line="25"/>
         <source>Kung Fu Master</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FrameOverlap)</extracomment>
-        <translation >Kung-fu ussady</translation>
+        <translation>Kung-fu ussady</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/src/freezeframe.cpp" line="27"/>
         <source>Freeze Frame</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/FreezeFrame)</extracomment>
-        <translation >Kadr doňdur</translation>
+        <translation>Kadr doňdur</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/src/glitch.cpp" line="25"/>
         <source>Glitch</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Glitch)</extracomment>
-        <translation >Sanly näsazlyk</translation>
+        <translation>Sanly näsazlyk</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Halftone/src/halftone.cpp" line="25"/>
         <source>Dithering</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Halftone)</extracomment>
-        <translation >Ditering</translation>
+        <translation>Ditering</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Hypnotic/src/hypnotic.cpp" line="27"/>
         <source>Hypnotic</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Hypnotic)</extracomment>
-        <translation >Gipnotik</translation>
+        <translation>Gipnotik</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Implode/src/implode.cpp" line="25"/>
         <source>Implode</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Implode)</extracomment>
-        <translation >Içine çökdür</translation>
+        <translation>Içine çökdür</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/src/kaleidoscope.cpp" line="25"/>
         <source>Kaleidoscope</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Kaleidoscope)</extracomment>
-        <translation >Kaleýdoskop</translation>
+        <translation>Kaleýdoskop</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/src/lensdistortion.cpp" line="25"/>
         <source>Lens Distortion</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/LensDistortion)</extracomment>
-        <translation >Obýektiwiň ýoýulmasy</translation>
+        <translation>Obýektiwiň ýoýulmasy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Life/src/life.cpp" line="25"/>
         <source>Life Game</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Life)</extracomment>
-        <translation >Durmuş oýny</translation>
+        <translation>Durmuş oýny</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LocalStreaming/ffmpeg/src/localstreamingffmpeg.cpp" line="25"/>
         <source>Local video streaming using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (LocalStreaming/Framework/FFmpegLocal)</extracomment>
-        <translation >FFmpeg arkaly ýerli wideo akymy</translation>
+        <translation>FFmpeg arkaly ýerli wideo akymy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Matrix/src/matrix.cpp" line="25"/>
         <source>Matrix</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Matrix)</extracomment>
-        <translation >Matrisа</translation>
+        <translation>Matrisа</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/MatrixTransform/src/matrixtransform.cpp" line="25"/>
         <source>Matrix Transform</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/MatrixTransform)</extracomment>
-        <translation >Matrisany özgert</translation>
+        <translation>Matrisany özgert</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Nervous/src/nervous.cpp" line="25"/>
         <source>Nervous</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Nervous)</extracomment>
-        <translation >Aljyraňňy</translation>
+        <translation>Aljyraňňy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/OilPaint/src/oilpaint.cpp" line="25"/>
         <source>Oil Paint</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/OilPaint)</extracomment>
-        <translation >Ýagly boýag</translation>
+        <translation>Ýagly boýag</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Otsu/src/otsu.cpp" line="25"/>
         <source>Otsu threshold</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Otsu)</extracomment>
-        <translation >Otsu bosagasy</translation>
+        <translation>Otsu bosagasy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Photocopy/src/photocopy.cpp" line="25"/>
         <source>PhotoCopy</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/PhotoCopy)</extracomment>
-        <translation >Fotokopiýa</translation>
+        <translation>Fotokopiýa</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Quark/src/quark.cpp" line="25"/>
         <source>Quark</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Quark)</extracomment>
-        <translation >Kwark</translation>
+        <translation>Kwark</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/src/radar.cpp" line="25"/>
         <source>Radar</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Radar)</extracomment>
-        <translation >Radar</translation>
+        <translation>Radar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radiactive/src/radiactive.cpp" line="27"/>
         <source>Radiactivity</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Radiactive)</extracomment>
-        <translation >Radioaktiwlik</translation>
+        <translation>Radioaktiwlik</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Ripple/src/ripple.cpp" line="27"/>
         <source>Water</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Ripple)</extracomment>
-        <translation >Suw</translation>
+        <translation>Suw</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Saturated/src/saturated.cpp" line="25"/>
         <source>Saturated Colors</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Saturated)</extracomment>
-        <translation >Doygun reňkler</translation>
+        <translation>Doygun reňkler</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/ScanLines/src/scanlines.cpp" line="25"/>
         <source>Scan Lines</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ScanLines)</extracomment>
-        <translation >Skanirleme çyzyklary</translation>
+        <translation>Skanirleme çyzyklary</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/src/shagadelic.cpp" line="25"/>
         <source>Psychedelic</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Shagadelic)</extracomment>
-        <translation >Psihodelik</translation>
+        <translation>Psihodelik</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Streaming/ffmpeg/src/videostreamingffmpeg.cpp" line="25"/>
         <source>FFmpeg video streaming</source>
         <extracomment>Name of the plugin or video effect (VideoStreaming/Framework/FFmpeg)</extracomment>
-        <translation >FFmpeg wideo akymy</translation>
+        <translation>FFmpeg wideo akymy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Swirl/src/swirl.cpp" line="25"/>
         <source>Swirl</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Swirl)</extracomment>
-        <translation >Aýlaw</translation>
+        <translation>Aýlaw</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/src/temple.cpp" line="25"/>
         <source>Temple</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Temple)</extracomment>
-        <translation >Temple</translation>
+        <translation>Temple</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/src/tetromino.cpp" line="25"/>
         <source>Tetromino</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Tetromino)</extracomment>
-        <translation >Tetromino</translation>
+        <translation>Tetromino</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Warhol/src/warhol.cpp" line="25"/>
         <source>Warhol</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Warhol)</extracomment>
-        <translation >Warhol</translation>
+        <translation>Warhol</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Warp/src/warp.cpp" line="25"/>
         <source>Warp</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Warp)</extracomment>
-        <translation >Deformasiýa</translation>
+        <translation>Deformasiýa</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/src/wave.cpp" line="25"/>
         <source>Wave</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Wave)</extracomment>
-        <translation >Tolkun</translation>
+        <translation>Tolkun</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AdjustHSL/src/adjusthsl.cpp" line="25"/>
         <source>Adjust HSL</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AdjustHSL)</extracomment>
-        <translation >HSL sazla</translation>
+        <translation>HSL sazla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AspectRatio/src/aspectratio.cpp" line="25"/>
         <source>Aspect ratio</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AspectRatio)</extracomment>
-        <translation >Taraplaryň gatnaşygy</translation>
+        <translation>Taraplaryň gatnaşygy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/alsa/src/plugin.cpp" line="25"/>
         <source>Capture audio using ALSA</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/ALSA)</extracomment>
-        <translation >ALSA arkaly ses al</translation>
+        <translation>ALSA arkaly ses al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/androidaudio/src/plugin.cpp" line="25"/>
         <source>Play and capture audio using Android JNI Audio API</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/AndroidJNI)</extracomment>
-        <translation >Android JNI Audio API arkaly sesi çal we al</translation>
+        <translation>Android JNI Audio API arkaly sesi çal we al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/audiodevice.cpp" line="25"/>
         <source>Capture audio from system devices</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice)</extracomment>
-        <translation >Ulgam enjamlaryndan ses al</translation>
+        <translation>Ulgam enjamlaryndan ses al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/ndkaudio/src/plugin.cpp" line="25"/>
         <source>Play and capture audio using Android NDK Audio API</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/NDKAudio)</extracomment>
-        <translation >Android NDK Audio API arkaly sesi çal we al</translation>
+        <translation>Android NDK Audio API arkaly sesi çal we al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/pipewire/src/plugin.cpp" line="27"/>
         <source>Capture audio using PipeWire</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PipeWire)</extracomment>
-        <translation >PipeWire arkaly ses al</translation>
+        <translation>PipeWire arkaly ses al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/portaudio/src/plugin.cpp" line="25"/>
         <source>Capture audio using PortAudio</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PortAudio)</extracomment>
-        <translation >PortAudio arkaly ses al</translation>
+        <translation>PortAudio arkaly ses al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/pulseaudio/src/plugin.cpp" line="25"/>
         <source>Capture audio using PulseAudio</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PulseAudio)</extracomment>
-        <translation >PulseAudio arkaly ses al</translation>
+        <translation>PulseAudio arkaly ses al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/wasapi/src/plugin.cpp" line="25"/>
         <source>Capture audio using WASAPI</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/WASAPI)</extracomment>
-        <translation >WASAPI arkaly ses al</translation>
+        <translation>WASAPI arkaly ses al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Blur/src/blur.cpp" line="25"/>
         <source>Blur</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Blur)</extracomment>
-        <translation >Bulandyr</translation>
+        <translation>Bulandyr</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ChangeHSL/src/changehsl.cpp" line="25"/>
         <source>HSL Transform</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ChangeHSL)</extracomment>
-        <translation >HSL özgertmesi</translation>
+        <translation>HSL özgertmesi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Audio/Encoders/ffmpeg/src/audioencoderffmpeg.cpp" line="25"/>
         <source>FFmpeg audio encoders</source>
         <extracomment>Name of the plugin or video effect (AudioEncoder/Framework/FFmpeg)</extracomment>
-        <translation >FFmpeg ses kodlaýjylary</translation>
+        <translation>FFmpeg ses kodlaýjylary</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Format/Muxers/ffmpeg/src/videomuxerffmpeg.cpp" line="25"/>
         <source>FFmpeg video muxer</source>
         <extracomment>Name of the plugin or video effect (VideoMuxer/Framework/FFmpeg)</extracomment>
-        <translation >FFmpeg wideo multipleksory</translation>
+        <translation>FFmpeg wideo multipleksory</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Video/Encoders/ffmpeg/src/videoencoderffmpeg.cpp" line="25"/>
         <source>FFmpeg video encoders</source>
         <extracomment>Name of the plugin or video effect (VideoEncoder/Framework/FFmpeg)</extracomment>
-        <translation >FFmpeg wideo kodlaýjylary</translation>
+        <translation>FFmpeg wideo kodlaýjylary</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/src/colorsrc.cpp" line="25"/>
         <source>Use a solid color as a source</source>
         <extracomment>Name of the plugin or video effect (VideoSource/ColorSrc)</extracomment>
-        <translation >Bir reňki çeşme hökmünde ulan</translation>
+        <translation>Bir reňki çeşme hökmünde ulan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Contrast/src/contrast.cpp" line="25"/>
         <source>Contrast</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Contrast)</extracomment>
-        <translation >Kontrast</translation>
+        <translation>Kontrast</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Crop/src/crop.cpp" line="25"/>
         <source>Crop</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Crop)</extracomment>
-        <translation >Kes</translation>
+        <translation>Kes</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/desktopcapture.cpp" line="25"/>
         <source>Capture video frames from the screen</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture)</extracomment>
-        <translation >Ekrandan wideo kadrlaryny al</translation>
+        <translation>Ekrandan wideo kadrlaryny al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/ffmpeg/src/plugin.cpp" line="27"/>
         <source>Capture screen using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/FFmpeg)</extracomment>
-        <translation >FFmpeg arkaly ekrany al</translation>
+        <translation>FFmpeg arkaly ekrany al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/pipewire/src/plugin.cpp" line="28"/>
         <source>Capture screen using PipeWire framework</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/PipeWire)</extracomment>
-        <translation >PipeWire çarçuwasy arkaly ekrany al</translation>
+        <translation>PipeWire çarçuwasy arkaly ekrany al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/qtscreen/src/plugin.cpp" line="25"/>
         <source>Capture screen using Qt framework</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/QtScreen)</extracomment>
-        <translation >Qt çarçuwasy arkaly ekrany al</translation>
+        <translation>Qt çarçuwasy arkaly ekrany al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/wlroots/src/plugin.cpp" line="29"/>
         <source>Capture screen on wlroots-based Wayland compositors using wlr-screencopy protocol</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/wlroots)</extracomment>
-        <translation >wlr-screencopy protokoly arkaly wlroots esasly Wayland kompozitorlarynda ekrany al</translation>
+        <translation>wlr-screencopy protokoly arkaly wlroots esasly Wayland kompozitorlarynda ekrany al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/DesktopCapture/src/xlib/src/plugin.cpp" line="31"/>
         <source>Capture screen using Xlib</source>
         <extracomment>Name of the plugin or video effect (VideoSource/DesktopCapture/Impl/Xlib)</extracomment>
-        <translation >Xlib arkaly ekrany al</translation>
+        <translation>Xlib arkaly ekrany al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Edge/src/edge.cpp" line="25"/>
         <source>Edge Detection</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Edge)</extracomment>
-        <translation >Gyralary anykla</translation>
+        <translation>Gyralary anykla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Emboss/src/emboss.cpp" line="25"/>
         <source>Emboss</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Emboss)</extracomment>
-        <translation >Relýef</translation>
+        <translation>Relýef</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/FillAudioGaps/src/fillaudiogaps.cpp" line="25"/>
         <source>Fill audio frames with the missing samples</source>
         <extracomment>Name of the plugin or video effect (AudioFilter/FillAudioGaps)</extracomment>
-        <translation >Ses kadrlaryny ýetmeýän nusgalar bilen doldur</translation>
+        <translation>Ses kadrlaryny ýetmeýän nusgalar bilen doldur</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Flip/src/flip.cpp" line="25"/>
         <source>Flip</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Flip)</extracomment>
-        <translation >Ters öwür</translation>
+        <translation>Ters öwür</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Gamma/src/gamma.cpp" line="25"/>
         <source>Gamma</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Gamma)</extracomment>
-        <translation >Gamma</translation>
+        <translation>Gamma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/GrayScale/src/grayscale.cpp" line="25"/>
         <source>Black &amp; White</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/GrayScale)</extracomment>
-        <translation >Ak-gara</translation>
+        <translation>Ak-gara</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ImageSrc/src/imagesrc.cpp" line="25"/>
         <source>Use a static picture as a source</source>
         <extracomment>Name of the plugin or video effect (VideoSource/ImageSrc)</extracomment>
-        <translation >Statik suraty çeşme hökmünde ulan</translation>
+        <translation>Statik suraty çeşme hökmünde ulan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Invert/src/invert.cpp" line="25"/>
         <source>Invert</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Invert)</extracomment>
-        <translation >Tersine öwür</translation>
+        <translation>Tersine öwür</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/MultiSrc/src/ffmpeg/src/plugin.cpp" line="25"/>
         <source>Capture video and audio from a file using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (MultimediaSource/MultiSrc/Impl/FFmpeg)</extracomment>
-        <translation >FFmpeg arkaly faýldan wideo we ses al</translation>
+        <translation>FFmpeg arkaly faýldan wideo we ses al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/MultiSrc/src/multisrc.cpp" line="25"/>
         <source>Capture video and audio from a file</source>
         <extracomment>Name of the plugin or video effect (MultimediaSource/MultiSrc)</extracomment>
-        <translation >Faýldan wideo we ses al</translation>
+        <translation>Faýldan wideo we ses al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Normalize/src/normalize.cpp" line="25"/>
         <source>Normalize</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Normalize)</extracomment>
-        <translation >Kadalaşdyr</translation>
+        <translation>Kadalaşdyr</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/PacketSync/src/packetsync.cpp" line="25"/>
         <source>Sort audio and video packets in time</source>
         <extracomment>Name of the plugin or video effect (Utils/PacketSync)</extracomment>
-        <translation >Ses we wideo paketlerini wagt boýunça tertiple</translation>
+        <translation>Ses we wideo paketlerini wagt boýunça tertiple</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Pixelate/src/pixelate.cpp" line="25"/>
         <source>Pixelate</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Pixelate)</extracomment>
-        <translation >Pikselleşdir</translation>
+        <translation>Pikselleşdir</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="25"/>
         <source>AVX optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/AVX)</extracomment>
-        <translation >Esasy kitaphana üçin AVX optimizasiýalary</translation>
+        <translation>Esasy kitaphana üçin AVX optimizasiýalary</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="27"/>
         <source>AVX2 optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/AVX2)</extracomment>
-        <translation >Esasy kitaphana üçin AVX2 optimizasiýalary</translation>
+        <translation>Esasy kitaphana üçin AVX2 optimizasiýalary</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="29"/>
         <source>MMX optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/MMX)</extracomment>
-        <translation >Esasy kitaphana üçin MMX optimizasiýalary</translation>
+        <translation>Esasy kitaphana üçin MMX optimizasiýalary</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="31"/>
         <source>NEON optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/NEON)</extracomment>
-        <translation >Esasy kitaphana üçin NEON optimizasiýalary</translation>
+        <translation>Esasy kitaphana üçin NEON optimizasiýalary</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="33"/>
         <source>RISC-V Vector Extension optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/RVV)</extracomment>
-        <translation >Esasy kitaphana üçin RISC-V Vector Extension optimizasiýalary</translation>
+        <translation>Esasy kitaphana üçin RISC-V Vector Extension optimizasiýalary</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="35"/>
         <source>SSE optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE)</extracomment>
-        <translation >Esasy kitaphana üçin SSE optimizasiýalary</translation>
+        <translation>Esasy kitaphana üçin SSE optimizasiýalary</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="37"/>
         <source>SSE2 optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE2)</extracomment>
-        <translation >Esasy kitaphana üçin SSE2 optimizasiýalary</translation>
+        <translation>Esasy kitaphana üçin SSE2 optimizasiýalary</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="39"/>
         <source>SSE4.1 optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SSE4.1)</extracomment>
-        <translation >Esasy kitaphana üçin SSE4.1 optimizasiýalary</translation>
+        <translation>Esasy kitaphana üçin SSE4.1 optimizasiýalary</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="41"/>
         <source>SVE optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/SVE)</extracomment>
-        <translation >Esasy kitaphana üçin SVE optimizasiýalary</translation>
+        <translation>Esasy kitaphana üçin SVE optimizasiýalary</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SwapRB/src/swaprb.cpp" line="25"/>
         <source>Swap red and blue</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/SwapRB)</extracomment>
-        <translation >Gyzyl we gök reňkleri çalyş</translation>
+        <translation>Gyzyl we gök reňkleri çalyş</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Temperature/src/temperature.cpp" line="25"/>
         <source>Temperature</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Temperature)</extracomment>
-        <translation >Reňk temperaturasy</translation>
+        <translation>Reňk temperaturasy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/src/textsrc.cpp" line="27"/>
         <source>Use styled text as a source</source>
         <extracomment>Name of the plugin or video effect (VideoSource/TextSrc)</extracomment>
-        <translation >Bezelen teksti çeşme hökmünde ulan</translation>
+        <translation>Bezelen teksti çeşme hökmünde ulan</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/androidcamera/src/plugin.cpp" line="25"/>
         <source>Capture video using Android JNI Camera API</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/AndroidJNI)</extracomment>
-        <translation >Android JNI Camera API arkaly wideo al</translation>
+        <translation>Android JNI Camera API arkaly wideo al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/dshow/src/plugin.cpp" line="25"/>
         <source>Capture video using DirectShow</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/DirectShow)</extracomment>
-        <translation >DirectShow arkaly wideo al</translation>
+        <translation>DirectShow arkaly wideo al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/mediafoundation/src/plugin.cpp" line="25"/>
         <source>Capture video using Microsoft Media Foundation</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/MicrosoftMediaFoundation)</extracomment>
-        <translation >Microsoft Media Foundation arkaly wideo al</translation>
+        <translation>Microsoft Media Foundation arkaly wideo al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/ndkcamera/src/plugin.cpp" line="25"/>
         <source>Capture video using Android NDK Camera API</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/AndroidNDK)</extracomment>
-        <translation >Android NDK Camera API arkaly wideo al</translation>
+        <translation>Android NDK Camera API arkaly wideo al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/pipewire/src/plugin.cpp" line="27"/>
         <source>Capture video using PipeWire</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/PipeWire)</extracomment>
-        <translation >PipeWire arkaly wideo al</translation>
+        <translation>PipeWire arkaly wideo al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/qtcamera/src/plugin.cpp" line="25"/>
         <source>Capture camera using Qt framework</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/QtCamera)</extracomment>
-        <translation >Qt çarçuwasy arkaly kameradan al</translation>
+        <translation>Qt çarçuwasy arkaly kameradan al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/v4l2sys/src/plugin.cpp" line="25"/>
         <source>Capture video using V4L2</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/V4L2)</extracomment>
-        <translation >V4L2 arkaly wideo al</translation>
+        <translation>V4L2 arkaly wideo al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/v4l2sys/src/plugin.cpp" line="27"/>
         <source>Capture video using V4L2 with wrapper library</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/libV4L2)</extracomment>
-        <translation >Wrapper kitaphanasy bilen V4L2 arkaly wideo al</translation>
+        <translation>Wrapper kitaphanasy bilen V4L2 arkaly wideo al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/convert/ffmpeg/src/plugin.cpp" line="25"/>
         <source>Convert video frames using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Convert/FFmpeg)</extracomment>
-        <translation >FFmpeg arkaly wideo kadrlaryny öwür</translation>
+        <translation>FFmpeg arkaly wideo kadrlaryny öwür</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/videocapture.cpp" line="25"/>
         <source>Capture video from a camera</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture)</extracomment>
-        <translation >Kameradan wideo al</translation>
+        <translation>Kameradan wideo al</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Vignette/src/vignette.cpp" line="25"/>
         <source>Vignette</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Vignette)</extracomment>
-        <translation >Winýetka</translation>
+        <translation>Winýetka</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/akvcam/src/plugin.cpp" line="25"/>
         <source>Create a virtual camera using akvcam driver</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera/Impl/AkVCam)</extracomment>
-        <translation >akvcam draýweri arkaly wirtual kamera döret</translation>
+        <translation>akvcam draýweri arkaly wirtual kamera döret</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/v4l2lb/src/plugin.cpp" line="25"/>
         <source>Create a virtual camera using v4l2loopback driver</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera/Impl/v4l2loopback)</extracomment>
-        <translation >v4l2loopback draýweri arkaly wirtual kamera döret</translation>
+        <translation>v4l2loopback draýweri arkaly wirtual kamera döret</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VirtualCamera/src/virtualcamera.cpp" line="27"/>
         <source>Create a virtual camera to share with other programs</source>
         <extracomment>Name of the plugin or video effect (VideoSink/VirtualCamera)</extracomment>
-        <translation >Beýleki programmalar bilen paýlaşmak üçin wirtual kamera döret</translation>
+        <translation>Beýleki programmalar bilen paýlaşmak üçin wirtual kamera döret</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/src/zoom.cpp" line="25"/>
         <source>Zoom</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Zoom)</extracomment>
-        <translation >Ulalt</translation>
+        <translation>Ulalt</translation>
     </message>
 </context>
 <context>
@@ -2650,17 +2650,17 @@
     <message>
         <location filename="../../src/videolayer.cpp" line="1409"/>
         <source>Text</source>
-        <translation >Tekst</translation>
+        <translation>Tekst</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="184"/>
         <source>Cannot create %1</source>
-        <translation >%1 döredip bolmaýar</translation>
+        <translation>%1 döredip bolmaýar</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="200"/>
         <source>Cannot make %1 executable</source>
-        <translation >%1 faýlyny ýerine ýetirilýän edip bolmaýar</translation>
+        <translation>%1 faýlyny ýerine ýetirilýän edip bolmaýar</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="213"/>
@@ -2668,112 +2668,112 @@
         <location filename="../../src/dailybuildinstaller.cpp" line="276"/>
         <location filename="../../src/dailybuildinstaller.cpp" line="293"/>
         <source>Cannot start the installer %1</source>
-        <translation >%1 gurnaýjysyny başlap bolmaýar</translation>
+        <translation>%1 gurnaýjysyny başlap bolmaýar</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="236"/>
         <source>Cannot share %1 with the installer</source>
-        <translation >%1 faýlyny gurnaýjy bilen paýlaşyp bolmaýar</translation>
+        <translation>%1 faýlyny gurnaýjy bilen paýlaşyp bolmaýar</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="303"/>
         <source>Cannot find %1</source>
-        <translation >%1 tapylmady</translation>
+        <translation>%1 tapylmady</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="169"/>
         <source>Invalid download address</source>
-        <translation >Ýükleme salgysy nädogry</translation>
+        <translation>Ýükleme salgysy nädogry</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="176"/>
         <source>You are not signed in</source>
-        <translation >Siz ulgama girmediňiz</translation>
+        <translation>Siz ulgama girmediňiz</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="235"/>
         <source>Cannot write the downloaded file: %1</source>
-        <translation >Ýüklenen faýly ýazyp bolmaýar: %1</translation>
+        <translation>Ýüklenen faýly ýazyp bolmaýar: %1</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="242"/>
         <source>The file is too large</source>
-        <translation >Faýl örän uly</translation>
+        <translation>Faýl örän uly</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="268"/>
         <source>Invalid redirection</source>
-        <translation >Nädogry gönükdirme</translation>
+        <translation>Nädogry gönükdirme</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="275"/>
         <source>Refusing an insecure redirection</source>
-        <translation >Howpsuz däl gönükdirmä rugsat berilmeýär</translation>
+        <translation>Howpsuz däl gönükdirmä rugsat berilmeýär</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="288"/>
         <source>Your account has no access to this build</source>
-        <translation >Hasabyňyzda bu ýygnama girmek hukugy ýok</translation>
+        <translation>Hasabyňyzda bu ýygnama girmek hukugy ýok</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="301"/>
         <source>The downloaded file has an unexpected size</source>
-        <translation >Ýüklenen faýlyň ölçegi garaşylýandan tapawutly</translation>
+        <translation>Ýüklenen faýlyň ölçegi garaşylýandan tapawutly</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="311"/>
         <source>The downloaded file is corrupt (checksum mismatch)</source>
-        <translation >Ýüklenen faýl zaýalanan (barlag jemi gabat gelenok)</translation>
+        <translation>Ýüklenen faýl zaýalanan (barlag jemi gabat gelenok)</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="323"/>
         <source>Cannot save the file as %1</source>
-        <translation >Faýly %1 hökmünde saklap bolmaýar</translation>
+        <translation>Faýly %1 hökmünde saklap bolmaýar</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="333"/>
         <location filename="../../src/githubauth.cpp" line="389"/>
         <source>The code expired, please try again</source>
-        <translation >Koduň möhleti gutardy, täzeden synanyşyň</translation>
+        <translation>Koduň möhleti gutardy, täzeden synanyşyň</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="369"/>
         <location filename="../../src/githubauth.cpp" line="418"/>
         <location filename="../../src/githubdailybuilds.cpp" line="420"/>
         <source>Invalid response from GitHub</source>
-        <translation >GitHub-dan nädogry jogap alyndy</translation>
+        <translation>GitHub-dan nädogry jogap alyndy</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="392"/>
         <source>Authorization was denied</source>
-        <translation >Rugsat ret edildi</translation>
+        <translation>Rugsat ret edildi</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="427"/>
         <source>The daily build for this platform is not available right now</source>
-        <translation >Bu platforma üçin gündelik ýygnama häzir elýeterli däl</translation>
+        <translation>Bu platforma üçin gündelik ýygnama häzir elýeterli däl</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="456"/>
         <location filename="../../src/githubdailybuilds.cpp" line="532"/>
         <source>Your GitHub session expired, please sign in again</source>
-        <translation >GitHub sessiýaňyzyň möhleti gutardy, täzeden giriň</translation>
+        <translation>GitHub sessiýaňyzyň möhleti gutardy, täzeden giriň</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="465"/>
         <source>GitHub rate limit reached, try again later</source>
-        <translation >GitHub isleg çägine ýetildi, soňrak synanyşyň</translation>
+        <translation>GitHub isleg çägine ýetildi, soňrak synanyşyň</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="468"/>
         <location filename="../../src/githubdailybuilds.cpp" line="476"/>
         <source>Your account has no access to the daily builds</source>
-        <translation >Hasabyňyzda gündelik ýygnamalara girmek hukugy ýok</translation>
+        <translation>Hasabyňyzda gündelik ýygnamalara girmek hukugy ýok</translation>
     </message>
     <message>
         <location filename="../../src/dailybuilds.cpp" line="416"/>
         <source>Allow Webcamoid to install apps in the Android settings that just opened, then try again.</source>
-        <translation >Täze açylan Android sazlamalarynda Webcamoid-e programmalary gurnamaga rugsat beriň we täzeden synanyşyň.</translation>
+        <translation>Täze açylan Android sazlamalarynda Webcamoid-e programmalary gurnamaga rugsat beriň we täzeden synanyşyň.</translation>
     </message>
 </context>
 <context>
@@ -3129,243 +3129,243 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="118"/>
         <source>%1 MB</source>
-        <translation >%1 MB</translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="123"/>
         <source>Built on %1</source>
-        <translation >%1 senesinde ýygnaldy</translation>
+        <translation>%1 senesinde ýygnaldy</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="127"/>
         <source>commit %1</source>
-        <translation >commit %1</translation>
+        <translation>commit %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="144"/>
         <source>Downloading...</source>
-        <translation >Ýüklenýär...</translation>
+        <translation>Ýüklenýär...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="148"/>
         <source>Update ready to install</source>
-        <translation >Täzelenme gurnamaga taýýar</translation>
+        <translation>Täzelenme gurnamaga taýýar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="149"/>
         <source>Download ready</source>
-        <translation >Ýükleme taýýar</translation>
+        <translation>Ýükleme taýýar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="153"/>
         <source>A newer daily build was skipped</source>
-        <translation >Has täze gündelik ýygnama geçildi</translation>
+        <translation>Has täze gündelik ýygnama geçildi</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="154"/>
         <source>New daily build available</source>
-        <translation >Täze gündelik ýygnama elýeterli</translation>
+        <translation>Täze gündelik ýygnama elýeterli</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="157"/>
         <source>You have the latest daily build</source>
-        <translation >Sizde iň soňky gündelik ýygnama bar</translation>
+        <translation>Sizde iň soňky gündelik ýygnama bar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="160"/>
         <source>You are using a build newer than the daily build</source>
-        <translation >Siz gündelik ýygnamadan has täze ýygnamany ulanýarsyňyz</translation>
+        <translation>Siz gündelik ýygnamadan has täze ýygnamany ulanýarsyňyz</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="162"/>
         <source>Latest daily build</source>
-        <translation >Iň soňky gündelik ýygnama</translation>
+        <translation>Iň soňky gündelik ýygnama</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="169"/>
         <source>Never</source>
-        <translation >Hiç haçan</translation>
+        <translation>Hiç haçan</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="213"/>
         <source>Update channel</source>
-        <translation >Täzelenme kanaly</translation>
+        <translation>Täzelenme kanaly</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="222"/>
         <source>Stable releases</source>
-        <translation >Durnukly neşirler</translation>
+        <translation>Durnukly neşirler</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="230"/>
         <source>Recommended for most people. Available to everyone.</source>
-        <translation >Köp ulanyjy üçin maslahat berilýär. Hemmeler üçin elýeterli.</translation>
+        <translation>Köp ulanyjy üçin maslahat berilýär. Hemmeler üçin elýeterli.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="247"/>
         <source>Daily builds</source>
-        <translation >Gündelik ýygnamalar</translation>
+        <translation>Gündelik ýygnamalar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="280"/>
         <source>Sponsors</source>
-        <translation >Hemaýatkärler</translation>
+        <translation>Hemaýatkärler</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation >Her gün täzelenýän iň soňky işläp taýýarlama ýygnamalary. Entek hemaýatkär dälmi? Olary açmak üçin &lt;a href=&quot;sponsor&quot;&gt;hemaýatkär boluň&lt;/a&gt;.</translation>
+        <translation>Her gün täzelenýän iň soňky işläp taýýarlama ýygnamalary. Entek hemaýatkär dälmi? Olary açmak üçin &lt;a href=&quot;sponsor&quot;&gt;hemaýatkär boluň&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
         <source>GitHub account</source>
-        <translation >GitHub hasaby</translation>
+        <translation>GitHub hasaby</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="313"/>
         <source>Sign in with the GitHub account you sponsor with to download the daily builds.</source>
-        <translation >Gündelik ýygnamalary ýükläp almak üçin taslama hemaýat edýän GitHub hasabyňyz bilen giriň.</translation>
+        <translation>Gündelik ýygnamalary ýükläp almak üçin taslama hemaýat edýän GitHub hasabyňyz bilen giriň.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="317"/>
         <source>Sign in with GitHub</source>
-        <translation >GitHub arkaly gir</translation>
+        <translation>GitHub arkaly gir</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="331"/>
         <source>Contacting GitHub...</source>
-        <translation >GitHub bilen habarlaşylýar...</translation>
+        <translation>GitHub bilen habarlaşylýar...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="332"/>
         <source>Open GitHub and enter this code to sign in:</source>
-        <translation >Girmek üçin GitHub-y açyň we şu kody giriziň:</translation>
+        <translation>Girmek üçin GitHub-y açyň we şu kody giriziň:</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="356"/>
         <source>Copy code</source>
-        <translation >Kody göçür</translation>
+        <translation>Kody göçür</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="365"/>
         <source>Open GitHub</source>
-        <translation >GitHub-y aç</translation>
+        <translation>GitHub-y aç</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="384"/>
         <source>Waiting for authorization... the code expires in %1</source>
-        <translation >Rugsada garaşylýar... koduň möhleti %1 içinde gutarar</translation>
+        <translation>Rugsada garaşylýar... koduň möhleti %1 içinde gutarar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="390"/>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="504"/>
         <source>Cancel</source>
-        <translation >Ýatyr</translation>
+        <translation>Ýatyr</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="404"/>
         <source>Signed in with GitHub</source>
-        <translation >GitHub arkaly ulgama girildi</translation>
+        <translation>GitHub arkaly ulgama girildi</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="405"/>
         <source>Signed in as &lt;b&gt;%1&lt;/b&gt;</source>
-        <translation >&amp;lt;b&amp;gt;%1&amp;lt;/b&amp;gt; hökmünde girildi</translation>
+        <translation>&amp;lt;b&amp;gt;%1&amp;lt;/b&amp;gt; hökmünde girildi</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="412"/>
         <source>Sign out</source>
-        <translation >Ulgamdan çyk</translation>
+        <translation>Ulgamdan çyk</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="419"/>
         <source>This system has no secure storage for credentials, so your session will not be saved. You will have to sign in again the next time you check for updates after restarting Webcamoid.</source>
-        <translation >Bu ulgamda giriş maglumatlaryny howpsuz saklamak üçin ýer ýok, şonuň üçin sessiýaňyz ýatda saklanmaz. Webcamoid täzeden başlandan soň täzelenmeleri ilkinji gezek barlanyňyzda ýene girmeli bolarsyňyz.</translation>
+        <translation>Bu ulgamda giriş maglumatlaryny howpsuz saklamak üçin ýer ýok, şonuň üçin sessiýaňyz ýatda saklanmaz. Webcamoid täzeden başlandan soň täzelenmeleri ilkinji gezek barlanyňyzda ýene girmeli bolarsyňyz.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation >Taslama hemaýat edýändigiňizi we hususy ammara çakylygy kabul edendigiňizi barlaň. &lt;a href=&quot;sponsor&quot;&gt;Hemaýatkär boluň&lt;/a&gt;.</translation>
+        <translation>Taslama hemaýat edýändigiňizi we hususy ammara çakylygy kabul edendigiňizi barlaň. &lt;a href=&quot;sponsor&quot;&gt;Hemaýatkär boluň&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>
         <source>Daily build</source>
-        <translation >Gündelik ýygnama</translation>
+        <translation>Gündelik ýygnama</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="464"/>
         <source>Checking for the latest daily build...</source>
-        <translation >Iň soňky gündelik ýygnama barlanýar...</translation>
+        <translation>Iň soňky gündelik ýygnama barlanýar...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="514"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation >Ýükleme tamamlandy we barlandy. Android gurnamany tassyklamagyňyzy sorar.</translation>
+        <translation>Ýükleme tamamlandy we barlandy. Android gurnamany tassyklamagyňyzy sorar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="516"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation >Ýükleme tamamlandy we barlandy. Gurnaýjyny işletmek üçin Webcamoid ýapylar.</translation>
+        <translation>Ýükleme tamamlandy we barlandy. Gurnaýjyny işletmek üçin Webcamoid ýapylar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="518"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation >Ýükleme tamamlandy we barlandy. Täze wersiýa Terminal penjiresinde düzülip gurlar; şol wagt Webcamoid-i ulanmagy dowam etdirip bilersiňiz.</translation>
+        <translation>Ýükleme tamamlandy we barlandy. Täze wersiýa Terminal penjiresinde düzülip gurlar; şol wagt Webcamoid-i ulanmagy dowam etdirip bilersiňiz.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="520"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation >Ýükleme tamamlandy we barlandy. Täze wersiýany işletmek üçin Webcamoid ýapylar.</translation>
+        <translation>Ýükleme tamamlandy we barlandy. Täze wersiýany işletmek üçin Webcamoid ýapylar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="528"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation >Gurnaýjy Terminal-da işleýär. Düzme tamamlananda, gurnamany gutarmak üçin Webcamoid-i ýapmagyňyzy sorar.</translation>
+        <translation>Gurnaýjy Terminal-da işleýär. Düzme tamamlananda, gurnamany gutarmak üçin Webcamoid-i ýapmagyňyzy sorar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="538"/>
         <source>Run again</source>
-        <translation >Täzeden işlet</translation>
+        <translation>Täzeden işlet</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="540"/>
         <source>Install</source>
-        <translation >Gurna</translation>
+        <translation>Gurna</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="541"/>
         <source>Run</source>
-        <translation >Işlet</translation>
+        <translation>Işlet</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="551"/>
         <source>Show in folder</source>
-        <translation >Papka-da görkez</translation>
+        <translation>Papka-da görkez</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="564"/>
         <source>Download</source>
-        <translation >Ýükle</translation>
+        <translation>Ýükle</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="573"/>
         <source>Open downloads page</source>
-        <translation >Ýüklemeler sahypasyny aç</translation>
+        <translation>Ýüklemeler sahypasyny aç</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="580"/>
         <source>Skip this build</source>
-        <translation >Bu ýygnamany geçir</translation>
+        <translation>Bu ýygnamany geçir</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="599"/>
         <source>&lt;b&gt;Last checked&lt;/b&gt;: %1</source>
-        <translation >&amp;lt;b&amp;gt;Soňky barlanan wagty&amp;lt;/b&amp;gt;: %1</translation>
+        <translation>&amp;lt;b&amp;gt;Soňky barlanan wagty&amp;lt;/b&amp;gt;: %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="605"/>
         <source>Check now</source>
-        <translation >Indi barla</translation>
+        <translation>Indi barla</translation>
     </message>
 </context>
 <context>
@@ -3373,7 +3373,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="42"/>
         <source>New daily build available!</source>
-        <translation >Täze gündelik ýygnama elýeterli!</translation>
+        <translation>Täze gündelik ýygnama elýeterli!</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="32"/>
@@ -3383,32 +3383,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="36"/>
         <source>Downloading the new daily build</source>
-        <translation >Täze gündelik ýygnama ýüklenýär</translation>
+        <translation>Täze gündelik ýygnama ýüklenýär</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="38"/>
         <source>New daily build ready</source>
-        <translation >Täze gündelik ýygnama taýýar</translation>
+        <translation>Täze gündelik ýygnama taýýar</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="40"/>
         <source>The download failed</source>
-        <translation >Ýükleme şowsuz boldy</translation>
+        <translation>Ýükleme şowsuz boldy</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="116"/>
         <source>%1 MB</source>
-        <translation >%1 MB</translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="121"/>
         <source>%1% of %2</source>
-        <translation >%2-den %1%</translation>
+        <translation>%2-den %1%</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="178"/>
         <source>A new daily build is available (commit %1). Download it now?</source>
-        <translation >Täze gündelik ýygnama elýeterli (commit %1). Häzir ýüklemek isleýärsiňizmi?</translation>
+        <translation>Täze gündelik ýygnama elýeterli (commit %1). Häzir ýüklemek isleýärsiňizmi?</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="180"/>
@@ -3418,32 +3418,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="188"/>
         <source>Downloading and verifying the new build. You can keep using Webcamoid meanwhile.</source>
-        <translation >Täze ýygnama ýüklenýär we barlanýar. Şol wagt Webcamoid-i ulanmagy dowam etdirip bilersiňiz.</translation>
+        <translation>Täze ýygnama ýüklenýär we barlanýar. Şol wagt Webcamoid-i ulanmagy dowam etdirip bilersiňiz.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="209"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation >Ýükleme tamamlandy we barlandy. Android gurnamany tassyklamagyňyzy sorar.</translation>
+        <translation>Ýükleme tamamlandy we barlandy. Android gurnamany tassyklamagyňyzy sorar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="211"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation >Ýükleme tamamlandy we barlandy. Gurnaýjyny işletmek üçin Webcamoid ýapylar.</translation>
+        <translation>Ýükleme tamamlandy we barlandy. Gurnaýjyny işletmek üçin Webcamoid ýapylar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="213"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation >Ýükleme tamamlandy we barlandy. Täze wersiýa Terminal penjiresinde düzülip gurlar; şol wagt Webcamoid-i ulanmagy dowam etdirip bilersiňiz.</translation>
+        <translation>Ýükleme tamamlandy we barlandy. Täze wersiýa Terminal penjiresinde düzülip gurlar; şol wagt Webcamoid-i ulanmagy dowam etdirip bilersiňiz.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="215"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation >Ýükleme tamamlandy we barlandy. Täze wersiýany işletmek üçin Webcamoid ýapylar.</translation>
+        <translation>Ýükleme tamamlandy we barlandy. Täze wersiýany işletmek üçin Webcamoid ýapylar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="224"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation >Gurnaýjy Terminal-da işleýär. Düzme tamamlananda, gurnamany gutarmak üçin Webcamoid-i ýapmagyňyzy sorar.</translation>
+        <translation>Gurnaýjy Terminal-da işleýär. Düzme tamamlananda, gurnamany gutarmak üçin Webcamoid-i ýapmagyňyzy sorar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="252"/>
@@ -3453,52 +3453,52 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="276"/>
         <source>Hide</source>
-        <translation >Gizle</translation>
+        <translation>Gizle</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="279"/>
         <source>Run again</source>
-        <translation >Täzeden işlet</translation>
+        <translation>Täzeden işlet</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="284"/>
         <source>Install</source>
-        <translation >Gurna</translation>
+        <translation>Gurna</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="285"/>
         <source>Run</source>
-        <translation >Işlet</translation>
+        <translation>Işlet</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="287"/>
         <source>Try again</source>
-        <translation >Täzeden synanyş</translation>
+        <translation>Täzeden synanyş</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="289"/>
         <source>Yes</source>
-        <translation >Hawa</translation>
+        <translation>Hawa</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="325"/>
         <source>Cancel</source>
-        <translation >Ýatyr</translation>
+        <translation>Ýatyr</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="327"/>
         <source>Later</source>
-        <translation >Soňrak</translation>
+        <translation>Soňrak</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="329"/>
         <source>Close</source>
-        <translation >Ýap</translation>
+        <translation>Ýap</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="331"/>
         <source>No</source>
-        <translation >Ýok</translation>
+        <translation>Ýok</translation>
     </message>
 </context>
 <context>
@@ -3540,12 +3540,12 @@
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="28"/>
         <source>Video Encoder Options</source>
-        <translation >Wideo kodlaýjy sazlamalary</translation>
+        <translation>Wideo kodlaýjy sazlamalary</translation>
     </message>
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="216"/>
         <source>Show advanced options</source>
-        <translation >Giňişleýin sazlamalary görkez</translation>
+        <translation>Giňişleýin sazlamalary görkez</translation>
     </message>
 </context>
 <context>
@@ -3553,17 +3553,17 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="98"/>
         <source>There is no active video source, this effect needs a video source playing to receive audio.</source>
-        <translation >Işjeň wideo çeşmesi ýok; bu effektiň ses almagy üçin wideo çeşmesi işleýär bolmaly.</translation>
+        <translation>Işjeň wideo çeşmesi ýok; bu effektiň ses almagy üçin wideo çeşmesi işleýär bolmaly.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="100"/>
         <source>There are no audio inputs, please add an audio input for this effect to work.</source>
-        <translation >Ses girişleri ýok; bu effektiň işlemegi üçin ses girişini goşuň.</translation>
+        <translation>Ses girişleri ýok; bu effektiň işlemegi üçin ses girişini goşuň.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation >Bu wideo çeşmesi ses girişine birikdirilmedik. Bu effektiň işlemegi üçin &lt;a href=&quot;source&quot;&gt;çeşmäni&lt;/a&gt; ses girişine birikdiriň.</translation>
+        <translation>Bu wideo çeşmesi ses girişine birikdirilmedik. Bu effektiň işlemegi üçin &lt;a href=&quot;source&quot;&gt;çeşmäni&lt;/a&gt; ses girişine birikdiriň.</translation>
     </message>
 </context>
 <context>
@@ -3581,12 +3581,12 @@
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="122"/>
         <source>Reset</source>
-        <translation >Täzeden düz</translation>
+        <translation>Täzeden düz</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="127"/>
         <source>Reset %1 to default values</source>
-        <translation >%1 başlangyç bahalaryna getir</translation>
+        <translation>%1 başlangyç bahalaryna getir</translation>
     </message>
 </context>
 <context>
@@ -3624,31 +3624,31 @@
         <location filename="../qml/VideoEffectsList.qml" line="284"/>
         <source>Rotate effects</source>
         <extracomment>Change the applied effect periodically, one at a time.</extracomment>
-        <translation >Effektleri aýla</translation>
+        <translation>Effektleri aýla</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="306"/>
         <source>Interval (seconds)</source>
         <extracomment>Time between each effect change.</extracomment>
-        <translation >Aralyk (sekunt)</translation>
+        <translation>Aralyk (sekunt)</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="332"/>
         <source>Mode</source>
         <extracomment>How the next effect is chosen.</extracomment>
-        <translation >Režim</translation>
+        <translation>Režim</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="339"/>
         <source>Random</source>
         <extracomment>The next effect is chosen at random.</extracomment>
-        <translation >Tötänleýin</translation>
+        <translation>Tötänleýin</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="341"/>
         <source>Sequential</source>
         <extracomment>The effects are applied one after another, in order.</extracomment>
-        <translation >Yzygiderli</translation>
+        <translation>Yzygiderli</translation>
     </message>
 </context>
 <context>
@@ -3656,12 +3656,12 @@
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="30"/>
         <source>Select the camera to add</source>
-        <translation >Goşuljak kamerany saýla</translation>
+        <translation>Goşuljak kamerany saýla</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="55"/>
         <source>Camera</source>
-        <translation >Kamera</translation>
+        <translation>Kamera</translation>
     </message>
 </context>
 <context>
@@ -3669,81 +3669,81 @@
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="97"/>
         <source>Rename text source</source>
-        <translation >Tekst çeşmesiniň adyny üýtget</translation>
+        <translation>Tekst çeşmesiniň adyny üýtget</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="103"/>
         <source>Leave empty to use the color</source>
-        <translation >Reňki ulanmak üçin boş goýuň</translation>
+        <translation>Reňki ulanmak üçin boş goýuň</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="104"/>
         <source>Rename color source</source>
-        <translation >Reňk çeşmesiniň adyny üýtget</translation>
+        <translation>Reňk çeşmesiniň adyny üýtget</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="108"/>
         <source>Edit media file source</source>
-        <translation >Media faýl çeşmesini redaktirle</translation>
+        <translation>Media faýl çeşmesini redaktirle</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="112"/>
         <source>Edit media URL source</source>
-        <translation >Media URL çeşmesini redaktirle</translation>
+        <translation>Media URL çeşmesini redaktirle</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="116"/>
         <source>Add media file source</source>
-        <translation >Media faýl çeşmesini goş</translation>
+        <translation>Media faýl çeşmesini goş</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="117"/>
         <source>Add media URL source</source>
-        <translation >Media URL çeşmesini goş</translation>
+        <translation>Media URL çeşmesini goş</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="151"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="198"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="243"/>
         <source>Description</source>
-        <translation >Düşündiriş</translation>
+        <translation>Düşündiriş</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="157"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="204"/>
         <source>Source title</source>
-        <translation >Çeşmäniň ady</translation>
+        <translation>Çeşmäniň ady</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="167"/>
         <source>Path</source>
-        <translation >Ýol</translation>
+        <translation>Ýol</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="177"/>
         <source>File path</source>
-        <translation >Faýlyň ýoly</translation>
+        <translation>Faýlyň ýoly</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="178"/>
         <source>Search file to use as source</source>
-        <translation >Çeşme hökmünde ulanyljak faýly gözle</translation>
+        <translation>Çeşme hökmünde ulanyljak faýly gözle</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="214"/>
         <source>URL</source>
-        <translation >URL</translation>
+        <translation>URL</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="96"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="249"/>
         <source>Leave empty to use the text</source>
-        <translation >Teksti ulanmak üçin boş goýuň</translation>
+        <translation>Teksti ulanmak üçin boş goýuň</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="309"/>
         <source>Choose the file to add as source</source>
-        <translation >Çeşme hökmünde goşuljak faýly saýla</translation>
+        <translation>Çeşme hökmünde goşuljak faýly saýla</translation>
     </message>
 </context>
 <context>
@@ -3777,17 +3777,17 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="69"/>
         <source>None</source>
-        <translation >Hiç</translation>
+        <translation>Hiç</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="82"/>
         <source>%1 (not available)</source>
-        <translation >%1 (elýeterli däl)</translation>
+        <translation>%1 (elýeterli däl)</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="136"/>
         <source>Rename</source>
-        <translation >Adyny üýtget</translation>
+        <translation>Adyny üýtget</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="137"/>
@@ -3802,42 +3802,42 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="166"/>
         <source>Manage source effects</source>
-        <translation >Çeşme effektlerini dolandyr</translation>
+        <translation>Çeşme effektlerini dolandyr</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="178"/>
         <source>Opacity</source>
-        <translation >Durulyk</translation>
+        <translation>Durulyk</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="196"/>
         <source>Source opacity</source>
-        <translation >Çeşmäniň durulygy</translation>
+        <translation>Çeşmäniň durulygy</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="207"/>
         <source>Aspect ratio mode</source>
-        <translation >Tarap gatnaşygy režimi</translation>
+        <translation>Tarap gatnaşygy režimi</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="209"/>
         <source>Ignore</source>
-        <translation >Äsgermä</translation>
+        <translation>Äsgermä</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="210"/>
         <source>Keep</source>
-        <translation >Sakla</translation>
+        <translation>Sakla</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="211"/>
         <source>Keep by expanding</source>
-        <translation >Giňeldip sakla</translation>
+        <translation>Giňeldip sakla</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="255"/>
         <source>Associated audio device</source>
-        <translation >Baglanyşykly ses enjamy</translation>
+        <translation>Baglanyşykly ses enjamy</translation>
     </message>
 </context>
 <context>
@@ -3845,37 +3845,37 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="103"/>
         <source>Camera</source>
-        <translation >Kamera</translation>
+        <translation>Kamera</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="105"/>
         <source>Screen</source>
-        <translation >Ekran</translation>
+        <translation>Ekran</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="107"/>
         <source>Image</source>
-        <translation >Surat</translation>
+        <translation>Surat</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="109"/>
         <source>Video</source>
-        <translation >Wideo</translation>
+        <translation>Wideo</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="111"/>
         <source>Text</source>
-        <translation >Tekst</translation>
+        <translation>Tekst</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="113"/>
         <source>Color</source>
-        <translation >Reňk</translation>
+        <translation>Reňk</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="115"/>
         <source>Unknown</source>
-        <translation >Näbelli</translation>
+        <translation>Näbelli</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="134"/>
@@ -3885,7 +3885,7 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="146"/>
         <source>Add camera</source>
-        <translation >Kamera goş</translation>
+        <translation>Kamera goş</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="154"/>
@@ -3915,27 +3915,27 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="183"/>
         <source>Add text</source>
-        <translation >Tekst goş</translation>
+        <translation>Tekst goş</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="189"/>
         <source>Add color</source>
-        <translation >Reňk goş</translation>
+        <translation>Reňk goş</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="205"/>
         <source>Manage canvas effects</source>
-        <translation >Iş meýdançasynyň effektlerini dolandyr</translation>
+        <translation>Iş meýdançasynyň effektlerini dolandyr</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="197"/>
         <source>Edit layout</source>
-        <translation >Ýerleşişi redaktirle</translation>
+        <translation>Ýerleşişi redaktirle</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="401"/>
         <source>Source %1</source>
-        <translation >%1 çeşmesi</translation>
+        <translation>%1 çeşmesi</translation>
     </message>
 </context>
 <context>
@@ -4053,12 +4053,12 @@
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="115"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation >Surat faýllary (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
+        <translation>Surat faýllary (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="116"/>
         <source>All files (*)</source>
-        <translation >Ähli faýllar (*)</translation>
+        <translation>Ähli faýllar (*)</translation>
     </message>
 </context>
 <context>
@@ -4086,12 +4086,12 @@
     <message>
         <location filename="../qml/VideoOutputs.qml" line="138"/>
         <source>Add network camera</source>
-        <translation >Tor kamerasyny goş</translation>
+        <translation>Tor kamerasyny goş</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputs.qml" line="197"/>
         <source>Network camera</source>
-        <translation >Tor kamerasy</translation>
+        <translation>Tor kamerasy</translation>
     </message>
 </context>
 <context>
@@ -4104,7 +4104,7 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="32"/>
         <source>Configure the video recording format and codecs.</source>
-        <translation >Wideo ýazgysynyň formatyny we kodeklerini sazlaň.</translation>
+        <translation>Wideo ýazgysynyň formatyny we kodeklerini sazlaň.</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="100"/>
@@ -4134,17 +4134,17 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="153"/>
         <source>File format</source>
-        <translation >Faýl formaty</translation>
+        <translation>Faýl formaty</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="165"/>
         <source>Video codec</source>
-        <translation >Wideo kodegi</translation>
+        <translation>Wideo kodegi</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="178"/>
         <source>Audio codec</source>
-        <translation >Ses kodegi</translation>
+        <translation>Ses kodegi</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="193"/>
@@ -4234,27 +4234,27 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="32"/>
         <source>Using as virtual camera</source>
-        <translation >Wirtual kamera hökmünde ulanylýar</translation>
+        <translation>Wirtual kamera hökmünde ulanylýar</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="54"/>
         <source>In Windows, you can use the network camera as any other system camera, for doing so, follow the next steps.</source>
-        <translation >Windows-da tor kamerasyny beýleki ulgam kameralary ýaly ulanyp bilersiňiz. Munuň üçin şu ädimleri ýerine ýetiriň.</translation>
+        <translation>Windows-da tor kamerasyny beýleki ulgam kameralary ýaly ulanyp bilersiňiz. Munuň üçin şu ädimleri ýerine ýetiriň.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="60"/>
         <source>&lt;b&gt;Windows 11&lt;/b&gt;: Go to Settings &gt; Bluetooth &amp; devices &gt; Cameras. It will start searching for the local network cameras, select Search for cameras, then select Webcamoid&apos;s network camera.</source>
-        <translation >&lt;b&gt;Windows 11&lt;/b&gt;: Settings &gt; Bluetooth &amp; devices &gt; Cameras bölümine geçiň. Ulgam ýerli tor kameralaryny gözläp başlar. Search for cameras saýlaň, soňra Webcamoid tor kamerasyny saýlaň.</translation>
+        <translation>&lt;b&gt;Windows 11&lt;/b&gt;: Settings &gt; Bluetooth &amp; devices &gt; Cameras bölümine geçiň. Ulgam ýerli tor kameralaryny gözläp başlar. Search for cameras saýlaň, soňra Webcamoid tor kamerasyny saýlaň.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="66"/>
         <source>&lt;b&gt;Windows 10&lt;/b&gt;: Go to Settings &gt; Devices &gt; Bluetooth &amp; other devices. Select Add Bluetooth or other device. In the Add a device popup, select Everything else. Wait for discovery to complete, then select Webcamoid&apos;s network camera.</source>
-        <translation >&lt;b&gt;Windows 10&lt;/b&gt;: Settings &gt; Devices &gt; Bluetooth &amp; other devices bölümine geçiň. Add Bluetooth or other device saýlaň. Açylan Add a device penjiresinde Everything else saýlaň. Gözleg tamamlanýança garaşyň, soňra Webcamoid tor kamerasyny saýlaň.</translation>
+        <translation>&lt;b&gt;Windows 10&lt;/b&gt;: Settings &gt; Devices &gt; Bluetooth &amp; other devices bölümine geçiň. Add Bluetooth or other device saýlaň. Açylan Add a device penjiresinde Everything else saýlaň. Gözleg tamamlanýança garaşyň, soňra Webcamoid tor kamerasyny saýlaň.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation >Goşmaça maglumat üçin &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft-yň tor kameralary baradaky resminamalaryny&lt;/a&gt; okaň.</translation>
+        <translation>Goşmaça maglumat üçin &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft-yň tor kameralary baradaky resminamalaryny&lt;/a&gt; okaň.</translation>
     </message>
 </context>
 <context>
@@ -4981,7 +4981,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="37"/>
         <source>Position</source>
-        <translation >Ýerleşiş</translation>
+        <translation>Ýerleşiş</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="44"/>
@@ -4993,24 +4993,24 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="67"/>
         <source>Size (%)</source>
-        <translation >Ölçeg (%)</translation>
+        <translation>Ölçeg (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="86"/>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="146"/>
         <source>Minimum level (dB)</source>
-        <translation >Iň pes dereje (dB)</translation>
+        <translation>Iň pes dereje (dB)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="105"/>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="167"/>
         <source>Fall time (ms)</source>
-        <translation >Peseliş wagty (ms)</translation>
+        <translation>Peseliş wagty (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="124"/>
         <source>Peak hold time (ms)</source>
-        <translation >Iň ýokary derejäni saklama wagty (ms)</translation>
+        <translation>Iň ýokary derejäni saklama wagty (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Crop/share/qml/main.qml" line="118"/>
@@ -5063,7 +5063,7 @@
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/share/qml/main.qml" line="53"/>
         <source>Choose the color</source>
-        <translation >Reňki saýla</translation>
+        <translation>Reňki saýla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/share/qml/main.qml" line="63"/>
@@ -5284,32 +5284,32 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="473"/>
         <source>Pixel grid width</source>
-        <translation >Piksel torunyň ini</translation>
+        <translation>Piksel torunyň ini</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="490"/>
         <source>Pixel grid height</source>
-        <translation >Piksel torunyň boýy</translation>
+        <translation>Piksel torunyň boýy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="533"/>
         <source>Adjust the size and position of the face marker area.</source>
-        <translation >Ýüz görkezijisiniň meýdanynyň ölçegini we ýerleşişini sazlaň.</translation>
+        <translation>Ýüz görkezijisiniň meýdanynyň ölçegini we ýerleşişini sazlaň.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="639"/>
         <source>Detection Loss</source>
-        <translation >Anyklamanyň ýitmegi</translation>
+        <translation>Anyklamanyň ýitmegi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="644"/>
         <source>Keep the marker in its last position for some time after the face is lost, to avoid showing the face when the detector misses it. Set to 0 to disable.</source>
-        <translation >Ýüz ýitenden soň, anyklaýjy ony sypdyran ýagdaýynda görkezmezlik üçin görkezijini biraz wagt soňky ornunda saklaň. Öçürmek üçin 0 goýuň.</translation>
+        <translation>Ýüz ýitenden soň, anyklaýjy ony sypdyran ýagdaýynda görkezmezlik üçin görkezijini biraz wagt soňky ornunda saklaň. Öçürmek üçin 0 goýuň.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="652"/>
         <source>Hold time (ms)</source>
-        <translation >Saklama wagty (ms)</translation>
+        <translation>Saklama wagty (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="255"/>
@@ -5666,7 +5666,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/share/qml/main.qml" line="117"/>
         <source>Turbulence</source>
-        <translation >Turbulentlik</translation>
+        <translation>Turbulentlik</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="44"/>
@@ -5681,48 +5681,48 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="62"/>
         <source>Camera distance</source>
-        <translation >Kameranyň aralygy</translation>
+        <translation>Kameranyň aralygy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="80"/>
         <source>Rotation X</source>
-        <translation >X oky boýunça aýlanma</translation>
+        <translation>X oky boýunça aýlanma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="98"/>
         <source>Rotation Y</source>
-        <translation >Y oky boýunça aýlanma</translation>
+        <translation>Y oky boýunça aýlanma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="116"/>
         <source>Rotation Z</source>
-        <translation >Z oky boýunça aýlanma</translation>
+        <translation>Z oky boýunça aýlanma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="134"/>
         <source>Speed X</source>
-        <translation >X oky boýunça tizlik</translation>
+        <translation>X oky boýunça tizlik</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="152"/>
         <source>Speed Y</source>
-        <translation >Y oky boýunça tizlik</translation>
+        <translation>Y oky boýunça tizlik</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="170"/>
         <source>Speed Z</source>
-        <translation >Z oky boýunça tizlik</translation>
+        <translation>Z oky boýunça tizlik</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="188"/>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="148"/>
         <source>Keep aspect ratio</source>
-        <translation >Taraplaryň gatnaşygyny sakla</translation>
+        <translation>Taraplaryň gatnaşygyny sakla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="196"/>
         <source>Shading</source>
-        <translation >Kölegelendirme</translation>
+        <translation>Kölegelendirme</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/share/qml/main.qml" line="195"/>
@@ -6286,12 +6286,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/share/qml/main.qml" line="149"/>
         <source>Backgroud color</source>
-        <translation >Fon reňki</translation>
+        <translation>Fon reňki</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/share/qml/main.qml" line="151"/>
         <source>Choose the backgroud color</source>
-        <translation >Fon reňkini saýlaň</translation>
+        <translation>Fon reňkini saýlaň</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="70"/>
@@ -6306,17 +6306,17 @@
     <message>
         <location filename="../qml/main.qml" line="183"/>
         <source>Creating &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation >&amp;lt;b&amp;gt;%1&amp;lt;/b&amp;gt; wirtual kamera döredilýär</translation>
+        <translation>&amp;lt;b&amp;gt;%1&amp;lt;/b&amp;gt; wirtual kamera döredilýär</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="193"/>
         <source>Editing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation >&amp;lt;b&amp;gt;%1&amp;lt;/b&amp;gt; wirtual kamera redaktirlenýär</translation>
+        <translation>&amp;lt;b&amp;gt;%1&amp;lt;/b&amp;gt; wirtual kamera redaktirlenýär</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="203"/>
         <source>Removing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation >&amp;lt;b&amp;gt;%1&amp;lt;/b&amp;gt; wirtual kamera aýrylýar</translation>
+        <translation>&amp;lt;b&amp;gt;%1&amp;lt;/b&amp;gt; wirtual kamera aýrylýar</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="386"/>
@@ -6454,17 +6454,17 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="34"/>
         <source>Segments</source>
-        <translation >Bölekler</translation>
+        <translation>Bölekler</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="70"/>
         <source>Rotation</source>
-        <translation >Aýlanma</translation>
+        <translation>Aýlanma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="88"/>
         <source>Rotation speed</source>
-        <translation >Aýlanma tizligi</translation>
+        <translation>Aýlanma tizligi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="106"/>
@@ -6481,7 +6481,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="142"/>
         <source>Mirror</source>
-        <translation >Aýna</translation>
+        <translation>Aýna</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Swirl/share/qml/main.qml" line="66"/>
@@ -6491,698 +6491,698 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Nervous/share/qml/main.qml" line="42"/>
         <source>Smooth</source>
-        <translation >Ýumşat</translation>
+        <translation>Ýumşat</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/share/qml/main.qml" line="45"/>
         <source>Horizontal pan</source>
-        <translation >Keseligine süýşürme</translation>
+        <translation>Keseligine süýşürme</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/share/qml/main.qml" line="62"/>
         <source>Vertical pan</source>
-        <translation >Dikligine süýşürme</translation>
+        <translation>Dikligine süýşürme</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="27"/>
         <source>Red intensity</source>
-        <translation >Gyzyl reňkiň güýji</translation>
+        <translation>Gyzyl reňkiň güýji</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="45"/>
         <source>Green intensity</source>
-        <translation >Ýaşyl reňkiň güýji</translation>
+        <translation>Ýaşyl reňkiň güýji</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="63"/>
         <source>Blue intensity</source>
-        <translation >Gök reňkiň güýji</translation>
+        <translation>Gök reňkiň güýji</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="75"/>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="102"/>
         <source>Text</source>
-        <translation >Tekst</translation>
+        <translation>Tekst</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="79"/>
         <source>Text from</source>
-        <translation >Tekstiň çeşmesi</translation>
+        <translation>Tekstiň çeşmesi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="81"/>
         <source>Text box</source>
-        <translation >Tekst gutusy</translation>
+        <translation>Tekst gutusy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="81"/>
         <source>File</source>
-        <translation >Faýl</translation>
+        <translation>Faýl</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="97"/>
         <source>Type the text here</source>
-        <translation >Teksti şu ýere ýazyň</translation>
+        <translation>Teksti şu ýere ýazyň</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="114"/>
         <source>Text file path</source>
-        <translation >Tekst faýlynyň ýoly</translation>
+        <translation>Tekst faýlynyň ýoly</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="115"/>
         <source>Search the text file to use</source>
-        <translation >Ulanyljak tekst faýlyny gözle</translation>
+        <translation>Ulanyljak tekst faýlyny gözle</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="134"/>
         <source>The text updates automatically when the file changes.</source>
-        <translation >Faýl üýtgände tekst awtomatik täzelenýär.</translation>
+        <translation>Faýl üýtgände tekst awtomatik täzelenýär.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="148"/>
         <source>Family</source>
-        <translation >Şrift maşgalasy</translation>
+        <translation>Şrift maşgalasy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="157"/>
         <source>Size (pixels)</source>
-        <translation >Ölçeg (piksel)</translation>
+        <translation>Ölçeg (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="165"/>
         <source>Bold</source>
-        <translation >Ýogyn</translation>
+        <translation>Ýogyn</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="173"/>
         <source>Italic</source>
-        <translation >Kursiw</translation>
+        <translation>Kursiw</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="181"/>
         <source>Underline</source>
-        <translation >Astyny çyz</translation>
+        <translation>Astyny çyz</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="189"/>
         <source>Strikethrough</source>
-        <translation >Üstünden çyzyk</translation>
+        <translation>Üstünden çyzyk</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="197"/>
         <source>Letter spacing (pixels)</source>
-        <translation >Harp aralygy (piksel)</translation>
+        <translation>Harp aralygy (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="205"/>
         <source>Line spacing (%)</source>
-        <translation >Setir aralygy (%)</translation>
+        <translation>Setir aralygy (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="214"/>
         <source>Antialiasing</source>
-        <translation >Ýylmanaklaşdyrma</translation>
+        <translation>Ýylmanaklaşdyrma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="225"/>
         <source>Layout</source>
-        <translation >Ýerleşiş</translation>
+        <translation>Ýerleşiş</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="228"/>
         <source>Frame width</source>
-        <translation >Çarçuwanyň ini</translation>
+        <translation>Çarçuwanyň ini</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="237"/>
         <source>Frame height</source>
-        <translation >Çarçuwanyň boýy</translation>
+        <translation>Çarçuwanyň boýy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="246"/>
         <source>Horizontal alignment</source>
-        <translation >Keseligine deňlemek</translation>
+        <translation>Keseligine deňlemek</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="249"/>
         <source>Center</source>
-        <translation >Merkez</translation>
+        <translation>Merkez</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="251"/>
         <source>Justify</source>
-        <translation >Iki gyrasyna deňle</translation>
+        <translation>Iki gyrasyna deňle</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="258"/>
         <source>Vertical alignment</source>
-        <translation >Dikligine deňlemek</translation>
+        <translation>Dikligine deňlemek</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="261"/>
         <source>Middle</source>
-        <translation >Orta</translation>
+        <translation>Orta</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="269"/>
         <source>Word wrap</source>
-        <translation >Sözleri indiki setire geçir</translation>
+        <translation>Sözleri indiki setire geçir</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="277"/>
         <source>Padding (pixels)</source>
-        <translation >Içki boşluk (piksel)</translation>
+        <translation>Içki boşluk (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="288"/>
         <source>Colors</source>
-        <translation >Reňkler</translation>
+        <translation>Reňkler</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="291"/>
         <source>Text color</source>
-        <translation >Tekstiň reňki</translation>
+        <translation>Tekstiň reňki</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="293"/>
         <source>Choose the text color</source>
-        <translation >Tekstiň reňkini saýla</translation>
+        <translation>Tekstiň reňkini saýla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="305"/>
         <source>Background</source>
-        <translation >Fon</translation>
+        <translation>Fon</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="319"/>
         <source>Background fits the text</source>
-        <translation >Fon tekste laýyk gelýär</translation>
+        <translation>Fon tekste laýyk gelýär</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="327"/>
         <source>Shape</source>
-        <translation >Şekil</translation>
+        <translation>Şekil</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="331"/>
         <source>Cloud (thought)</source>
-        <translation >Bulut (pikir)</translation>
+        <translation>Bulut (pikir)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="332"/>
         <source>Burst (shout)</source>
-        <translation >Partlama (gykylyk)</translation>
+        <translation>Partlama (gykylyk)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="339"/>
         <source>Corner radius</source>
-        <translation >Burçuň radiusy</translation>
+        <translation>Burçuň radiusy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="348"/>
         <source>Enable border</source>
-        <translation >Çägi işjeňleşdir</translation>
+        <translation>Çägi işjeňleşdir</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="356"/>
         <source>Border color</source>
-        <translation >Çägiň reňki</translation>
+        <translation>Çägiň reňki</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="358"/>
         <source>Choose the border color</source>
-        <translation >Çägiň reňkini saýla</translation>
+        <translation>Çägiň reňkini saýla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="368"/>
         <source>Border width (pixels)</source>
-        <translation >Çägiň ini (piksel)</translation>
+        <translation>Çägiň ini (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="377"/>
         <source>Enable background shadow</source>
-        <translation >Fon kölegesini işjeňleşdir</translation>
+        <translation>Fon kölegesini işjeňleşdir</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="385"/>
         <source>Background shadow color</source>
-        <translation >Fon kölegesiniň reňki</translation>
+        <translation>Fon kölegesiniň reňki</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="387"/>
         <source>Choose the background shadow color</source>
-        <translation >Fon kölegesiniň reňkini saýla</translation>
+        <translation>Fon kölegesiniň reňkini saýla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="397"/>
         <source>Background shadow horizontal offset (pixels)</source>
-        <translation >Fon kölegesiniň kese süýşmesi (piksel)</translation>
+        <translation>Fon kölegesiniň kese süýşmesi (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="406"/>
         <source>Background shadow vertical offset (pixels)</source>
-        <translation >Fon kölegesiniň dik süýşmesi (piksel)</translation>
+        <translation>Fon kölegesiniň dik süýşmesi (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="415"/>
         <source>Background shadow blur (pixels)</source>
-        <translation >Fon kölegesiniň bulanyklygy (piksel)</translation>
+        <translation>Fon kölegesiniň bulanyklygy (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="427"/>
         <source>Balloon tail</source>
-        <translation >Söz buludynyň guýrugy</translation>
+        <translation>Söz buludynyň guýrugy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="432"/>
         <source>None</source>
-        <translation >Hiç</translation>
+        <translation>Hiç</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="433"/>
         <source>Pointer (speech)</source>
-        <translation >Görkeziji (gepleşik)</translation>
+        <translation>Görkeziji (gepleşik)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="434"/>
         <source>Circles (thought)</source>
-        <translation >Töwerekler (pikir)</translation>
+        <translation>Töwerekler (pikir)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="442"/>
         <source>Direction (degrees, 90 = down)</source>
-        <translation >Ugur (gradus, 90 = aşak)</translation>
+        <translation>Ugur (gradus, 90 = aşak)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="452"/>
         <source>Length (pixels)</source>
-        <translation >Uzynlyk (piksel)</translation>
+        <translation>Uzynlyk (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="462"/>
         <source>Width (pixels)</source>
-        <translation >Ini (piksel)</translation>
+        <translation>Ini (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="478"/>
         <source>Enable outline</source>
-        <translation >Daşky çyzygy işjeňleşdir</translation>
+        <translation>Daşky çyzygy işjeňleşdir</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="486"/>
         <source>Outline color</source>
-        <translation >Daşky çyzygyň reňki</translation>
+        <translation>Daşky çyzygyň reňki</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="488"/>
         <source>Choose the outline color</source>
-        <translation >Daşky çyzygyň reňkini saýla</translation>
+        <translation>Daşky çyzygyň reňkini saýla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="498"/>
         <source>Outline width (pixels)</source>
-        <translation >Daşky çyzygyň ini (piksel)</translation>
+        <translation>Daşky çyzygyň ini (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="513"/>
         <source>Enable shadow</source>
-        <translation >Kölegäni işjeňleşdir</translation>
+        <translation>Kölegäni işjeňleşdir</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="523"/>
         <source>Choose the shadow color</source>
-        <translation >Kölegäniň reňkini saýla</translation>
+        <translation>Kölegäniň reňkini saýla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="533"/>
         <source>Horizontal offset (pixels)</source>
-        <translation >Kese süýşme (piksel)</translation>
+        <translation>Kese süýşme (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="542"/>
         <source>Vertical offset (pixels)</source>
-        <translation >Dik süýşme (piksel)</translation>
+        <translation>Dik süýşme (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="551"/>
         <source>Blur (pixels)</source>
-        <translation >Bulanyklyk (piksel)</translation>
+        <translation>Bulanyklyk (piksel)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="562"/>
         <source>Choose the text file</source>
-        <translation >Tekst faýlyny saýla</translation>
+        <translation>Tekst faýlyny saýla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="564"/>
         <source>Text files</source>
-        <translation >Tekst faýllary</translation>
+        <translation>Tekst faýllary</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="565"/>
         <source>All Files</source>
-        <translation >Ähli faýllar</translation>
+        <translation>Ähli faýllar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="83"/>
         <source>Still</source>
-        <translation >Statik</translation>
+        <translation>Statik</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="87"/>
         <source>Loop</source>
-        <translation >Gaýtalama</translation>
+        <translation>Gaýtalama</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="96"/>
         <source>Loop: while Freeze is off, the last seconds of video are kept in memory. When Freeze is on, they are played back and forth.</source>
-        <translation >Gaýtalama: Freeze öçük wagty wideoýazgynyň soňky birnäçe sekundy ýatda saklanýar. Freeze açylanda olar öňe-yza görkezilýär.</translation>
+        <translation>Gaýtalama: Freeze öçük wagty wideoýazgynyň soňky birnäçe sekundy ýatda saklanýar. Freeze açylanda olar öňe-yza görkezilýär.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="97"/>
         <source>Still: when Freeze is on, the current frame is kept on the output.</source>
-        <translation >Statik: Freeze açylanda häzirki kadr çykyşda saklanýar.</translation>
+        <translation>Statik: Freeze açylanda häzirki kadr çykyşda saklanýar.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="106"/>
         <source>Freeze</source>
-        <translation >Doňdur</translation>
+        <translation>Doňdur</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="118"/>
         <source>Duration: %1 s</source>
-        <translation >Dowamlylygy: %1 s</translation>
+        <translation>Dowamlylygy: %1 s</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="138"/>
         <source>Loop maximum height</source>
-        <translation >Gaýtalamanyň iň uly boýy</translation>
+        <translation>Gaýtalamanyň iň uly boýy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="167"/>
         <source>The loop is stored at this height or lower and scaled up when played. Estimated memory: %1 MiB (30 FPS, 16:9).</source>
-        <translation >Gaýtalama şu beýiklikde ýa-da ondan pes ölçegde saklanýar we görkezilende ulaldylýar. Çak edilýän ýat ulanylyşy: %1 MiB (30 FPS, 16:9).</translation>
+        <translation>Gaýtalama şu beýiklikde ýa-da ondan pes ölçegde saklanýar we görkezilende ulaldylýar. Çak edilýän ýat ulanylyşy: %1 MiB (30 FPS, 16:9).</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="30"/>
         <source>Distortion</source>
-        <translation >Ýoýulma</translation>
+        <translation>Ýoýulma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="48"/>
         <source>Edge distortion</source>
-        <translation >Gyranyň ýoýulmasy</translation>
+        <translation>Gyranyň ýoýulmasy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="84"/>
         <source>Horizontal center</source>
-        <translation >Kese merkez</translation>
+        <translation>Kese merkez</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="102"/>
         <source>Vertical center</source>
-        <translation >Dik merkez</translation>
+        <translation>Dik merkez</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="33"/>
         <source>Radar color</source>
-        <translation >Radaryň reňki</translation>
+        <translation>Radaryň reňki</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="35"/>
         <source>Choose the radar color</source>
-        <translation >Radaryň reňkini saýla</translation>
+        <translation>Radaryň reňkini saýla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="54"/>
         <source>Glow intensity</source>
-        <translation >Ýalpyldawuklygyň güýji</translation>
+        <translation>Ýalpyldawuklygyň güýji</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="72"/>
         <source>Sweep speed</source>
-        <translation >Skanirleme tizligi</translation>
+        <translation>Skanirleme tizligi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="90"/>
         <source>Sweep width</source>
-        <translation >Skanirleme giňligi</translation>
+        <translation>Skanirleme giňligi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="108"/>
         <source>Fade speed</source>
-        <translation >Öçüş tizligi</translation>
+        <translation>Öçüş tizligi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="126"/>
         <source>Keep color</source>
-        <translation >Reňki sakla</translation>
+        <translation>Reňki sakla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="134"/>
         <source>Circular radar</source>
-        <translation >Tegelek radar</translation>
+        <translation>Tegelek radar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="142"/>
         <source>Enable glow</source>
-        <translation >Ýalpyldawuklygy işjeňleşdir</translation>
+        <translation>Ýalpyldawuklygy işjeňleşdir</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="150"/>
         <source>Enable grid</source>
-        <translation >Tory işjeňleşdir</translation>
+        <translation>Tory işjeňleşdir</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="158"/>
         <source>Grid opacity</source>
-        <translation >Toruň durulygy</translation>
+        <translation>Toruň durulygy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="34"/>
         <source>Glitch rate</source>
-        <translation >Näsazlyk ýygylygy</translation>
+        <translation>Näsazlyk ýygylygy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="70"/>
         <source>Block displacement</source>
-        <translation >Blok süýşmesi</translation>
+        <translation>Blok süýşmesi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="88"/>
         <source>RGB split</source>
-        <translation >RGB bölünişi</translation>
+        <translation>RGB bölünişi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="106"/>
         <source>Line jitter</source>
-        <translation >Çyzygyň titremesi</translation>
+        <translation>Çyzygyň titremesi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="124"/>
         <source>Corruption</source>
-        <translation >Zaýalanma</translation>
+        <translation>Zaýalanma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="160"/>
         <source>Datamosh</source>
-        <translation >Datamosh</translation>
+        <translation>Datamosh</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="178"/>
         <source>Datamosh motion</source>
-        <translation >Datamosh hereketi</translation>
+        <translation>Datamosh hereketi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="196"/>
         <source>Keyframe interval (s)</source>
-        <translation >Esasy kadr aralygy (s)</translation>
+        <translation>Esasy kadr aralygy (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="62"/>
         <source>Fill time (s)</source>
-        <translation >Doldurma wagty (s)</translation>
+        <translation>Doldurma wagty (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="80"/>
         <source>Fall time (s)</source>
-        <translation >Gaçma wagty (s)</translation>
+        <translation>Gaçma wagty (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="98"/>
         <source>Hold time (s)</source>
-        <translation >Saklama wagty (s)</translation>
+        <translation>Saklama wagty (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="116"/>
         <source>Explosion time (s)</source>
-        <translation >Partlama wagty (s)</translation>
+        <translation>Partlama wagty (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="134"/>
         <source>Explosion power</source>
-        <translation >Partlama güýji</translation>
+        <translation>Partlama güýji</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="152"/>
         <source>Piece color</source>
-        <translation >Bölegiň reňki</translation>
+        <translation>Bölegiň reňki</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="170"/>
         <source>Border</source>
-        <translation >Çäk</translation>
+        <translation>Çäk</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="188"/>
         <source>Smart placement</source>
-        <translation >Akylly ýerleşdiriş</translation>
+        <translation>Akylly ýerleşdiriş</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="34"/>
         <source>Window frame</source>
-        <translation >Penjire çarçuwasy</translation>
+        <translation>Penjire çarçuwasy</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="42"/>
         <source>Elephants in their own window</source>
-        <translation >Öz penjiresindäki piller</translation>
+        <translation>Öz penjiresindäki piller</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="50"/>
         <source>Realistic elephant</source>
-        <translation >Hakyky pil</translation>
+        <translation>Hakyky pil</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="58"/>
         <source>Camera window size</source>
-        <translation >Kamera penjiresiniň ölçegi</translation>
+        <translation>Kamera penjiresiniň ölçegi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="76"/>
         <source>Elephants</source>
-        <translation >Piller</translation>
+        <translation>Piller</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="94"/>
         <source>Elephant speed</source>
-        <translation >Piliň tizligi</translation>
+        <translation>Piliň tizligi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="112"/>
         <source>Elephant size</source>
-        <translation >Piliň ölçegi</translation>
+        <translation>Piliň ölçegi</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="130"/>
         <source>Dithering</source>
-        <translation >Ditering</translation>
+        <translation>Ditering</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="156"/>
         <source>Stretch to the frame</source>
-        <translation >Çarçuwa çenli uzat</translation>
+        <translation>Çarçuwa çenli uzat</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="37"/>
         <source>Graph</source>
-        <translation >Grafik</translation>
+        <translation>Grafik</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="44"/>
         <source>Waveform</source>
-        <translation >Tolkun şekili</translation>
+        <translation>Tolkun şekili</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="48"/>
         <source>Spectrum</source>
-        <translation >Spektr</translation>
+        <translation>Spektr</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="59"/>
         <source>Radius (%)</source>
-        <translation >Radius (%)</translation>
+        <translation>Radius (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="78"/>
         <source>Amplitude (%)</source>
-        <translation >Amplituda (%)</translation>
+        <translation>Amplituda (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="97"/>
         <source>Rotation (°)</source>
-        <translation >Aýlanma (°)</translation>
+        <translation>Aýlanma (°)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="116"/>
         <source>Symmetric</source>
-        <translation >Simmetrik</translation>
+        <translation>Simmetrik</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="127"/>
         <source>Gain (dB)</source>
-        <translation >Güýçlendirme (dB)</translation>
+        <translation>Güýçlendirme (dB)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="29"/>
         <source>Horizontal position (%)</source>
-        <translation >Kese ýagdaýy (%)</translation>
+        <translation>Kese ýagdaýy (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="48"/>
         <source>Vertical position (%)</source>
-        <translation >Dik ýagdaýy (%)</translation>
+        <translation>Dik ýagdaýy (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="67"/>
         <source>Ball size (%)</source>
-        <translation >Şaryň ölçegi (%)</translation>
+        <translation>Şaryň ölçegi (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="86"/>
         <source>Mirror rows</source>
-        <translation >Aýna hatarlary</translation>
+        <translation>Aýna hatarlary</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="105"/>
         <source>Spin speed (°/s)</source>
-        <translation >Aýlanma tizligi (°/s)</translation>
+        <translation>Aýlanma tizligi (°/s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="124"/>
         <source>Lights</source>
-        <translation >Çyralar</translation>
+        <translation>Çyralar</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="143"/>
         <source>Light intensity (%)</source>
-        <translation >Ýagtylygyň güýji (%)</translation>
+        <translation>Ýagtylygyň güýji (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="162"/>
         <source>Light spot size (%)</source>
-        <translation >Ýagtylyk tegmiliniň ölçegi (%)</translation>
+        <translation>Ýagtylyk tegmiliniň ölçegi (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="181"/>
         <source>Strobe (%)</source>
-        <translation >Strob (%)</translation>
+        <translation>Strob (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="200"/>
         <source>Room darkness (%)</source>
-        <translation >Otagyň garaňkylygy (%)</translation>
+        <translation>Otagyň garaňkylygy (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="219"/>
         <source>Video in the mirrors (%)</source>
-        <translation >Aýnalar içindäki wideo (%)</translation>
+        <translation>Aýnalar içindäki wideo (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="238"/>
         <source>Sensitivity (dB)</source>
-        <translation >Duýgurlyk (dB)</translation>
+        <translation>Duýgurlyk (dB)</translation>
     </message>
 </context>
 </TS>

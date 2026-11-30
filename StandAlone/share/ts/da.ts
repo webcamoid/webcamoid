@@ -1484,7 +1484,7 @@
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="309"/>
         <source>Copy the URL to the clipboard</source>
-        <translation>Kopiér URL'en til udklipsholderen</translation>
+        <translation>Kopiér URL&apos;en til udklipsholderen</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="317"/>

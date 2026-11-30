@@ -150,7 +150,7 @@
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="28"/>
         <source>Audio Encoder Options</source>
-        <translation>Opcions del codificador d'àudio</translation>
+        <translation>Opcions del codificador d&apos;àudio</translation>
     </message>
     <message>
         <location filename="../qml/AudioCodecOptions.qml" line="205"/>
@@ -405,7 +405,7 @@
         <location filename="../qml/ColorSchemeAddEdit.qml" line="639"/>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="919"/>
         <source>Ok</source>
-        <translation>D'acord</translation>
+        <translation>D&apos;acord</translation>
     </message>
     <message>
         <location filename="../qml/ColorSchemeAddEdit.qml" line="647"/>
@@ -874,17 +874,17 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="56"/>
         <source>Webcamoid will close and the installer will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation>Webcamoid es tancarà i s'iniciarà l'instal·lador. Si esteu fent una transmissió en directe, gravant o fent alguna cosa important, acabeu-ho primer.&lt;br /&gt;&lt;br /&gt;Voleu instal·lar la versió nova ara?</translation>
+        <translation>Webcamoid es tancarà i s&apos;iniciarà l&apos;instal·lador. Si esteu fent una transmissió en directe, gravant o fent alguna cosa important, acabeu-ho primer.&lt;br /&gt;&lt;br /&gt;Voleu instal·lar la versió nova ara?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="58"/>
         <source>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</source>
-        <translation>S'obrirà una finestra del terminal per compilar i instal·lar la versió nova al Mac. Això pot trigar força i pot ser que us demani la contrasenya d'administrador. Mentrestant podeu continuar utilitzant Webcamoid: quan acabi la compilació, l'instal·lador us demanarà que el tanqueu per completar la instal·lació.&lt;br /&gt;&lt;br /&gt;Voleu començar ara?</translation>
+        <translation>S&apos;obrirà una finestra del terminal per compilar i instal·lar la versió nova al Mac. Això pot trigar força i pot ser que us demani la contrasenya d&apos;administrador. Mentrestant podeu continuar utilitzant Webcamoid: quan acabi la compilació, l&apos;instal·lador us demanarà que el tanqueu per completar la instal·lació.&lt;br /&gt;&lt;br /&gt;Voleu començar ara?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="60"/>
         <source>Webcamoid will close and the new version will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to run the new version now?</source>
-        <translation>Webcamoid es tancarà i s'iniciarà la versió nova. Si esteu fent una transmissió en directe, gravant o fent alguna cosa important, acabeu-ho primer.&lt;br /&gt;&lt;br /&gt;Voleu executar la versió nova ara?</translation>
+        <translation>Webcamoid es tancarà i s&apos;iniciarà la versió nova. Si esteu fent una transmissió en directe, gravant o fent alguna cosa important, acabeu-ho primer.&lt;br /&gt;&lt;br /&gt;Voleu executar la versió nova ara?</translation>
     </message>
 </context>
 <context>
@@ -1070,22 +1070,22 @@
     <message>
         <location filename="../qml/EncodingConfig.qml" line="297"/>
         <source>Audio bitrate (kbps)</source>
-        <translation>Taxa de bits de l'àudio (kbps)</translation>
+        <translation>Taxa de bits de l&apos;àudio (kbps)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="314"/>
         <source>Audio sampling rate (Hz)</source>
-        <translation>Freqüència de mostreig de l'àudio (Hz)</translation>
+        <translation>Freqüència de mostreig de l&apos;àudio (Hz)</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="332"/>
         <source>Advanced audio options</source>
-        <translation>Opcions avançades d'àudio</translation>
+        <translation>Opcions avançades d&apos;àudio</translation>
     </message>
     <message>
         <location filename="../qml/EncodingConfig.qml" line="344"/>
         <source>Audio codec associations</source>
-        <translation>Associacions de còdecs d'àudio</translation>
+        <translation>Associacions de còdecs d&apos;àudio</translation>
     </message>
 </context>
 <context>
@@ -1093,12 +1093,12 @@
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="31"/>
         <source>Camera not found</source>
-        <translation>No s'ha trobat la càmera</translation>
+        <translation>No s&apos;ha trobat la càmera</translation>
     </message>
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="41"/>
         <source>It was not found any connected camera.&lt;br/&gt;Fallingback to the screen capture.</source>
-        <translation>No s'ha trobat cap càmera connectada.&lt;br/&gt;Es passarà a la captura de pantalla.</translation>
+        <translation>No s&apos;ha trobat cap càmera connectada.&lt;br/&gt;Es passarà a la captura de pantalla.</translation>
     </message>
 </context>
 <context>
@@ -1197,12 +1197,12 @@
     <message>
         <location filename="../../src/githubauth.cpp" line="188"/>
         <source>Missing GitHub client ID</source>
-        <translation>Falta l'identificador de client de GitHub</translation>
+        <translation>Falta l&apos;identificador de client de GitHub</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="220"/>
         <source>No valid refresh token</source>
-        <translation>No hi ha cap testimoni d'actualització vàlid</translation>
+        <translation>No hi ha cap testimoni d&apos;actualització vàlid</translation>
     </message>
 </context>
 <context>
@@ -1368,12 +1368,12 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="76"/>
         <source>Image shown while there is no video. If it is empty, random noise is shown. The audio is silence.</source>
-        <translation>Imatge que es mostra quan no hi ha vídeo. Si és buida, es mostra soroll aleatori. L'àudio és silenci.</translation>
+        <translation>Imatge que es mostra quan no hi ha vídeo. Si és buida, es mostra soroll aleatori. L&apos;àudio és silenci.</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="91"/>
         <source>Image file</source>
-        <translation>Fitxer d'imatge</translation>
+        <translation>Fitxer d&apos;imatge</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="94"/>
@@ -1408,7 +1408,7 @@
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="152"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation>Fitxers d'imatge (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
+        <translation>Fitxers d&apos;imatge (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingAdvanced.qml" line="153"/>
@@ -1452,7 +1452,7 @@
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="189"/>
         <source>Enable authentication</source>
-        <translation>Activa l'autenticació</translation>
+        <translation>Activa l&apos;autenticació</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="206"/>
@@ -1474,7 +1474,7 @@
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="290"/>
         <source>Open URL in the webbrowser</source>
-        <translation>Obre l'URL al navegador web</translation>
+        <translation>Obre l&apos;URL al navegador web</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="297"/>
@@ -1484,7 +1484,7 @@
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="309"/>
         <source>Copy the URL to the clipboard</source>
-        <translation>Copia l'URL al porta-retalls</translation>
+        <translation>Copia l&apos;URL al porta-retalls</translation>
     </message>
     <message>
         <location filename="../qml/LocalStreamingOptions.qml" line="317"/>
@@ -1728,13 +1728,13 @@
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/src/audiometer.cpp" line="25"/>
         <source>Audio Level Meter</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioMeter)</extracomment>
-        <translation>Mesurador de nivell d'àudio</translation>
+        <translation>Mesurador de nivell d&apos;àudio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/src/audiowarp.cpp" line="25"/>
         <source>Audio Radial Warp</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AudioWarp)</extracomment>
-        <translation>Deformació radial d'àudio</translation>
+        <translation>Deformació radial d&apos;àudio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cartoon/src/cartoon.cpp" line="25"/>
@@ -1908,7 +1908,7 @@
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/src/lensdistortion.cpp" line="25"/>
         <source>Lens Distortion</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/LensDistortion)</extracomment>
-        <translation>Distorsió de l'objectiu</translation>
+        <translation>Distorsió de l&apos;objectiu</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Life/src/life.cpp" line="25"/>
@@ -1944,13 +1944,13 @@
         <location filename="../../../libAvKys/ExtraPlugins/OilPaint/src/oilpaint.cpp" line="25"/>
         <source>Oil Paint</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/OilPaint)</extracomment>
-        <translation>Pintura a l'oli</translation>
+        <translation>Pintura a l&apos;oli</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Otsu/src/otsu.cpp" line="25"/>
         <source>Otsu threshold</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/Otsu)</extracomment>
-        <translation>Llindar d'Otsu</translation>
+        <translation>Llindar d&apos;Otsu</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Photocopy/src/photocopy.cpp" line="25"/>
@@ -1992,7 +1992,7 @@
         <location filename="../../../libAvKys/ExtraPlugins/ScanLines/src/scanlines.cpp" line="25"/>
         <source>Scan Lines</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/ScanLines)</extracomment>
-        <translation>Línies d'escaneig</translation>
+        <translation>Línies d&apos;escaneig</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/src/shagadelic.cpp" line="25"/>
@@ -2046,25 +2046,25 @@
         <location filename="../../../libAvKys/Plugins/AdjustHSL/src/adjusthsl.cpp" line="25"/>
         <source>Adjust HSL</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AdjustHSL)</extracomment>
-        <translation>Ajusta l'HSL</translation>
+        <translation>Ajusta l&apos;HSL</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AspectRatio/src/aspectratio.cpp" line="25"/>
         <source>Aspect ratio</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/AspectRatio)</extracomment>
-        <translation>Relació d'aspecte</translation>
+        <translation>Relació d&apos;aspecte</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/alsa/src/plugin.cpp" line="25"/>
         <source>Capture audio using ALSA</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/ALSA)</extracomment>
-        <translation>Captura d'àudio amb ALSA</translation>
+        <translation>Captura d&apos;àudio amb ALSA</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/androidaudio/src/plugin.cpp" line="25"/>
         <source>Play and capture audio using Android JNI Audio API</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/AndroidJNI)</extracomment>
-        <translation>Reprodueix i captura àudio amb l'API Android JNI Audio</translation>
+        <translation>Reprodueix i captura àudio amb l&apos;API Android JNI Audio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/audiodevice.cpp" line="25"/>
@@ -2076,31 +2076,31 @@
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/ndkaudio/src/plugin.cpp" line="25"/>
         <source>Play and capture audio using Android NDK Audio API</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/NDKAudio)</extracomment>
-        <translation>Reprodueix i captura àudio amb l'API Android NDK Audio</translation>
+        <translation>Reprodueix i captura àudio amb l&apos;API Android NDK Audio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/pipewire/src/plugin.cpp" line="27"/>
         <source>Capture audio using PipeWire</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PipeWire)</extracomment>
-        <translation>Captura d'àudio amb PipeWire</translation>
+        <translation>Captura d&apos;àudio amb PipeWire</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/portaudio/src/plugin.cpp" line="25"/>
         <source>Capture audio using PortAudio</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PortAudio)</extracomment>
-        <translation>Captura d'àudio amb PortAudio</translation>
+        <translation>Captura d&apos;àudio amb PortAudio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/pulseaudio/src/plugin.cpp" line="25"/>
         <source>Capture audio using PulseAudio</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/PulseAudio)</extracomment>
-        <translation>Captura d'àudio amb PulseAudio</translation>
+        <translation>Captura d&apos;àudio amb PulseAudio</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/AudioDevice/src/wasapi/src/plugin.cpp" line="25"/>
         <source>Capture audio using WASAPI</source>
         <extracomment>Name of the plugin or video effect (AudioSource/AudioDevice/Impl/WASAPI)</extracomment>
-        <translation>Captura d'àudio amb WASAPI</translation>
+        <translation>Captura d&apos;àudio amb WASAPI</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Blur/src/blur.cpp" line="25"/>
@@ -2118,7 +2118,7 @@
         <location filename="../../../libAvKys/Plugins/Codecs/Audio/Encoders/ffmpeg/src/audioencoderffmpeg.cpp" line="25"/>
         <source>FFmpeg audio encoders</source>
         <extracomment>Name of the plugin or video effect (AudioEncoder/Framework/FFmpeg)</extracomment>
-        <translation>Codificadors d'àudio FFmpeg</translation>
+        <translation>Codificadors d&apos;àudio FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Codecs/Format/Muxers/ffmpeg/src/videomuxerffmpeg.cpp" line="25"/>
@@ -2202,7 +2202,7 @@
         <location filename="../../../libAvKys/Plugins/FillAudioGaps/src/fillaudiogaps.cpp" line="25"/>
         <source>Fill audio frames with the missing samples</source>
         <extracomment>Name of the plugin or video effect (AudioFilter/FillAudioGaps)</extracomment>
-        <translation>Omple els fotogrames d'àudio amb les mostres que falten</translation>
+        <translation>Omple els fotogrames d&apos;àudio amb les mostres que falten</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Flip/src/flip.cpp" line="25"/>
@@ -2238,13 +2238,13 @@
         <location filename="../../../libAvKys/Plugins/MultiSrc/src/ffmpeg/src/plugin.cpp" line="25"/>
         <source>Capture video and audio from a file using FFmpeg</source>
         <extracomment>Name of the plugin or video effect (MultimediaSource/MultiSrc/Impl/FFmpeg)</extracomment>
-        <translation>Captura vídeo i àudio d'un fitxer amb FFmpeg</translation>
+        <translation>Captura vídeo i àudio d&apos;un fitxer amb FFmpeg</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/MultiSrc/src/multisrc.cpp" line="25"/>
         <source>Capture video and audio from a file</source>
         <extracomment>Name of the plugin or video effect (MultimediaSource/MultiSrc)</extracomment>
-        <translation>Captura vídeo i àudio d'un fitxer</translation>
+        <translation>Captura vídeo i àudio d&apos;un fitxer</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Normalize/src/normalize.cpp" line="25"/>
@@ -2256,7 +2256,7 @@
         <location filename="../../../libAvKys/Plugins/PacketSync/src/packetsync.cpp" line="25"/>
         <source>Sort audio and video packets in time</source>
         <extracomment>Name of the plugin or video effect (Utils/PacketSync)</extracomment>
-        <translation>Ordena els paquets d'àudio i vídeo per temps</translation>
+        <translation>Ordena els paquets d&apos;àudio i vídeo per temps</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Pixelate/src/pixelate.cpp" line="25"/>
@@ -2292,7 +2292,7 @@
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="33"/>
         <source>RISC-V Vector Extension optimizations for the core library</source>
         <extracomment>Name of the plugin or video effect (SimdOptimizations/Core/Impl/RVV)</extracomment>
-        <translation>Optimitzacions de l'extensió vectorial RISC-V per a la biblioteca principal</translation>
+        <translation>Optimitzacions de l&apos;extensió vectorial RISC-V per a la biblioteca principal</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/SimdCore/commons/plugin.cpp" line="35"/>
@@ -2340,7 +2340,7 @@
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/androidcamera/src/plugin.cpp" line="25"/>
         <source>Capture video using Android JNI Camera API</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/AndroidJNI)</extracomment>
-        <translation>Captura vídeo amb l'API Android JNI Camera</translation>
+        <translation>Captura vídeo amb l&apos;API Android JNI Camera</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/dshow/src/plugin.cpp" line="25"/>
@@ -2358,7 +2358,7 @@
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/ndkcamera/src/plugin.cpp" line="25"/>
         <source>Capture video using Android NDK Camera API</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/AndroidNDK)</extracomment>
-        <translation>Captura vídeo amb l'API Android NDK Camera</translation>
+        <translation>Captura vídeo amb l&apos;API Android NDK Camera</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/pipewire/src/plugin.cpp" line="27"/>
@@ -2382,7 +2382,7 @@
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/capture/v4l2sys/src/plugin.cpp" line="27"/>
         <source>Capture video using V4L2 with wrapper library</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture/Impl/libV4L2)</extracomment>
-        <translation>Captura vídeo amb V4L2 mitjançant una biblioteca d'embolcall</translation>
+        <translation>Captura vídeo amb V4L2 mitjançant una biblioteca d&apos;embolcall</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/convert/ffmpeg/src/plugin.cpp" line="25"/>
@@ -2394,7 +2394,7 @@
         <location filename="../../../libAvKys/Plugins/VideoCapture/src/videocapture.cpp" line="25"/>
         <source>Capture video from a camera</source>
         <extracomment>Name of the plugin or video effect (VideoSource/CameraCapture)</extracomment>
-        <translation>Captura vídeo d'una càmera</translation>
+        <translation>Captura vídeo d&apos;una càmera</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Vignette/src/vignette.cpp" line="25"/>
@@ -2668,12 +2668,12 @@
         <location filename="../../src/dailybuildinstaller.cpp" line="276"/>
         <location filename="../../src/dailybuildinstaller.cpp" line="293"/>
         <source>Cannot start the installer %1</source>
-        <translation>No es pot iniciar l'instal·lador %1</translation>
+        <translation>No es pot iniciar l&apos;instal·lador %1</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="236"/>
         <source>Cannot share %1 with the installer</source>
-        <translation>No es pot compartir %1 amb l'instal·lador</translation>
+        <translation>No es pot compartir %1 amb l&apos;instal·lador</translation>
     </message>
     <message>
         <location filename="../../src/dailybuildinstaller.cpp" line="303"/>
@@ -2746,7 +2746,7 @@
     <message>
         <location filename="../../src/githubauth.cpp" line="392"/>
         <source>Authorization was denied</source>
-        <translation>S'ha denegat l'autorització</translation>
+        <translation>S&apos;ha denegat l&apos;autorització</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="427"/>
@@ -2762,7 +2762,7 @@
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="465"/>
         <source>GitHub rate limit reached, try again later</source>
-        <translation>S'ha assolit el límit de sol·licituds de GitHub; torneu-ho a provar més tard</translation>
+        <translation>S&apos;ha assolit el límit de sol·licituds de GitHub; torneu-ho a provar més tard</translation>
     </message>
     <message>
         <location filename="../../src/githubdailybuilds.cpp" line="468"/>
@@ -2773,7 +2773,7 @@
     <message>
         <location filename="../../src/dailybuilds.cpp" line="416"/>
         <source>Allow Webcamoid to install apps in the Android settings that just opened, then try again.</source>
-        <translation>Permeteu que Webcamoid instal·li aplicacions a la configuració d'Android que s'acaba d'obrir i torneu-ho a provar.</translation>
+        <translation>Permeteu que Webcamoid instal·li aplicacions a la configuració d&apos;Android que s&apos;acaba d&apos;obrir i torneu-ho a provar.</translation>
     </message>
 </context>
 <context>
@@ -3159,7 +3159,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="153"/>
         <source>A newer daily build was skipped</source>
-        <translation>S'ha omès una compilació diària més recent</translation>
+        <translation>S&apos;ha omès una compilació diària més recent</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="154"/>
@@ -3189,7 +3189,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="213"/>
         <source>Update channel</source>
-        <translation>Canal d'actualització</translation>
+        <translation>Canal d&apos;actualització</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="222"/>
@@ -3254,7 +3254,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="384"/>
         <source>Waiting for authorization... the code expires in %1</source>
-        <translation>Esperant l'autorització... el codi caduca d'aquí a %1</translation>
+        <translation>Esperant l&apos;autorització... el codi caduca d&apos;aquí a %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="390"/>
@@ -3280,7 +3280,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="419"/>
         <source>This system has no secure storage for credentials, so your session will not be saved. You will have to sign in again the next time you check for updates after restarting Webcamoid.</source>
-        <translation>Aquest sistema no disposa d'emmagatzematge segur per a les credencials, de manera que la sessió no es desarà. Haureu de tornar a iniciar la sessió la propera vegada que cerqueu actualitzacions després de reiniciar Webcamoid.</translation>
+        <translation>Aquest sistema no disposa d&apos;emmagatzematge segur per a les credencials, de manera que la sessió no es desarà. Haureu de tornar a iniciar la sessió la propera vegada que cerqueu actualitzacions després de reiniciar Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
@@ -3295,32 +3295,32 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="464"/>
         <source>Checking for the latest daily build...</source>
-        <translation>S'està comprovant si hi ha una compilació diària més recent...</translation>
+        <translation>S&apos;està comprovant si hi ha una compilació diària més recent...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="514"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation>La baixada s'ha completat i verificat. Android us demanarà que confirmeu la instal·lació.</translation>
+        <translation>La baixada s&apos;ha completat i verificat. Android us demanarà que confirmeu la instal·lació.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="516"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation>La baixada s'ha completat i verificat. Webcamoid es tancarà per executar l'instal·lador.</translation>
+        <translation>La baixada s&apos;ha completat i verificat. Webcamoid es tancarà per executar l&apos;instal·lador.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="518"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation>La baixada s'ha completat i verificat. La versió nova es compilarà i instal·larà des d'una finestra del terminal; mentrestant podeu continuar utilitzant Webcamoid.</translation>
+        <translation>La baixada s&apos;ha completat i verificat. La versió nova es compilarà i instal·larà des d&apos;una finestra del terminal; mentrestant podeu continuar utilitzant Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="520"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation>La baixada s'ha completat i verificat. Webcamoid es tancarà per executar la versió nova.</translation>
+        <translation>La baixada s&apos;ha completat i verificat. Webcamoid es tancarà per executar la versió nova.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="528"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation>L'instal·lador s'està executant al terminal. Quan acabi la compilació, us demanarà que tanqueu Webcamoid per completar la instal·lació.</translation>
+        <translation>L&apos;instal·lador s&apos;està executant al terminal. Quan acabi la compilació, us demanarà que tanqueu Webcamoid per completar la instal·lació.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="538"/>
@@ -3383,7 +3383,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="36"/>
         <source>Downloading the new daily build</source>
-        <translation>S'està baixant la compilació diària nova</translation>
+        <translation>S&apos;està baixant la compilació diària nova</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="38"/>
@@ -3418,32 +3418,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="188"/>
         <source>Downloading and verifying the new build. You can keep using Webcamoid meanwhile.</source>
-        <translation>S'està baixant i verificant la compilació nova. Mentrestant podeu continuar utilitzant Webcamoid.</translation>
+        <translation>S&apos;està baixant i verificant la compilació nova. Mentrestant podeu continuar utilitzant Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="209"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation>La baixada s'ha completat i verificat. Android us demanarà que confirmeu la instal·lació.</translation>
+        <translation>La baixada s&apos;ha completat i verificat. Android us demanarà que confirmeu la instal·lació.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="211"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation>La baixada s'ha completat i verificat. Webcamoid es tancarà per executar l'instal·lador.</translation>
+        <translation>La baixada s&apos;ha completat i verificat. Webcamoid es tancarà per executar l&apos;instal·lador.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="213"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation>La baixada s'ha completat i verificat. La versió nova es compilarà i instal·larà des d'una finestra del terminal; mentrestant podeu continuar utilitzant Webcamoid.</translation>
+        <translation>La baixada s&apos;ha completat i verificat. La versió nova es compilarà i instal·larà des d&apos;una finestra del terminal; mentrestant podeu continuar utilitzant Webcamoid.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="215"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation>La baixada s'ha completat i verificat. Webcamoid es tancarà per executar la versió nova.</translation>
+        <translation>La baixada s&apos;ha completat i verificat. Webcamoid es tancarà per executar la versió nova.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="224"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation>L'instal·lador s'està executant al terminal. Quan acabi la compilació, us demanarà que tanqueu Webcamoid per completar la instal·lació.</translation>
+        <translation>L&apos;instal·lador s&apos;està executant al terminal. Quan acabi la compilació, us demanarà que tanqueu Webcamoid per completar la instal·lació.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="252"/>
@@ -3558,12 +3558,12 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="100"/>
         <source>There are no audio inputs, please add an audio input for this effect to work.</source>
-        <translation>No hi ha cap entrada d'àudio. Afegiu-ne una perquè aquest efecte funcioni.</translation>
+        <translation>No hi ha cap entrada d&apos;àudio. Afegiu-ne una perquè aquest efecte funcioni.</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation>Aquesta font de vídeo no està associada a cap entrada d'àudio. Associeu la &lt;a href=&quot;source&quot;&gt;font&lt;/a&gt; a una entrada d'àudio perquè aquest efecte funcioni.</translation>
+        <translation>Aquesta font de vídeo no està associada a cap entrada d&apos;àudio. Associeu la &lt;a href=&quot;source&quot;&gt;font&lt;/a&gt; a una entrada d&apos;àudio perquè aquest efecte funcioni.</translation>
     </message>
 </context>
 <context>
@@ -3689,7 +3689,7 @@
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="112"/>
         <source>Edit media URL source</source>
-        <translation>Edita la font d'URL multimèdia</translation>
+        <translation>Edita la font d&apos;URL multimèdia</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="116"/>
@@ -3699,7 +3699,7 @@
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="117"/>
         <source>Add media URL source</source>
-        <translation>Afegeix una font d'URL multimèdia</translation>
+        <translation>Afegeix una font d&apos;URL multimèdia</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="151"/>
@@ -3817,7 +3817,7 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="207"/>
         <source>Aspect ratio mode</source>
-        <translation>Mode de relació d'aspecte</translation>
+        <translation>Mode de relació d&apos;aspecte</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="209"/>
@@ -3837,7 +3837,7 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="255"/>
         <source>Associated audio device</source>
-        <translation>Dispositiu d'àudio associat</translation>
+        <translation>Dispositiu d&apos;àudio associat</translation>
     </message>
 </context>
 <context>
@@ -4053,7 +4053,7 @@
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="115"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation>Fitxers d'imatge (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
+        <translation>Fitxers d&apos;imatge (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="116"/>
@@ -4144,7 +4144,7 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="178"/>
         <source>Audio codec</source>
-        <translation>Còdec d'àudio</translation>
+        <translation>Còdec d&apos;àudio</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="193"/>
@@ -4234,7 +4234,7 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="32"/>
         <source>Using as virtual camera</source>
-        <translation>S'utilitza com a càmera virtual</translation>
+        <translation>S&apos;utilitza com a càmera virtual</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="54"/>
@@ -5211,7 +5211,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="533"/>
         <source>Adjust the size and position of the face marker area.</source>
-        <translation>Ajusta la mida i la posició de l'àrea del marcador facial.</translation>
+        <translation>Ajusta la mida i la posició de l&apos;àrea del marcador facial.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="562"/>
@@ -5231,7 +5231,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="644"/>
         <source>Keep the marker in its last position for some time after the face is lost, to avoid showing the face when the detector misses it. Set to 0 to disable.</source>
-        <translation>Mantén el marcador a l'última posició durant una estona després de perdre la cara, per evitar mostrar-la quan el detector no la detecti. Estableix 0 per desactivar-ho.</translation>
+        <translation>Mantén el marcador a l&apos;última posició durant una estona després de perdre la cara, per evitar mostrar-la quan el detector no la detecti. Estableix 0 per desactivar-ho.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="652"/>
@@ -5362,7 +5362,7 @@
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="188"/>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="148"/>
         <source>Keep aspect ratio</source>
-        <translation>Mantén la relació d'aspecte</translation>
+        <translation>Mantén la relació d&apos;aspecte</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="196"/>
@@ -6286,17 +6286,17 @@
     <message>
         <location filename="../qml/main.qml" line="183"/>
         <source>Creating &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation>S'està creant la càmera virtual &lt;b&gt;%1&lt;/b&gt;</translation>
+        <translation>S&apos;està creant la càmera virtual &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="193"/>
         <source>Editing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation>S'està editant la càmera virtual &lt;b&gt;%1&lt;/b&gt;</translation>
+        <translation>S&apos;està editant la càmera virtual &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="203"/>
         <source>Removing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation>S'està eliminant la càmera virtual &lt;b&gt;%1&lt;/b&gt;</translation>
+        <translation>S&apos;està eliminant la càmera virtual &lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="386"/>
@@ -6557,7 +6557,7 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="134"/>
         <source>The text updates automatically when the file changes.</source>
-        <translation>El text s'actualitza automàticament quan canvia el fitxer.</translation>
+        <translation>El text s&apos;actualitza automàticament quan canvia el fitxer.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="148"/>
@@ -6677,7 +6677,7 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="319"/>
         <source>Background fits the text</source>
-        <translation>El fons s'adapta al text</translation>
+        <translation>El fons s&apos;adapta al text</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="327"/>
@@ -6722,32 +6722,32 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="377"/>
         <source>Enable background shadow</source>
-        <translation>Activa l'ombra del fons</translation>
+        <translation>Activa l&apos;ombra del fons</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="385"/>
         <source>Background shadow color</source>
-        <translation>Color de l'ombra del fons</translation>
+        <translation>Color de l&apos;ombra del fons</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="387"/>
         <source>Choose the background shadow color</source>
-        <translation>Tria el color de l'ombra del fons</translation>
+        <translation>Tria el color de l&apos;ombra del fons</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="397"/>
         <source>Background shadow horizontal offset (pixels)</source>
-        <translation>Desplaçament horitzontal de l'ombra del fons (píxels)</translation>
+        <translation>Desplaçament horitzontal de l&apos;ombra del fons (píxels)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="406"/>
         <source>Background shadow vertical offset (pixels)</source>
-        <translation>Desplaçament vertical de l'ombra del fons (píxels)</translation>
+        <translation>Desplaçament vertical de l&apos;ombra del fons (píxels)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="415"/>
         <source>Background shadow blur (pixels)</source>
-        <translation>Desenfocament de l'ombra del fons (píxels)</translation>
+        <translation>Desenfocament de l&apos;ombra del fons (píxels)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="427"/>
@@ -6807,12 +6807,12 @@
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="513"/>
         <source>Enable shadow</source>
-        <translation>Activa l'ombra</translation>
+        <translation>Activa l&apos;ombra</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="523"/>
         <source>Choose the shadow color</source>
-        <translation>Tria el color de l'ombra</translation>
+        <translation>Tria el color de l&apos;ombra</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="533"/>
@@ -6857,12 +6857,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="96"/>
         <source>Loop: while Freeze is off, the last seconds of video are kept in memory. When Freeze is on, they are played back and forth.</source>
-        <translation>Bucle: mentre la congelació està desactivada, els darrers segons del vídeo es mantenen a la memòria. Quan s'activa la congelació, es reprodueixen endavant i enrere.</translation>
+        <translation>Bucle: mentre la congelació està desactivada, els darrers segons del vídeo es mantenen a la memòria. Quan s&apos;activa la congelació, es reprodueixen endavant i enrere.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="97"/>
         <source>Still: when Freeze is on, the current frame is kept on the output.</source>
-        <translation>Imatge fixa: quan s'activa la congelació, el fotograma actual es manté a la sortida.</translation>
+        <translation>Imatge fixa: quan s&apos;activa la congelació, el fotograma actual es manté a la sortida.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="106"/>
@@ -6882,7 +6882,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="167"/>
         <source>The loop is stored at this height or lower and scaled up when played. Estimated memory: %1 MiB (30 FPS, 16:9).</source>
-        <translation>El bucle s'emmagatzema a aquesta alçada o inferior i s'amplia durant la reproducció. Memòria estimada: %1 MiB (30 FPS, 16:9).</translation>
+        <translation>El bucle s&apos;emmagatzema a aquesta alçada o inferior i s&apos;amplia durant la reproducció. Memòria estimada: %1 MiB (30 FPS, 16:9).</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="30"/>
@@ -6922,17 +6922,17 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="72"/>
         <source>Sweep speed</source>
-        <translation>Velocitat de l'escombratge</translation>
+        <translation>Velocitat de l&apos;escombratge</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="90"/>
         <source>Sweep width</source>
-        <translation>Amplada de l'escombratge</translation>
+        <translation>Amplada de l&apos;escombratge</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="108"/>
         <source>Fade speed</source>
-        <translation>Velocitat d'esvaïment</translation>
+        <translation>Velocitat d&apos;esvaïment</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="126"/>
@@ -7002,7 +7002,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="62"/>
         <source>Fill time (s)</source>
-        <translation>Temps d'emplenament (s)</translation>
+        <translation>Temps d&apos;emplenament (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="80"/>
@@ -7017,12 +7017,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="116"/>
         <source>Explosion time (s)</source>
-        <translation>Temps d'explosió (s)</translation>
+        <translation>Temps d&apos;explosió (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="134"/>
         <source>Explosion power</source>
-        <translation>Potència de l'explosió</translation>
+        <translation>Potència de l&apos;explosió</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="152"/>
@@ -7067,12 +7067,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="94"/>
         <source>Elephant speed</source>
-        <translation>Velocitat de l'elefant</translation>
+        <translation>Velocitat de l&apos;elefant</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="112"/>
         <source>Elephant size</source>
-        <translation>Mida de l'elefant</translation>
+        <translation>Mida de l&apos;elefant</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="130"/>
@@ -7092,7 +7092,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="44"/>
         <source>Waveform</source>
-        <translation>Forma d'ona</translation>
+        <translation>Forma d&apos;ona</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="48"/>
@@ -7172,7 +7172,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="200"/>
         <source>Room darkness (%)</source>
-        <translation>Foscor de l'habitació (%)</translation>
+        <translation>Foscor de l&apos;habitació (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="219"/>

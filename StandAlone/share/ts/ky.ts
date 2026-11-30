@@ -1197,7 +1197,7 @@
     <message>
         <location filename="../../src/githubauth.cpp" line="188"/>
         <source>Missing GitHub client ID</source>
-        <translation>GitHub кардарынын ID'си жок</translation>
+        <translation>GitHub кардарынын ID&apos;си жок</translation>
     </message>
     <message>
         <location filename="../../src/githubauth.cpp" line="220"/>

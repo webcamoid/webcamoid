@@ -3214,7 +3214,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation>Последни компилации за разработка, обновявани всеки ден. Все още не сте спонсор? &lt;a href="sponsor"&gt;Станете спонсор&lt;/a&gt;, за да получите достъп.</translation>
+        <translation>Последни компилации за разработка, обновявани всеки ден. Все още не сте спонсор? &lt;a href=&quot;sponsor&quot;&gt;Станете спонсор&lt;/a&gt;, за да получите достъп.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
@@ -3285,7 +3285,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation>Уверете се, че спонсорирате проекта и сте приели поканата за частното хранилище. &lt;a href="sponsor"&gt;Станете спонсор&lt;/a&gt;</translation>
+        <translation>Уверете се, че спонсорирате проекта и сте приели поканата за частното хранилище. &lt;a href=&quot;sponsor&quot;&gt;Станете спонсор&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>
@@ -3563,7 +3563,7 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation>Този видеоизточник не е свързан с аудио вход; свържете &lt;a href="source"&gt;източника&lt;/a&gt; с аудио вход, за да работи този ефект.</translation>
+        <translation>Този видеоизточник не е свързан с аудио вход; свържете &lt;a href=&quot;source&quot;&gt;източника&lt;/a&gt; с аудио вход, за да работи този ефект.</translation>
     </message>
 </context>
 <context>
@@ -4254,7 +4254,7 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation>За повече информация можете да прочетете &lt;a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras"&gt;документацията на Microsoft за мрежовите камери&lt;/a&gt;</translation>
+        <translation>За повече информация можете да прочетете &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;документацията на Microsoft за мрежовите камери&lt;/a&gt;</translation>
     </message>
 </context>
 <context>

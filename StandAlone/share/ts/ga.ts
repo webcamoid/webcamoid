@@ -2709,7 +2709,7 @@
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="275"/>
         <source>Refusing an insecure redirection</source>
-        <translation>Diúltaítear d'atreorú neamhshlán</translation>
+        <translation>Diúltaítear d&apos;atreorú neamhshlán</translation>
     </message>
     <message>
         <location filename="../../src/githubassetdownloader.cpp" line="288"/>
@@ -3215,7 +3215,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation>Na leaganacha forbartha is déanaí, nuashonraithe gach lá. Nach urraitheoir thú fós? &lt;a href=&quot;sponsor&quot;&gt;Bí i d'urraitheoir&lt;/a&gt; chun rochtain a fháil orthu.</translation>
+        <translation>Na leaganacha forbartha is déanaí, nuashonraithe gach lá. Nach urraitheoir thú fós? &lt;a href=&quot;sponsor&quot;&gt;Bí i d&apos;urraitheoir&lt;/a&gt; chun rochtain a fháil orthu.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
@@ -3286,7 +3286,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation>Cinntigh go bhfuil tú ag déanamh urraíochta ar an tionscadal agus gur ghlac tú leis an gcuireadh chuig an stór príobháideach. &lt;a href=&quot;sponsor&quot;&gt;Bí i d'urraitheoir&lt;/a&gt;</translation>
+        <translation>Cinntigh go bhfuil tú ag déanamh urraíochta ar an tionscadal agus gur ghlac tú leis an gcuireadh chuig an stór príobháideach. &lt;a href=&quot;sponsor&quot;&gt;Bí i d&apos;urraitheoir&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>

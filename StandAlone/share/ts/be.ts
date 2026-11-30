@@ -1909,7 +1909,7 @@
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/src/lensdistortion.cpp" line="25"/>
         <source>Lens Distortion</source>
         <extracomment>Name of the plugin or video effect (VideoFilterGL/LensDistortion)</extracomment>
-        <translation>Скажэнне аб'ектыва</translation>
+        <translation>Скажэнне аб&apos;ектыва</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Life/src/life.cpp" line="25"/>
@@ -3215,7 +3215,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation>Апошнія зборкі для распрацоўкі, якія абнаўляюцца кожны дзень. Яшчэ не спонсар? &lt;a href="sponsor"&gt;Станьце спонсарам&lt;/a&gt;, каб атрымаць да іх доступ.</translation>
+        <translation>Апошнія зборкі для распрацоўкі, якія абнаўляюцца кожны дзень. Яшчэ не спонсар? &lt;a href=&quot;sponsor&quot;&gt;Станьце спонсарам&lt;/a&gt;, каб атрымаць да іх доступ.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
@@ -3286,7 +3286,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation>Пераканайцеся, што вы спансіруеце праект і прынялі запрашэнне ў прыватны рэпазіторый. &lt;a href="sponsor"&gt;Станьце спонсарам&lt;/a&gt;</translation>
+        <translation>Пераканайцеся, што вы спансіруеце праект і прынялі запрашэнне ў прыватны рэпазіторый. &lt;a href=&quot;sponsor&quot;&gt;Станьце спонсарам&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>
@@ -3564,7 +3564,7 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation>Гэтая крыніца відэа не звязана з аўдыяўваходам; звяжыце &lt;a href="source"&gt;крыніцу&lt;/a&gt; з аўдыяўваходам, каб гэты эфект працаваў.</translation>
+        <translation>Гэтая крыніца відэа не звязана з аўдыяўваходам; звяжыце &lt;a href=&quot;source&quot;&gt;крыніцу&lt;/a&gt; з аўдыяўваходам, каб гэты эфект працаваў.</translation>
     </message>
 </context>
 <context>
@@ -4255,7 +4255,7 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation>Больш падрабязную інфармацыю можна знайсці ў &lt;a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras"&gt;дакументацыі Microsoft па сеткавых камерах&lt;/a&gt;</translation>
+        <translation>Больш падрабязную інфармацыю можна знайсці ў &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;дакументацыі Microsoft па сеткавых камерах&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -6883,7 +6883,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="167"/>
         <source>The loop is stored at this height or lower and scaled up when played. Estimated memory: %1 MiB (30 FPS, 16:9).</source>
-        <translation>Цыкл захоўваецца з гэтай вышынёй або меншай і маштабуецца пры прайграванні. Прыблізны аб'ём памяці: %1 MiB (30 FPS, 16:9).</translation>
+        <translation>Цыкл захоўваецца з гэтай вышынёй або меншай і маштабуецца пры прайграванні. Прыблізны аб&apos;ём памяці: %1 MiB (30 FPS, 16:9).</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="30"/>
