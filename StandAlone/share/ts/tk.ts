@@ -869,22 +869,22 @@
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="54"/>
         <source>Android will ask you to confirm the installation, and Webcamoid will close when it starts. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation >Android gurnamany tassyklamagyňyzy sorar, gurnama başlanda Webcamoid ýapylar. Akym geçirýän, ýazgy edýän ýa-da möhüm iş bilen meşgullanýan bolsaňyz, ilki ony tamamlaň.&lt;br /&gt;&lt;br /&gt;Täze wersiýany häzir gurmak isleýärsiňizmi?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="56"/>
         <source>Webcamoid will close and the installer will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to install the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation >Webcamoid ýapylar we gurnaýjy işe başlar. Akym geçirýän, ýazgy edýän ýa-da möhüm iş bilen meşgullanýan bolsaňyz, ilki ony tamamlaň.&lt;br /&gt;&lt;br /&gt;Täze wersiýany häzir gurmak isleýärsiňizmi?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="58"/>
         <source>A Terminal window will open to compile and install the new version on your Mac. This can take a long time and may ask for your administrator password. You can keep using Webcamoid meanwhile: when the compilation ends, the installer will ask you to close it to finish the installation.&lt;br /&gt;&lt;br /&gt;Do you want to start now?</source>
-        <translation type="unfinished"></translation>
+        <translation >Mac kompýuteriňizde täze wersiýany düzmek we gurmak üçin Terminal penjiresi açylar. Bu köp wagt alyp biler we administrator parolyny sorap biler. Şol wagt Webcamoid-i ulanmagy dowam etdirip bilersiňiz; düzme tamamlananda, gurnamany gutarmak üçin gurnaýjy programmany ýapmagyňyzy sorar.&lt;br /&gt;&lt;br /&gt;Indi başlamak isleýärsiňizmi?</translation>
     </message>
     <message>
         <location filename="../qml/DailyBuildInstallDialog.qml" line="60"/>
         <source>Webcamoid will close and the new version will start. If you are streaming, recording or doing something important, finish it first.&lt;br /&gt;&lt;br /&gt;Do you want to run the new version now?</source>
-        <translation type="unfinished"></translation>
+        <translation >Webcamoid ýapylar we täze wersiýa işe başlar. Akym geçirýän, ýazgy edýän ýa-da möhüm iş bilen meşgullanýan bolsaňyz, ilki ony tamamlaň.&lt;br /&gt;&lt;br /&gt;Täze wersiýany häzir işletmek isleýärsiňizmi?</translation>
     </message>
 </context>
 <context>
@@ -1098,7 +1098,7 @@
     <message>
         <location filename="../qml/FirstRunFallbackDialog.qml" line="41"/>
         <source>It was not found any connected camera.&lt;br/&gt;Fallingback to the screen capture.</source>
-        <translation type="unfinished"></translation>
+        <translation >Hiç bir birikdirilen kamera tapylmady.&lt;br/&gt;Ekrany surata almak usulyna geçilýär.</translation>
     </message>
 </context>
 <context>
@@ -3214,7 +3214,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation type="unfinished"></translation>
+        <translation >Her gün täzelenýän iň soňky işläp taýýarlama ýygnamalary. Entek hemaýatkär dälmi? Olary açmak üçin &lt;a href=&quot;sponsor&quot;&gt;hemaýatkär boluň&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
@@ -3224,7 +3224,7 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="313"/>
         <source>Sign in with the GitHub account you sponsor with to download the daily builds.</source>
-        <translation type="unfinished"></translation>
+        <translation >Gündelik ýygnamalary ýükläp almak üçin taslama hemaýat edýän GitHub hasabyňyz bilen giriň.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="317"/>
@@ -3280,12 +3280,12 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="419"/>
         <source>This system has no secure storage for credentials, so your session will not be saved. You will have to sign in again the next time you check for updates after restarting Webcamoid.</source>
-        <translation type="unfinished"></translation>
+        <translation >Bu ulgamda giriş maglumatlaryny howpsuz saklamak üçin ýer ýok, şonuň üçin sessiýaňyz ýatda saklanmaz. Webcamoid täzeden başlandan soň täzelenmeleri ilkinji gezek barlanyňyzda ýene girmeli bolarsyňyz.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation >Taslama hemaýat edýändigiňizi we hususy ammara çakylygy kabul edendigiňizi barlaň. &lt;a href=&quot;sponsor&quot;&gt;Hemaýatkär boluň&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>
@@ -3300,27 +3300,27 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="514"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation >Ýükleme tamamlandy we barlandy. Android gurnamany tassyklamagyňyzy sorar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="516"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation type="unfinished"></translation>
+        <translation >Ýükleme tamamlandy we barlandy. Gurnaýjyny işletmek üçin Webcamoid ýapylar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="518"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation >Ýükleme tamamlandy we barlandy. Täze wersiýa Terminal penjiresinde düzülip gurlar; şol wagt Webcamoid-i ulanmagy dowam etdirip bilersiňiz.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="520"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation type="unfinished"></translation>
+        <translation >Ýükleme tamamlandy we barlandy. Täze wersiýany işletmek üçin Webcamoid ýapylar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="528"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation >Gurnaýjy Terminal-da işleýär. Düzme tamamlananda, gurnamany gutarmak üçin Webcamoid-i ýapmagyňyzy sorar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="538"/>
@@ -3423,27 +3423,27 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="209"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation >Ýükleme tamamlandy we barlandy. Android gurnamany tassyklamagyňyzy sorar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="211"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation type="unfinished"></translation>
+        <translation >Ýükleme tamamlandy we barlandy. Gurnaýjyny işletmek üçin Webcamoid ýapylar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="213"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation >Ýükleme tamamlandy we barlandy. Täze wersiýa Terminal penjiresinde düzülip gurlar; şol wagt Webcamoid-i ulanmagy dowam etdirip bilersiňiz.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="215"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation type="unfinished"></translation>
+        <translation >Ýükleme tamamlandy we barlandy. Täze wersiýany işletmek üçin Webcamoid ýapylar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="224"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation >Gurnaýjy Terminal-da işleýär. Düzme tamamlananda, gurnamany gutarmak üçin Webcamoid-i ýapmagyňyzy sorar.</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="252"/>
@@ -3563,7 +3563,7 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation type="unfinished"></translation>
+        <translation >Bu wideo çeşmesi ses girişine birikdirilmedik. Bu effektiň işlemegi üçin &lt;a href=&quot;source&quot;&gt;çeşmäni&lt;/a&gt; ses girişine birikdiriň.</translation>
     </message>
 </context>
 <context>
@@ -4239,22 +4239,22 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="54"/>
         <source>In Windows, you can use the network camera as any other system camera, for doing so, follow the next steps.</source>
-        <translation type="unfinished"></translation>
+        <translation >Windows-da tor kamerasyny beýleki ulgam kameralary ýaly ulanyp bilersiňiz. Munuň üçin şu ädimleri ýerine ýetiriň.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="60"/>
         <source>&lt;b&gt;Windows 11&lt;/b&gt;: Go to Settings &gt; Bluetooth &amp; devices &gt; Cameras. It will start searching for the local network cameras, select Search for cameras, then select Webcamoid&apos;s network camera.</source>
-        <translation type="unfinished"></translation>
+        <translation >&lt;b&gt;Windows 11&lt;/b&gt;: Settings &gt; Bluetooth &amp; devices &gt; Cameras bölümine geçiň. Ulgam ýerli tor kameralaryny gözläp başlar. Search for cameras saýlaň, soňra Webcamoid tor kamerasyny saýlaň.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="66"/>
         <source>&lt;b&gt;Windows 10&lt;/b&gt;: Go to Settings &gt; Devices &gt; Bluetooth &amp; other devices. Select Add Bluetooth or other device. In the Add a device popup, select Everything else. Wait for discovery to complete, then select Webcamoid&apos;s network camera.</source>
-        <translation type="unfinished"></translation>
+        <translation >&lt;b&gt;Windows 10&lt;/b&gt;: Settings &gt; Devices &gt; Bluetooth &amp; other devices bölümine geçiň. Add Bluetooth or other device saýlaň. Açylan Add a device penjiresinde Everything else saýlaň. Gözleg tamamlanýança garaşyň, soňra Webcamoid tor kamerasyny saýlaň.</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation >Goşmaça maglumat üçin &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft-yň tor kameralary baradaky resminamalaryny&lt;/a&gt; okaň.</translation>
     </message>
 </context>
 <context>
@@ -5686,43 +5686,43 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="80"/>
         <source>Rotation X</source>
-        <translation type="unfinished"></translation>
+        <translation >X oky boýunça aýlanma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="98"/>
         <source>Rotation Y</source>
-        <translation type="unfinished"></translation>
+        <translation >Y oky boýunça aýlanma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="116"/>
         <source>Rotation Z</source>
-        <translation type="unfinished"></translation>
+        <translation >Z oky boýunça aýlanma</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="134"/>
         <source>Speed X</source>
-        <translation type="unfinished"></translation>
+        <translation >X oky boýunça tizlik</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="152"/>
         <source>Speed Y</source>
-        <translation type="unfinished"></translation>
+        <translation >Y oky boýunça tizlik</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="170"/>
         <source>Speed Z</source>
-        <translation type="unfinished"></translation>
+        <translation >Z oky boýunça tizlik</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="188"/>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="148"/>
         <source>Keep aspect ratio</source>
-        <translation type="unfinished"></translation>
+        <translation >Taraplaryň gatnaşygyny sakla</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="196"/>
         <source>Shading</source>
-        <translation type="unfinished"></translation>
+        <translation >Kölegelendirme</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/share/qml/main.qml" line="195"/>
@@ -6857,12 +6857,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="96"/>
         <source>Loop: while Freeze is off, the last seconds of video are kept in memory. When Freeze is on, they are played back and forth.</source>
-        <translation type="unfinished"></translation>
+        <translation >Gaýtalama: Freeze öçük wagty wideoýazgynyň soňky birnäçe sekundy ýatda saklanýar. Freeze açylanda olar öňe-yza görkezilýär.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="97"/>
         <source>Still: when Freeze is on, the current frame is kept on the output.</source>
-        <translation type="unfinished"></translation>
+        <translation >Statik: Freeze açylanda häzirki kadr çykyşda saklanýar.</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="106"/>
@@ -6882,7 +6882,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="167"/>
         <source>The loop is stored at this height or lower and scaled up when played. Estimated memory: %1 MiB (30 FPS, 16:9).</source>
-        <translation type="unfinished"></translation>
+        <translation >Gaýtalama şu beýiklikde ýa-da ondan pes ölçegde saklanýar we görkezilende ulaldylýar. Çak edilýän ýat ulanylyşy: %1 MiB (30 FPS, 16:9).</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="30"/>
