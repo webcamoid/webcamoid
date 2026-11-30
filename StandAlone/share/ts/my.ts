@@ -3128,243 +3128,243 @@
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="118"/>
         <source>%1 MB</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="123"/>
         <source>Built on %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 တွင် တည်ဆောက်ထားသည်</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="127"/>
         <source>commit %1</source>
-        <translation type="unfinished"></translation>
+        <translation>commit %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="144"/>
         <source>Downloading...</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေါင်းလုဒ်လုပ်နေသည်...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="148"/>
         <source>Update ready to install</source>
-        <translation type="unfinished"></translation>
+        <translation>အပ်ဒိတ်ကို ထည့်သွင်းရန် အသင့်ဖြစ်ပါပြီ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="149"/>
         <source>Download ready</source>
-        <translation type="unfinished">ဒေါင်းလုတ်အဆင်သင့်ဖြစ်ပြီ</translation>
+        <translation>ဒေါင်းလုဒ် အသင့်ဖြစ်ပါပြီ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="153"/>
         <source>A newer daily build was skipped</source>
-        <translation type="unfinished"></translation>
+        <translation>ပိုသစ်သော နေ့စဉ် build ကို ကျော်သွားသည်</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="154"/>
         <source>New daily build available</source>
-        <translation type="unfinished"></translation>
+        <translation>နေ့စဉ် build အသစ် ရရှိနိုင်ပါသည်</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="157"/>
         <source>You have the latest daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>သင့်တွင် နောက်ဆုံးနေ့စဉ် build ရှိနေပါပြီ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="160"/>
         <source>You are using a build newer than the daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>သင်သည် နေ့စဉ် build ထက် ပိုသစ်သော build ကို အသုံးပြုနေသည်</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="162"/>
         <source>Latest daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>နောက်ဆုံးနေ့စဉ် build</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="169"/>
         <source>Never</source>
-        <translation type="unfinished">ဘယ်တော့မှ</translation>
+        <translation>ဘယ်တော့မှ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="213"/>
         <source>Update channel</source>
-        <translation type="unfinished"></translation>
+        <translation>အပ်ဒိတ်ချန်နယ်</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="222"/>
         <source>Stable releases</source>
-        <translation type="unfinished"></translation>
+        <translation>တည်ငြိမ်သော ထုတ်ဝေမှုများ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="230"/>
         <source>Recommended for most people. Available to everyone.</source>
-        <translation type="unfinished"></translation>
+        <translation>လူအများစုအတွက် အကြံပြုထားသည်။ လူတိုင်း ရရှိနိုင်သည်။</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="247"/>
         <source>Daily builds</source>
-        <translation type="unfinished"></translation>
+        <translation>နေ့စဉ် build များ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="280"/>
         <source>Sponsors</source>
-        <translation type="unfinished"></translation>
+        <translation>စပွန်ဆာများ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="290"/>
         <source>Latest development builds, updated every day. Not a sponsor yet? &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt; to unlock them.</source>
-        <translation type="unfinished"></translation>
+        <translation>နေ့စဉ် အပ်ဒိတ်လုပ်သော နောက်ဆုံးဖွံ့ဖြိုးရေး build များ။ စပွန်ဆာ မဖြစ်သေးဘူးလား။ &lt;a href=&quot;sponsor&quot;&gt;နေ့စဉ် build များကို ရယူရန် စပွန်ဆာဖြစ်ပါ&lt;/a&gt;။</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="304"/>
         <source>GitHub account</source>
-        <translation type="unfinished"></translation>
+        <translation>GitHub အကောင့်</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="313"/>
         <source>Sign in with the GitHub account you sponsor with to download the daily builds.</source>
-        <translation type="unfinished"></translation>
+        <translation>နေ့စဉ် build များကို ဒေါင်းလုဒ်လုပ်ရန် စပွန်ဆာပေးထားသော GitHub အကောင့်ဖြင့် ဝင်ရောက်ပါ။</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="317"/>
         <source>Sign in with GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>GitHub ဖြင့် ဝင်ရောက်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="331"/>
         <source>Contacting GitHub...</source>
-        <translation type="unfinished"></translation>
+        <translation>GitHub ကို ဆက်သွယ်နေသည်...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="332"/>
         <source>Open GitHub and enter this code to sign in:</source>
-        <translation type="unfinished"></translation>
+        <translation>GitHub ကို ဖွင့်ပြီး ဝင်ရောက်ရန် ဤကုဒ်ကို ထည့်ပါ:</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="356"/>
         <source>Copy code</source>
-        <translation type="unfinished"></translation>
+        <translation>ကုဒ်ကို ကူးယူပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="365"/>
         <source>Open GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>GitHub ကို ဖွင့်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="384"/>
         <source>Waiting for authorization... the code expires in %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ခွင့်ပြုချက်ကို စောင့်နေသည်... ကုဒ်သည် %1 တွင် သက်တမ်းကုန်မည်</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="390"/>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="504"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>ပယ်ဖျက်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="404"/>
         <source>Signed in with GitHub</source>
-        <translation type="unfinished"></translation>
+        <translation>GitHub ဖြင့် ဝင်ရောက်ပြီးပါပြီ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="405"/>
         <source>Signed in as &lt;b&gt;%1&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt; အဖြစ် ဝင်ရောက်ထားသည်</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="412"/>
         <source>Sign out</source>
-        <translation type="unfinished"></translation>
+        <translation>ထွက်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="419"/>
         <source>This system has no secure storage for credentials, so your session will not be saved. You will have to sign in again the next time you check for updates after restarting Webcamoid.</source>
-        <translation type="unfinished"></translation>
+        <translation>ဤစနစ်တွင် အထောက်အထားများကို လုံခြုံစွာ သိမ်းဆည်းနိုင်သည့်နေရာ မရှိသောကြောင့် သင့်စက်ရှင်ကို သိမ်းဆည်းမည်မဟုတ်ပါ။ Webcamoid ကို ပြန်စတင်ပြီးနောက် အပ်ဒိတ်များကို နောက်တစ်ကြိမ် စစ်ဆေးရာတွင် ထပ်မံဝင်ရောက်ရမည်။</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="437"/>
         <source>Make sure you are sponsoring the project and that you accepted the invitation to the private repository. &lt;a href=&quot;sponsor&quot;&gt;Become a sponsor&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>ပရောဂျက်ကို စပွန်ဆာပေးထားကြောင်းနှင့် သီးသန့် repository သို့ ဖိတ်ကြားချက်ကို လက်ခံထားကြောင်း သေချာပါစေ။ &lt;a href=&quot;sponsor&quot;&gt;စပွန်ဆာဖြစ်ပါ&lt;/a&gt;။</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="449"/>
         <source>Daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>နေ့စဉ် build</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="464"/>
         <source>Checking for the latest daily build...</source>
-        <translation type="unfinished"></translation>
+        <translation>နောက်ဆုံးနေ့စဉ် build ကို စစ်ဆေးနေသည်...</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="514"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေါင်းလုဒ်ပြီးဆုံးပြီး အတည်ပြုပြီးပါပြီ။ Android သည် ထည့်သွင်းမှုကို အတည်ပြုရန် တောင်းဆိုမည်။</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="516"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေါင်းလုဒ်ပြီးဆုံးပြီး အတည်ပြုပြီးပါပြီ။ ထည့်သွင်းသူကို စတင်ရန် Webcamoid ပိတ်သွားမည်။</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="518"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေါင်းလုဒ်ပြီးဆုံးပြီး အတည်ပြုပြီးပါပြီ။ ဗားရှင်းအသစ်ကို Terminal ဝင်းဒိုးမှ ကွန်ပိုင်လုပ်ပြီး ထည့်သွင်းမည်။ ထိုအချိန်အတွင်း Webcamoid ကို ဆက်လက်အသုံးပြုနိုင်သည်။</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="520"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေါင်းလုဒ်ပြီးဆုံးပြီး အတည်ပြုပြီးပါပြီ။ ဗားရှင်းအသစ်ကို စတင်ရန် Webcamoid ပိတ်သွားမည်။</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="528"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>ထည့်သွင်းသူသည် Terminal တွင် လုပ်ဆောင်နေသည်။ ကွန်ပိုင်ပြီးသွားလျှင် ထည့်သွင်းမှု ပြီးစီးရန် Webcamoid ကို ပိတ်ခိုင်းမည်။</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="538"/>
         <source>Run again</source>
-        <translation type="unfinished"></translation>
+        <translation>ထပ်မံစတင်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="540"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>ထည့်သွင်းပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="541"/>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>စတင်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="551"/>
         <source>Show in folder</source>
-        <translation type="unfinished"></translation>
+        <translation>ဖိုင်တွဲတွင် ပြပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="564"/>
         <source>Download</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေါင်းလုဒ်လုပ်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="573"/>
         <source>Open downloads page</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေါင်းလုဒ်စာမျက်နှာကို ဖွင့်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="580"/>
         <source>Skip this build</source>
-        <translation type="unfinished"></translation>
+        <translation>ဤ build ကို ကျော်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="599"/>
         <source>&lt;b&gt;Last checked&lt;/b&gt;: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;နောက်ဆုံးစစ်ဆေးချိန်&lt;/b&gt;: %1</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDailyBuilds.qml" line="605"/>
         <source>Check now</source>
-        <translation type="unfinished"></translation>
+        <translation>ယခု စစ်ဆေးပါ</translation>
     </message>
 </context>
 <context>
@@ -3372,7 +3372,7 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="42"/>
         <source>New daily build available!</source>
-        <translation type="unfinished"></translation>
+        <translation>နေ့စဉ် build အသစ် ရရှိနိုင်ပါသည်!</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="32"/>
@@ -3382,32 +3382,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="36"/>
         <source>Downloading the new daily build</source>
-        <translation type="unfinished"></translation>
+        <translation>နေ့စဉ် build အသစ်ကို ဒေါင်းလုဒ်လုပ်နေသည်</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="38"/>
         <source>New daily build ready</source>
-        <translation type="unfinished"></translation>
+        <translation>နေ့စဉ် build အသစ် အသင့်ဖြစ်ပါပြီ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="40"/>
         <source>The download failed</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေါင်းလုဒ် မအောင်မြင်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="116"/>
         <source>%1 MB</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="121"/>
         <source>%1% of %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%2 ၏ %1%</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="178"/>
         <source>A new daily build is available (commit %1). Download it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>နေ့စဉ် build အသစ် (commit %1) ရရှိနိုင်ပါသည်။ ယခု ဒေါင်းလုဒ်လုပ်မလား။</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="180"/>
@@ -3417,32 +3417,32 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="188"/>
         <source>Downloading and verifying the new build. You can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>build အသစ်ကို ဒေါင်းလုဒ်လုပ်ပြီး အတည်ပြုနေသည်။ ထိုအချိန်အတွင်း Webcamoid ကို ဆက်လက်အသုံးပြုနိုင်သည်။</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="209"/>
         <source>Download complete and verified. Android will ask you to confirm the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေါင်းလုဒ်ပြီးဆုံးပြီး အတည်ပြုပြီးပါပြီ။ Android သည် ထည့်သွင်းမှုကို အတည်ပြုရန် တောင်းဆိုမည်။</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="211"/>
         <source>Download complete and verified. Webcamoid will close to run the installer.</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေါင်းလုဒ်ပြီးဆုံးပြီး အတည်ပြုပြီးပါပြီ။ ထည့်သွင်းသူကို စတင်ရန် Webcamoid ပိတ်သွားမည်။</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="213"/>
         <source>Download complete and verified. The new version will be compiled and installed from a Terminal window, you can keep using Webcamoid meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေါင်းလုဒ်ပြီးဆုံးပြီး အတည်ပြုပြီးပါပြီ။ ဗားရှင်းအသစ်ကို Terminal ဝင်းဒိုးမှ ကွန်ပိုင်လုပ်ပြီး ထည့်သွင်းမည်။ ထိုအချိန်အတွင်း Webcamoid ကို ဆက်လက်အသုံးပြုနိုင်သည်။</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="215"/>
         <source>Download complete and verified. Webcamoid will close to run the new version.</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေါင်းလုဒ်ပြီးဆုံးပြီး အတည်ပြုပြီးပါပြီ။ ဗားရှင်းအသစ်ကို စတင်ရန် Webcamoid ပိတ်သွားမည်။</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="224"/>
         <source>The installer is running in Terminal. When the compilation ends, it will ask you to close Webcamoid to finish the installation.</source>
-        <translation type="unfinished"></translation>
+        <translation>ထည့်သွင်းသူသည် Terminal တွင် လုပ်ဆောင်နေသည်။ ကွန်ပိုင်ပြီးသွားလျှင် ထည့်သွင်းမှု ပြီးစီးရန် Webcamoid ကို ပိတ်ခိုင်းမည်။</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="252"/>
@@ -3452,52 +3452,52 @@
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="276"/>
         <source>Hide</source>
-        <translation type="unfinished"></translation>
+        <translation>ဖျောက်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="279"/>
         <source>Run again</source>
-        <translation type="unfinished"></translation>
+        <translation>ထပ်မံစတင်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="284"/>
         <source>Install</source>
-        <translation type="unfinished"></translation>
+        <translation>ထည့်သွင်းပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="285"/>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>စတင်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="287"/>
         <source>Try again</source>
-        <translation type="unfinished"></translation>
+        <translation>ထပ်ကြိုးစားပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="289"/>
         <source>Yes</source>
-        <translation type="unfinished"></translation>
+        <translation>ဟုတ်ကဲ့</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="325"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>ပယ်ဖျက်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="327"/>
         <source>Later</source>
-        <translation type="unfinished"></translation>
+        <translation>နောက်မှ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="329"/>
         <source>Close</source>
-        <translation type="unfinished"></translation>
+        <translation>ပိတ်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/UpdatesDialog.qml" line="331"/>
         <source>No</source>
-        <translation type="unfinished"></translation>
+        <translation>မဟုတ်ပါ</translation>
     </message>
 </context>
 <context>
@@ -3539,12 +3539,12 @@
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="28"/>
         <source>Video Encoder Options</source>
-        <translation type="unfinished"></translation>
+        <translation>ဗီဒီယို ကုဒ်ပြောင်းကိရိယာ ရွေးချယ်စရာများ</translation>
     </message>
     <message>
         <location filename="../qml/VideoCodecOptions.qml" line="216"/>
         <source>Show advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>အဆင့်မြင့်ရွေးချယ်စရာများကို ပြသပါ</translation>
     </message>
 </context>
 <context>
@@ -3552,17 +3552,17 @@
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="98"/>
         <source>There is no active video source, this effect needs a video source playing to receive audio.</source>
-        <translation type="unfinished"></translation>
+        <translation>အသုံးပြုနေသော ဗီဒီယိုရင်းမြစ် မရှိပါ။ ဤအကျိုးသက်ရောက်မှုသည် အသံရရှိရန် ဖွင့်ထားသော ဗီဒီယိုရင်းမြစ် လိုအပ်သည်။</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="100"/>
         <source>There are no audio inputs, please add an audio input for this effect to work.</source>
-        <translation type="unfinished"></translation>
+        <translation>အသံထည့်သွင်းမှု မရှိပါ။ ဤအကျိုးသက်ရောက်မှု အလုပ်လုပ်ရန် အသံထည့်သွင်းမှုတစ်ခု ထည့်ပါ။</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectAudioNotice.qml" line="103"/>
         <source>This video source is not associated to an audio input, please associate the &lt;a href=&quot;source&quot;&gt;source&lt;/a&gt; to an audio input for this effect to work.</source>
-        <translation type="unfinished"></translation>
+        <translation>ဤဗီဒီယိုရင်းမြစ်သည် အသံထည့်သွင်းမှုနှင့် ဆက်စပ်မထားပါ။ ဤအကျိုးသက်ရောက်မှု အလုပ်လုပ်ရန် &lt;a href=&quot;source&quot;&gt;ရင်းမြစ်&lt;/a&gt; ကို အသံထည့်သွင်းမှုတစ်ခုနှင့် ဆက်စပ်ပေးပါ။</translation>
     </message>
 </context>
 <context>
@@ -3580,12 +3580,12 @@
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="122"/>
         <source>Reset</source>
-        <translation type="unfinished">ပြန်လည်သတ်မှတ်</translation>
+        <translation>မူလအတိုင်း ပြန်ထားပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectOptions.qml" line="127"/>
         <source>Reset %1 to default values</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 ကို မူလတန်ဖိုးများအတိုင်း ပြန်ထားပါ</translation>
     </message>
 </context>
 <context>
@@ -3623,31 +3623,31 @@
         <location filename="../qml/VideoEffectsList.qml" line="284"/>
         <source>Rotate effects</source>
         <extracomment>Change the applied effect periodically, one at a time.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>အကျိုးသက်ရောက်မှုများကို လှည့်ပတ်ပြပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="306"/>
         <source>Interval (seconds)</source>
         <extracomment>Time between each effect change.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>ကြားကာလ (စက္ကန့်)</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="332"/>
         <source>Mode</source>
         <extracomment>How the next effect is chosen.</extracomment>
-        <translation type="unfinished">မုဒ်</translation>
+        <translation>မုဒ်</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="339"/>
         <source>Random</source>
         <extracomment>The next effect is chosen at random.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>ကျပန်း</translation>
     </message>
     <message>
         <location filename="../qml/VideoEffectsList.qml" line="341"/>
         <source>Sequential</source>
         <extracomment>The effects are applied one after another, in order.</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>အစဉ်လိုက်</translation>
     </message>
 </context>
 <context>
@@ -3655,12 +3655,12 @@
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="30"/>
         <source>Select the camera to add</source>
-        <translation type="unfinished"></translation>
+        <translation>ထည့်မည့်ကင်မရာကို ရွေးပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddCamera.qml" line="55"/>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>ကင်မရာ</translation>
     </message>
 </context>
 <context>
@@ -3668,81 +3668,81 @@
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="97"/>
         <source>Rename text source</source>
-        <translation type="unfinished"></translation>
+        <translation>စာသားရင်းမြစ်အမည် ပြောင်းပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="103"/>
         <source>Leave empty to use the color</source>
-        <translation type="unfinished"></translation>
+        <translation>အရောင်ကို အသုံးပြုရန် ဗလာထားပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="104"/>
         <source>Rename color source</source>
-        <translation type="unfinished"></translation>
+        <translation>အရောင်ရင်းမြစ်အမည် ပြောင်းပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="108"/>
         <source>Edit media file source</source>
-        <translation type="unfinished"></translation>
+        <translation>မီဒီယာဖိုင်ရင်းမြစ်ကို တည်းဖြတ်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="112"/>
         <source>Edit media URL source</source>
-        <translation type="unfinished"></translation>
+        <translation>မီဒီယာ URL ရင်းမြစ်ကို တည်းဖြတ်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="116"/>
         <source>Add media file source</source>
-        <translation type="unfinished"></translation>
+        <translation>မီဒီယာဖိုင်ရင်းမြစ် ထည့်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="117"/>
         <source>Add media URL source</source>
-        <translation type="unfinished"></translation>
+        <translation>မီဒီယာ URL ရင်းမြစ် ထည့်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="151"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="198"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="243"/>
         <source>Description</source>
-        <translation type="unfinished"></translation>
+        <translation>ဖော်ပြချက်</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="157"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="204"/>
         <source>Source title</source>
-        <translation type="unfinished"></translation>
+        <translation>ရင်းမြစ်ခေါင်းစဉ်</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="167"/>
         <source>Path</source>
-        <translation type="unfinished"></translation>
+        <translation>လမ်းကြောင်း</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="177"/>
         <source>File path</source>
-        <translation type="unfinished"></translation>
+        <translation>ဖိုင်လမ်းကြောင်း</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="178"/>
         <source>Search file to use as source</source>
-        <translation type="unfinished"></translation>
+        <translation>ရင်းမြစ်အဖြစ် အသုံးပြုမည့်ဖိုင်ကို ရှာပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="214"/>
         <source>URL</source>
-        <translation type="unfinished"></translation>
+        <translation>URL</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="96"/>
         <location filename="../qml/VideoInputAddEdit.qml" line="249"/>
         <source>Leave empty to use the text</source>
-        <translation type="unfinished"></translation>
+        <translation>စာသားကို အသုံးပြုရန် ဗလာထားပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputAddEdit.qml" line="309"/>
         <source>Choose the file to add as source</source>
-        <translation type="unfinished"></translation>
+        <translation>ရင်းမြစ်အဖြစ် ထည့်မည့်ဖိုင်ကို ရွေးပါ</translation>
     </message>
 </context>
 <context>
@@ -3776,17 +3776,17 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="69"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>မရှိပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="82"/>
         <source>%1 (not available)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (မရရှိနိုင်ပါ)</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="136"/>
         <source>Rename</source>
-        <translation type="unfinished"></translation>
+        <translation>အမည်ပြောင်းပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="137"/>
@@ -3801,42 +3801,42 @@
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="166"/>
         <source>Manage source effects</source>
-        <translation type="unfinished"></translation>
+        <translation>ရင်းမြစ်အကျိုးသက်ရောက်မှုများကို စီမံပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="178"/>
         <source>Opacity</source>
-        <translation type="unfinished">မတောက်ပမှု</translation>
+        <translation>အလင်းပိတ်နှုန်း</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="196"/>
         <source>Source opacity</source>
-        <translation type="unfinished"></translation>
+        <translation>ရင်းမြစ် အလင်းပိတ်နှုန်း</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="207"/>
         <source>Aspect ratio mode</source>
-        <translation type="unfinished"></translation>
+        <translation>အချိုးအစားမုဒ်</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="209"/>
         <source>Ignore</source>
-        <translation type="unfinished"></translation>
+        <translation>လျစ်လျူရှုပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="210"/>
         <source>Keep</source>
-        <translation type="unfinished"></translation>
+        <translation>ထိန်းထားပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="211"/>
         <source>Keep by expanding</source>
-        <translation type="unfinished"></translation>
+        <translation>ချဲ့ထွင်ခြင်းဖြင့် ထိန်းထားပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputOptions.qml" line="255"/>
         <source>Associated audio device</source>
-        <translation type="unfinished"></translation>
+        <translation>ဆက်စပ်ထားသော အသံစက်ပစ္စည်း</translation>
     </message>
 </context>
 <context>
@@ -3844,37 +3844,37 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="103"/>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>ကင်မရာ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="105"/>
         <source>Screen</source>
-        <translation type="unfinished">မျက်နှာပြင်</translation>
+        <translation>မျက်နှာပြင်</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="107"/>
         <source>Image</source>
-        <translation type="unfinished">ပုံ</translation>
+        <translation>ပုံ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="109"/>
         <source>Video</source>
-        <translation type="unfinished">ဗီဒီယို</translation>
+        <translation>ဗီဒီယို</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="111"/>
         <source>Text</source>
-        <translation type="unfinished">စာသား</translation>
+        <translation>စာသား</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="113"/>
         <source>Color</source>
-        <translation type="unfinished">အရောင်</translation>
+        <translation>အရောင်</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="115"/>
         <source>Unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>မသိပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="134"/>
@@ -3884,7 +3884,7 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="146"/>
         <source>Add camera</source>
-        <translation type="unfinished"></translation>
+        <translation>ကင်မရာ ထည့်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="154"/>
@@ -3914,27 +3914,27 @@
     <message>
         <location filename="../qml/VideoInputs.qml" line="183"/>
         <source>Add text</source>
-        <translation type="unfinished"></translation>
+        <translation>စာသား ထည့်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="189"/>
         <source>Add color</source>
-        <translation type="unfinished">အရောင်ထည့်ပါ</translation>
+        <translation>အရောင် ထည့်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="205"/>
         <source>Manage canvas effects</source>
-        <translation type="unfinished"></translation>
+        <translation>ကင်းဗတ်စ်အကျိုးသက်ရောက်မှုများကို စီမံပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="197"/>
         <source>Edit layout</source>
-        <translation type="unfinished"></translation>
+        <translation>အပြင်အဆင်ကို တည်းဖြတ်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoInputs.qml" line="401"/>
         <source>Source %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ရင်းမြစ် %1</translation>
     </message>
 </context>
 <context>
@@ -4052,12 +4052,12 @@
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="115"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>ပုံဖိုင်များ (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputPicture.qml" line="116"/>
         <source>All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>ဖိုင်အားလုံး (*)</translation>
     </message>
 </context>
 <context>
@@ -4085,12 +4085,12 @@
     <message>
         <location filename="../qml/VideoOutputs.qml" line="138"/>
         <source>Add network camera</source>
-        <translation type="unfinished"></translation>
+        <translation>ကွန်ရက်ကင်မရာ ထည့်ပါ</translation>
     </message>
     <message>
         <location filename="../qml/VideoOutputs.qml" line="197"/>
         <source>Network camera</source>
-        <translation type="unfinished"></translation>
+        <translation>ကွန်ရက်ကင်မရာ</translation>
     </message>
 </context>
 <context>
@@ -4103,7 +4103,7 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="32"/>
         <source>Configure the video recording format and codecs.</source>
-        <translation type="unfinished"></translation>
+        <translation>ဗီဒီယိုမှတ်တမ်းတင်မှုပုံစံနှင့် ကုဒ်ဒက်များကို ပြင်ဆင်ပါ။</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="100"/>
@@ -4133,17 +4133,17 @@
     <message>
         <location filename="../qml/VideoRecording.qml" line="153"/>
         <source>File format</source>
-        <translation type="unfinished">ဖိုင်ဖော်မတ်</translation>
+        <translation>ဖိုင်ဖော်မတ်</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="165"/>
         <source>Video codec</source>
-        <translation type="unfinished">ဗီဒီယိုကိုဒက်</translation>
+        <translation>ဗီဒီယို ကုဒ်ဒက်</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="178"/>
         <source>Audio codec</source>
-        <translation type="unfinished">အသံကိုဒက်</translation>
+        <translation>အသံ ကုဒ်ဒက်</translation>
     </message>
     <message>
         <location filename="../qml/VideoRecording.qml" line="193"/>
@@ -4233,27 +4233,27 @@
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="32"/>
         <source>Using as virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>အတုကင်မရာအဖြစ် အသုံးပြုနေသည်</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="54"/>
         <source>In Windows, you can use the network camera as any other system camera, for doing so, follow the next steps.</source>
-        <translation type="unfinished"></translation>
+        <translation>Windows တွင် ကွန်ရက်ကင်မရာကို အခြားစနစ်ကင်မရာများကဲ့သို့ အသုံးပြုနိုင်သည်။ ထိုသို့ပြုလုပ်ရန် အောက်ပါအဆင့်များကို လိုက်နာပါ။</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="60"/>
         <source>&lt;b&gt;Windows 11&lt;/b&gt;: Go to Settings &gt; Bluetooth &amp; devices &gt; Cameras. It will start searching for the local network cameras, select Search for cameras, then select Webcamoid&apos;s network camera.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Windows 11&lt;/b&gt;: Settings &gt; Bluetooth &amp; devices &gt; Cameras သို့ သွားပါ။ ဒေသတွင်းကွန်ရက်ကင်မရာများကို ရှာဖွေမည်ဖြစ်သည်။ Search for cameras ကို ရွေးပြီး Webcamoid ၏ ကွန်ရက်ကင်မရာကို ရွေးပါ။</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="66"/>
         <source>&lt;b&gt;Windows 10&lt;/b&gt;: Go to Settings &gt; Devices &gt; Bluetooth &amp; other devices. Select Add Bluetooth or other device. In the Add a device popup, select Everything else. Wait for discovery to complete, then select Webcamoid&apos;s network camera.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Windows 10&lt;/b&gt;: Settings &gt; Devices &gt; Bluetooth &amp; other devices သို့ သွားပါ။ Add Bluetooth or other device ကို ရွေးပါ။ Add a device ပေါ်လာသောဝင်းဒိုးတွင် Everything else ကို ရွေးပါ။ ရှာဖွေမှု ပြီးဆုံးသည်အထိ စောင့်ပြီး Webcamoid ၏ ကွန်ရက်ကင်မရာကို ရွေးပါ။</translation>
     </message>
     <message>
         <location filename="../qml/WindowsVirtualCamera.qml" line="73"/>
         <source>For more information you can read &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft&apos;s network cameras documentation&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>အသေးစိတ်အချက်အလက်များအတွက် &lt;a href=&quot;https://learn.microsoft.com/en-us/windows-hardware/drivers/stream/network-cameras&quot;&gt;Microsoft ၏ ကွန်ရက်ကင်မရာ စာရွက်စာတမ်းများ&lt;/a&gt; ကို ဖတ်ရှုနိုင်သည်။</translation>
     </message>
 </context>
 <context>
@@ -4980,7 +4980,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="37"/>
         <source>Position</source>
-        <translation type="unfinished"></translation>
+        <translation>တည်နေရာ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="44"/>
@@ -4992,24 +4992,24 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="67"/>
         <source>Size (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>အရွယ်အစား (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="86"/>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="146"/>
         <source>Minimum level (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>အနည်းဆုံးအဆင့် (dB)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="105"/>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="167"/>
         <source>Fall time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>ကျဆင်းချိန် (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioMeter/share/qml/main.qml" line="124"/>
         <source>Peak hold time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>အမြင့်ဆုံးတန်ဖိုး ထိန်းထားချိန် (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Crop/share/qml/main.qml" line="118"/>
@@ -5062,7 +5062,7 @@
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/share/qml/main.qml" line="53"/>
         <source>Choose the color</source>
-        <translation type="unfinished"></translation>
+        <translation>အရောင်ကို ရွေးပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/ColorSrc/share/qml/main.qml" line="63"/>
@@ -5283,32 +5283,32 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="473"/>
         <source>Pixel grid width</source>
-        <translation type="unfinished"></translation>
+        <translation>ပစ်ဇယ်ဇယား အကျယ်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="490"/>
         <source>Pixel grid height</source>
-        <translation type="unfinished"></translation>
+        <translation>ပစ်ဇယ်ဇယား အမြင့်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="533"/>
         <source>Adjust the size and position of the face marker area.</source>
-        <translation type="unfinished"></translation>
+        <translation>မျက်နှာအမှတ်အသားဧရိယာ၏ အရွယ်အစားနှင့် တည်နေရာကို ချိန်ညှိပါ။</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="639"/>
         <source>Detection Loss</source>
-        <translation type="unfinished"></translation>
+        <translation>ရှာဖွေမှု ပျောက်ဆုံးခြင်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="644"/>
         <source>Keep the marker in its last position for some time after the face is lost, to avoid showing the face when the detector misses it. Set to 0 to disable.</source>
-        <translation type="unfinished"></translation>
+        <translation>မျက်နှာကို မတွေ့တော့သည့်အခါ detector က မတွေ့မိသည့်အချိန်တွင် မျက်နှာကို မပြသစေရန် အမှတ်အသားကို နောက်ဆုံးတည်နေရာတွင် အချိန်အနည်းငယ် ထိန်းထားပါ။ ပိတ်ရန် 0 ဟု သတ်မှတ်ပါ။</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="652"/>
         <source>Hold time (ms)</source>
-        <translation type="unfinished"></translation>
+        <translation>ထိန်းထားချိန် (ms)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FaceDetect/share/qml/main.qml" line="255"/>
@@ -5665,7 +5665,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/share/qml/main.qml" line="117"/>
         <source>Turbulence</source>
-        <translation type="unfinished"></translation>
+        <translation>လှိုင်းထန်မှု</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="44"/>
@@ -5680,48 +5680,48 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="62"/>
         <source>Camera distance</source>
-        <translation type="unfinished"></translation>
+        <translation>ကင်မရာအကွာအဝေး</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="80"/>
         <source>Rotation X</source>
-        <translation type="unfinished"></translation>
+        <translation>X လှည့်ခြင်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="98"/>
         <source>Rotation Y</source>
-        <translation type="unfinished"></translation>
+        <translation>Y လှည့်ခြင်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="116"/>
         <source>Rotation Z</source>
-        <translation type="unfinished"></translation>
+        <translation>Z လှည့်ခြင်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="134"/>
         <source>Speed X</source>
-        <translation type="unfinished"></translation>
+        <translation>X အမြန်နှုန်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="152"/>
         <source>Speed Y</source>
-        <translation type="unfinished"></translation>
+        <translation>Y အမြန်နှုန်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="170"/>
         <source>Speed Z</source>
-        <translation type="unfinished"></translation>
+        <translation>Z အမြန်နှုန်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="188"/>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="148"/>
         <source>Keep aspect ratio</source>
-        <translation type="unfinished"></translation>
+        <translation>အချိုးအစားကို ထိန်းထားပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Cube/share/qml/main.qml" line="196"/>
         <source>Shading</source>
-        <translation type="unfinished"></translation>
+        <translation>အရိပ်အလင်းဖော်ပြမှု</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Fire/share/qml/main.qml" line="195"/>
@@ -6285,12 +6285,12 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/share/qml/main.qml" line="149"/>
         <source>Backgroud color</source>
-        <translation type="unfinished"></translation>
+        <translation>နောက်ခံအရောင်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Wave/share/qml/main.qml" line="151"/>
         <source>Choose the backgroud color</source>
-        <translation type="unfinished"></translation>
+        <translation>နောက်ခံအရောင်ကို ရွေးပါ</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="70"/>
@@ -6305,17 +6305,17 @@
     <message>
         <location filename="../qml/main.qml" line="183"/>
         <source>Creating &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt; အတုကင်မရာကို ဖန်တီးနေသည်</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="193"/>
         <source>Editing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt; အတုကင်မရာကို တည်းဖြတ်နေသည်</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="203"/>
         <source>Removing &lt;b&gt;%1&lt;/b&gt; virtual camera</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt; အတုကင်မရာကို ဖယ်ရှားနေသည်</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="386"/>
@@ -6453,17 +6453,17 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="34"/>
         <source>Segments</source>
-        <translation type="unfinished"></translation>
+        <translation>အပိုင်းများ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="70"/>
         <source>Rotation</source>
-        <translation type="unfinished"></translation>
+        <translation>လှည့်ခြင်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="88"/>
         <source>Rotation speed</source>
-        <translation type="unfinished"></translation>
+        <translation>လှည့်နှုန်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="106"/>
@@ -6480,7 +6480,7 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Kaleidoscope/share/qml/main.qml" line="142"/>
         <source>Mirror</source>
-        <translation type="unfinished"></translation>
+        <translation>မှန်ပြောင်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Swirl/share/qml/main.qml" line="66"/>
@@ -6490,698 +6490,698 @@
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Nervous/share/qml/main.qml" line="42"/>
         <source>Smooth</source>
-        <translation type="unfinished"></translation>
+        <translation>ချောမွေ့စေပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/share/qml/main.qml" line="45"/>
         <source>Horizontal pan</source>
-        <translation type="unfinished"></translation>
+        <translation>အလျားလိုက် ရွှေ့ခြင်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/Zoom/share/qml/main.qml" line="62"/>
         <source>Vertical pan</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေါင်လိုက် ရွှေ့ခြင်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="27"/>
         <source>Red intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>အနီရောင် ပြင်းအား</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="45"/>
         <source>Green intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>အစိမ်းရောင် ပြင်းအား</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Shagadelic/share/qml/main.qml" line="63"/>
         <source>Blue intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>အပြာရောင် ပြင်းအား</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="75"/>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="102"/>
         <source>Text</source>
-        <translation type="unfinished">စာသား</translation>
+        <translation>စာသား</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="79"/>
         <source>Text from</source>
-        <translation type="unfinished"></translation>
+        <translation>စာသားရင်းမြစ်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="81"/>
         <source>Text box</source>
-        <translation type="unfinished"></translation>
+        <translation>စာသားဘောက်စ်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="81"/>
         <source>File</source>
-        <translation type="unfinished"></translation>
+        <translation>ဖိုင်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="97"/>
         <source>Type the text here</source>
-        <translation type="unfinished"></translation>
+        <translation>စာသားကို ဤနေရာတွင် ရိုက်ထည့်ပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="114"/>
         <source>Text file path</source>
-        <translation type="unfinished"></translation>
+        <translation>စာသားဖိုင်လမ်းကြောင်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="115"/>
         <source>Search the text file to use</source>
-        <translation type="unfinished"></translation>
+        <translation>အသုံးပြုမည့်စာသားဖိုင်ကို ရှာပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="134"/>
         <source>The text updates automatically when the file changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>ဖိုင်ပြောင်းလဲသည့်အခါ စာသားသည် အလိုအလျောက် အပ်ဒိတ်လုပ်မည်။</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="148"/>
         <source>Family</source>
-        <translation type="unfinished"></translation>
+        <translation>ဖောင့်မိသားစု</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="157"/>
         <source>Size (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>အရွယ်အစား (ပစ်ဇယ်)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="165"/>
         <source>Bold</source>
-        <translation type="unfinished"></translation>
+        <translation>စာလုံးမည်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="173"/>
         <source>Italic</source>
-        <translation type="unfinished"></translation>
+        <translation>စာလုံးစောင်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="181"/>
         <source>Underline</source>
-        <translation type="unfinished"></translation>
+        <translation>မျဉ်းသား</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="189"/>
         <source>Strikethrough</source>
-        <translation type="unfinished"></translation>
+        <translation>မျဉ်းဖြတ်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="197"/>
         <source>Letter spacing (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>စာလုံးအကွာအဝေး (ပစ်ဇယ်)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="205"/>
         <source>Line spacing (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>စာကြောင်းအကွာအဝေး (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="214"/>
         <source>Antialiasing</source>
-        <translation type="unfinished"></translation>
+        <translation>အနားသတ်ချောမွေ့ခြင်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="225"/>
         <source>Layout</source>
-        <translation type="unfinished"></translation>
+        <translation>အပြင်အဆင်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="228"/>
         <source>Frame width</source>
-        <translation type="unfinished"></translation>
+        <translation>ဖရိမ်အကျယ်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="237"/>
         <source>Frame height</source>
-        <translation type="unfinished"></translation>
+        <translation>ဖရိမ်အမြင့်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="246"/>
         <source>Horizontal alignment</source>
-        <translation type="unfinished"></translation>
+        <translation>အလျားလိုက် ချိန်ညှိမှု</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="249"/>
         <source>Center</source>
-        <translation type="unfinished"></translation>
+        <translation>အလယ်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="251"/>
         <source>Justify</source>
-        <translation type="unfinished"></translation>
+        <translation>ညီညာစွာ ချိန်ညှိပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="258"/>
         <source>Vertical alignment</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေါင်လိုက် ချိန်ညှိမှု</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="261"/>
         <source>Middle</source>
-        <translation type="unfinished"></translation>
+        <translation>အလယ်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="269"/>
         <source>Word wrap</source>
-        <translation type="unfinished"></translation>
+        <translation>စကားလုံးကို နောက်တစ်ကြောင်းသို့ ချိုးပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="277"/>
         <source>Padding (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>အတွင်းအနား (ပစ်ဇယ်)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="288"/>
         <source>Colors</source>
-        <translation type="unfinished"></translation>
+        <translation>အရောင်များ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="291"/>
         <source>Text color</source>
-        <translation type="unfinished"></translation>
+        <translation>စာသားအရောင်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="293"/>
         <source>Choose the text color</source>
-        <translation type="unfinished"></translation>
+        <translation>စာသားအရောင်ကို ရွေးပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="305"/>
         <source>Background</source>
-        <translation type="unfinished"></translation>
+        <translation>နောက်ခံ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="319"/>
         <source>Background fits the text</source>
-        <translation type="unfinished"></translation>
+        <translation>နောက်ခံကို စာသားနှင့် ကိုက်ညီစေပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="327"/>
         <source>Shape</source>
-        <translation type="unfinished"></translation>
+        <translation>ပုံသဏ္ဌာန်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="331"/>
         <source>Cloud (thought)</source>
-        <translation type="unfinished"></translation>
+        <translation>အတွေးတိမ်တိုက်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="332"/>
         <source>Burst (shout)</source>
-        <translation type="unfinished"></translation>
+        <translation>အော်ဟစ်သည့်ပုံစံ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="339"/>
         <source>Corner radius</source>
-        <translation type="unfinished"></translation>
+        <translation>ထောင့်ဝိုင်းအချင်းဝက်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="348"/>
         <source>Enable border</source>
-        <translation type="unfinished"></translation>
+        <translation>ဘောင်ကို ဖွင့်ပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="356"/>
         <source>Border color</source>
-        <translation type="unfinished"></translation>
+        <translation>ဘောင်အရောင်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="358"/>
         <source>Choose the border color</source>
-        <translation type="unfinished"></translation>
+        <translation>ဘောင်အရောင်ကို ရွေးပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="368"/>
         <source>Border width (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>ဘောင်အကျယ် (ပစ်ဇယ်)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="377"/>
         <source>Enable background shadow</source>
-        <translation type="unfinished"></translation>
+        <translation>နောက်ခံအရိပ်ကို ဖွင့်ပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="385"/>
         <source>Background shadow color</source>
-        <translation type="unfinished"></translation>
+        <translation>နောက်ခံအရိပ်အရောင်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="387"/>
         <source>Choose the background shadow color</source>
-        <translation type="unfinished"></translation>
+        <translation>နောက်ခံအရိပ်အရောင်ကို ရွေးပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="397"/>
         <source>Background shadow horizontal offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>နောက်ခံအရိပ် အလျားလိုက် အရွေ့ (ပစ်ဇယ်)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="406"/>
         <source>Background shadow vertical offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>နောက်ခံအရိပ် ဒေါင်လိုက် အရွေ့ (ပစ်ဇယ်)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="415"/>
         <source>Background shadow blur (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>နောက်ခံအရိပ် မှုန်ဝါးမှု (ပစ်ဇယ်)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="427"/>
         <source>Balloon tail</source>
-        <translation type="unfinished"></translation>
+        <translation>စကားပြောပူဖောင်း အမြီး</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="432"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>မရှိပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="433"/>
         <source>Pointer (speech)</source>
-        <translation type="unfinished"></translation>
+        <translation>စကားပြောညွှန်တံ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="434"/>
         <source>Circles (thought)</source>
-        <translation type="unfinished"></translation>
+        <translation>အတွေးစက်ဝိုင်းများ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="442"/>
         <source>Direction (degrees, 90 = down)</source>
-        <translation type="unfinished"></translation>
+        <translation>ဦးတည်ချက် (ဒီဂရီ၊ 90 = အောက်)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="452"/>
         <source>Length (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>အလျား (ပစ်ဇယ်)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="462"/>
         <source>Width (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>အကျယ် (ပစ်ဇယ်)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="478"/>
         <source>Enable outline</source>
-        <translation type="unfinished"></translation>
+        <translation>အပြင်မျဉ်းကို ဖွင့်ပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="486"/>
         <source>Outline color</source>
-        <translation type="unfinished"></translation>
+        <translation>အပြင်မျဉ်းအရောင်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="488"/>
         <source>Choose the outline color</source>
-        <translation type="unfinished"></translation>
+        <translation>အပြင်မျဉ်းအရောင်ကို ရွေးပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="498"/>
         <source>Outline width (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>အပြင်မျဉ်းအကျယ် (ပစ်ဇယ်)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="513"/>
         <source>Enable shadow</source>
-        <translation type="unfinished"></translation>
+        <translation>အရိပ်ကို ဖွင့်ပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="523"/>
         <source>Choose the shadow color</source>
-        <translation type="unfinished"></translation>
+        <translation>အရိပ်အရောင်ကို ရွေးပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="533"/>
         <source>Horizontal offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>အလျားလိုက် အရွေ့ (ပစ်ဇယ်)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="542"/>
         <source>Vertical offset (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေါင်လိုက် အရွေ့ (ပစ်ဇယ်)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="551"/>
         <source>Blur (pixels)</source>
-        <translation type="unfinished"></translation>
+        <translation>မှုန်ဝါးမှု (ပစ်ဇယ်)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="562"/>
         <source>Choose the text file</source>
-        <translation type="unfinished"></translation>
+        <translation>စာသားဖိုင်ကို ရွေးပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="564"/>
         <source>Text files</source>
-        <translation type="unfinished"></translation>
+        <translation>စာသားဖိုင်များ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/Plugins/TextSrc/share/qml/main.qml" line="565"/>
         <source>All Files</source>
-        <translation type="unfinished">ဖိုင်အားလုံး</translation>
+        <translation>ဖိုင်အားလုံး</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="83"/>
         <source>Still</source>
-        <translation type="unfinished"></translation>
+        <translation>ငြိမ်နေခြင်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="87"/>
         <source>Loop</source>
-        <translation type="unfinished"></translation>
+        <translation>လှည့်ပတ်ခြင်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="96"/>
         <source>Loop: while Freeze is off, the last seconds of video are kept in memory. When Freeze is on, they are played back and forth.</source>
-        <translation type="unfinished"></translation>
+        <translation>Freeze ပိတ်ထားစဉ် နောက်ဆုံးဗီဒီယိုစက္ကန့်များကို မှတ်ဉာဏ်တွင် သိမ်းထားသည်။ Freeze ဖွင့်ထားသောအခါ ၎င်းတို့ကို ရှေ့နောက် ပြန်ဖွင့်သည်။</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="97"/>
         <source>Still: when Freeze is on, the current frame is kept on the output.</source>
-        <translation type="unfinished"></translation>
+        <translation>Freeze ဖွင့်ထားသောအခါ လက်ရှိဖရိမ်ကို အထွက်တွင် ထိန်းထားသည်။</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="106"/>
         <source>Freeze</source>
-        <translation type="unfinished"></translation>
+        <translation>Freeze</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="118"/>
         <source>Duration: %1 s</source>
-        <translation type="unfinished"></translation>
+        <translation>ကြာချိန်: %1 s</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="138"/>
         <source>Loop maximum height</source>
-        <translation type="unfinished"></translation>
+        <translation>လှည့်ပတ်မှု အမြင့်ဆုံးအတိုင်းအတာ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/FreezeFrame/share/qml/main.qml" line="167"/>
         <source>The loop is stored at this height or lower and scaled up when played. Estimated memory: %1 MiB (30 FPS, 16:9).</source>
-        <translation type="unfinished"></translation>
+        <translation>လှည့်ပတ်ဗီဒီယိုကို ဤအမြင့် သို့မဟုတ် ထိုထက်နိမ့်သောအမြင့်တွင် သိမ်းဆည်းပြီး ပြန်ဖွင့်သည့်အခါ ချဲ့မည်။ ခန့်မှန်းမှတ်ဉာဏ်: %1 MiB (30 FPS, 16:9)။</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="30"/>
         <source>Distortion</source>
-        <translation type="unfinished"></translation>
+        <translation>ပုံပျက်မှု</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="48"/>
         <source>Edge distortion</source>
-        <translation type="unfinished"></translation>
+        <translation>အစွန်းပုံပျက်မှု</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="84"/>
         <source>Horizontal center</source>
-        <translation type="unfinished"></translation>
+        <translation>အလျားလိုက် ဗဟို</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/LensDistortion/share/qml/main.qml" line="102"/>
         <source>Vertical center</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေါင်လိုက် ဗဟို</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="33"/>
         <source>Radar color</source>
-        <translation type="unfinished"></translation>
+        <translation>ရေဒါအရောင်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="35"/>
         <source>Choose the radar color</source>
-        <translation type="unfinished"></translation>
+        <translation>ရေဒါအရောင်ကို ရွေးပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="54"/>
         <source>Glow intensity</source>
-        <translation type="unfinished"></translation>
+        <translation>အလင်းရောင် တောက်ပမှု</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="72"/>
         <source>Sweep speed</source>
-        <translation type="unfinished"></translation>
+        <translation>စကင်နှုန်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="90"/>
         <source>Sweep width</source>
-        <translation type="unfinished"></translation>
+        <translation>စကင်အကျယ်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="108"/>
         <source>Fade speed</source>
-        <translation type="unfinished"></translation>
+        <translation>မှိန်ဖျော့နှုန်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="126"/>
         <source>Keep color</source>
-        <translation type="unfinished"></translation>
+        <translation>အရောင်ကို ထိန်းထားပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="134"/>
         <source>Circular radar</source>
-        <translation type="unfinished"></translation>
+        <translation>စက်ဝိုင်းပုံ ရေဒါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="142"/>
         <source>Enable glow</source>
-        <translation type="unfinished"></translation>
+        <translation>တောက်ပမှုကို ဖွင့်ပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="150"/>
         <source>Enable grid</source>
-        <translation type="unfinished"></translation>
+        <translation>ဇယားကွက်ကို ဖွင့်ပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Radar/share/qml/main.qml" line="158"/>
         <source>Grid opacity</source>
-        <translation type="unfinished"></translation>
+        <translation>ဇယားကွက် အလင်းပိတ်နှုန်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="34"/>
         <source>Glitch rate</source>
-        <translation type="unfinished"></translation>
+        <translation>ဂလစ်ချ်နှုန်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="70"/>
         <source>Block displacement</source>
-        <translation type="unfinished"></translation>
+        <translation>ဘလောက်ရွှေ့ပြောင်းမှု</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="88"/>
         <source>RGB split</source>
-        <translation type="unfinished"></translation>
+        <translation>RGB ခွဲထွက်မှု</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="106"/>
         <source>Line jitter</source>
-        <translation type="unfinished"></translation>
+        <translation>လိုင်းတုန်ခါမှု</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="124"/>
         <source>Corruption</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေတာပျက်စီးမှု</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="160"/>
         <source>Datamosh</source>
-        <translation type="unfinished"></translation>
+        <translation>Datamosh</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="178"/>
         <source>Datamosh motion</source>
-        <translation type="unfinished"></translation>
+        <translation>Datamosh လှုပ်ရှားမှု</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Glitch/share/qml/main.qml" line="196"/>
         <source>Keyframe interval (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>ကီးဖရိမ် ကြားကာလ (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="62"/>
         <source>Fill time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>ဖြည့်ချိန် (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="80"/>
         <source>Fall time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>ကျချိန် (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="98"/>
         <source>Hold time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>ထိန်းထားချိန် (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="116"/>
         <source>Explosion time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>ပေါက်ကွဲချိန် (s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="134"/>
         <source>Explosion power</source>
-        <translation type="unfinished"></translation>
+        <translation>ပေါက်ကွဲအား</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="152"/>
         <source>Piece color</source>
-        <translation type="unfinished"></translation>
+        <translation>အပိုင်းအရောင်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="170"/>
         <source>Border</source>
-        <translation type="unfinished"></translation>
+        <translation>ဘောင်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Tetromino/share/qml/main.qml" line="188"/>
         <source>Smart placement</source>
-        <translation type="unfinished"></translation>
+        <translation>စမတ်ကျသော နေရာချထားမှု</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="34"/>
         <source>Window frame</source>
-        <translation type="unfinished"></translation>
+        <translation>ဝင်းဒိုးဘောင်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="42"/>
         <source>Elephants in their own window</source>
-        <translation type="unfinished"></translation>
+        <translation>ဆင်များကို သီးခြားဝင်းဒိုးတွင် ပြပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="50"/>
         <source>Realistic elephant</source>
-        <translation type="unfinished"></translation>
+        <translation>လက်တွေ့ဆန်သော ဆင်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="58"/>
         <source>Camera window size</source>
-        <translation type="unfinished"></translation>
+        <translation>ကင်မရာဝင်းဒိုးအရွယ်အစား</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="76"/>
         <source>Elephants</source>
-        <translation type="unfinished"></translation>
+        <translation>ဆင်များ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="94"/>
         <source>Elephant speed</source>
-        <translation type="unfinished"></translation>
+        <translation>ဆင်အမြန်နှုန်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="112"/>
         <source>Elephant size</source>
-        <translation type="unfinished"></translation>
+        <translation>ဆင်အရွယ်အစား</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="130"/>
         <source>Dithering</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒစ်သရင်း</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/Temple/share/qml/main.qml" line="156"/>
         <source>Stretch to the frame</source>
-        <translation type="unfinished"></translation>
+        <translation>ဖရိမ်နှင့် ကိုက်ညီအောင် ဆွဲဆန့်ပါ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="37"/>
         <source>Graph</source>
-        <translation type="unfinished"></translation>
+        <translation>ဂရပ်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="44"/>
         <source>Waveform</source>
-        <translation type="unfinished"></translation>
+        <translation>လှိုင်းပုံစံ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="48"/>
         <source>Spectrum</source>
-        <translation type="unfinished"></translation>
+        <translation>စပက်ထရမ်</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="59"/>
         <source>Radius (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>အချင်းဝက် (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="78"/>
         <source>Amplitude (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>လှိုင်းအမြင့် (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="97"/>
         <source>Rotation (°)</source>
-        <translation type="unfinished"></translation>
+        <translation>လှည့်ခြင်း (°)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="116"/>
         <source>Symmetric</source>
-        <translation type="unfinished"></translation>
+        <translation>အချိုးညီ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/AudioWarp/share/qml/main.qml" line="127"/>
         <source>Gain (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>အသံချဲ့အား (dB)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="29"/>
         <source>Horizontal position (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>အလျားလိုက် တည်နေရာ (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="48"/>
         <source>Vertical position (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>ဒေါင်လိုက် တည်နေရာ (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="67"/>
         <source>Ball size (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>ဘောလုံးအရွယ်အစား (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="86"/>
         <source>Mirror rows</source>
-        <translation type="unfinished"></translation>
+        <translation>မှန်ပြောင်းတန်းများ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="105"/>
         <source>Spin speed (°/s)</source>
-        <translation type="unfinished"></translation>
+        <translation>လှည့်နှုန်း (°/s)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="124"/>
         <source>Lights</source>
-        <translation type="unfinished"></translation>
+        <translation>မီးများ</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="143"/>
         <source>Light intensity (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>အလင်းပြင်းအား (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="162"/>
         <source>Light spot size (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>အလင်းစက် အရွယ်အစား (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="181"/>
         <source>Strobe (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>စထရိုဘ် (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="200"/>
         <source>Room darkness (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>အခန်းအမှောင် (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="219"/>
         <source>Video in the mirrors (%)</source>
-        <translation type="unfinished"></translation>
+        <translation>မှန်များအတွင်းရှိ ဗီဒီယို (%)</translation>
     </message>
     <message>
         <location filename="../../../libAvKys/ExtraPlugins/DiscoBall/share/qml/main.qml" line="238"/>
         <source>Sensitivity (dB)</source>
-        <translation type="unfinished"></translation>
+        <translation>အာရုံခံနိုင်စွမ်း (dB)</translation>
     </message>
 </context>
 </TS>
