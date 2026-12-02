@@ -6,13 +6,23 @@
 
 ## Description ##
 
-Unleash your creativity with Webcamoid, the versatile, cross-platform camera software designed for everyone!  
-Available on GNU/Linux, Mac, Windows, Android, and FreeBSD, Webcamoid lets you capture stunning photos and videos with ease. Manage multiple webcams effortlessly, each with customizable controls tailored to your needs.  
-Transform your camera experience with over 60 fun and creative effects to add flair to your videos and snapshots. Whether you're streaming, recording, or just having fun, Webcamoid supports a wide range of recording formats and even lets you use custom network streams or local files as capture sources. Plus, with desktop capture functionality, you can record your screen seamlessly, including individual windows.  
-Go live directly from Webcamoid to Twitch, YouTube, Kick, and more, with support for streaming to multiple destinations at once. You can also use Local Streaming to send video and audio over HTTP to any browser or player on your local network, no drivers required.  
-Webcamoid's virtual camera feature lets you feed your enhanced video to other programs for video calls, streaming, or content creation on GNU/Linux and Windows (virtual camera NOT available on Android and Mac platforms).  
-Fully translated into 68 languages, Webcamoid is accessible to users worldwide.  
-Download Webcamoid today and turn your camera into a powerhouse of creativity and functionality!
+Webcamoid is a Free and Open Source, full featured camera suite for GNU/Linux, Windows, Android, Mac and FreeBSD. Capture from your cameras, your screen or your files, mix several sources in a single canvas, add effects in real time, record, go live on your favorite platforms and share your video with other programs.
+ 
+## Features ##
+ 
+- **70+ real-time video effects**: from basic adjustments (HSL, contrast, gamma, blur, crop, flip, grayscale, vignette...) to creative ones (3D cube, glitch with datamoshing, kaleidoscope, analog TV, cartoon, fire, matrix...), including face detection and tracking effects and audio-reactive effects (audio level meter, audio radial warp, disco ball). Effects can be applied to each source or to the whole canvas, and the effects chain can rotate automatically, in sequence or at random.
+- **Multi-source canvas with a layout editor**: combine cameras, desktop, windows, videos, network streams, images, text and solid colors in a single canvas composed with OpenGL. Move, resize, rotate and stack the sources, with snapping to positions and angles, opacity and aspect ratio modes, and independent resolutions for the canvas and the output.
+- **Multiple cameras with full control**: use several webcams at the same time, each one with the controls exposed by the device.
+- **Screen and window capture**: record the whole desktop or just one window, on X11, Wayland, Windows and more.
+- **Files, streams, text and colors as sources**: use local videos, network streams, images and solid colors, or a text source with styled text, speech, thought and shout balloons, and text read from a file that is reloaded when it changes.
+- **Photos and video recording**: a wide range of recording formats, adjustable quality and hardware accelerated encoding when available (VAAPI, NVENC, QSV, AMF, VideoToolbox, MediaCodec). Photos can be saved as PNG, JPG, WebP and AVIF, and a built-in gallery lets you browse, play and manage what you captured.
+- **Live streaming**: go live directly from Webcamoid to YouTube, Twitch, Kick, X, Facebook Live, Instagram, LinkedIn, Rumble and Vimeo, and stream to several destinations at once.
+- **Network camera**: share your video and audio on your local network, with no drivers required. It works as an ONVIF (Profile S) camera with WS-Discovery, and also provides RTSP, MJPEG, and fragmented MP4 and WebM streams over HTTP, plus a web page to watch it from any browser, configurable ports and optional authentication. It can also be used as a camera in Windows 10 and 11.
+- **Virtual camera**: feed your enhanced video to other programs for video calls, streaming or content creation on GNU/Linux, using the akvcam or v4l2loopback drivers. The virtual camera is NOT available on Windows (use the network camera instead), Android and Mac.
+- **Audio mixing**: combine several audio inputs with individual volume control and adjust the output volume.
+- **Customizable and translated interface**: custom color schemes, right-to-left languages, an in-app language selector, a layout adapted to small screens, and full translations into 68 languages.
+- **Cross-platform**: available on GNU/Linux, Windows, Android (including Android TV), Mac and FreeBSD.
+- **Fast and extensible**: GPU accelerated processing with OpenGL and OpenGL ES, SIMD optimizations (SSE, AVX, NEON, SVE, RISC-V vector), and a plugin architecture where cameras, audio, codecs, effects and the virtual camera are all plugins.
 
 ## Build and Install ##
 

@@ -17,6 +17,7 @@
  * Web-Site: http://webcamoid.github.io/
  */
 
+#include <algorithm>
 #include <QDebug>
 #include <QMap>
 #include <QVariant>
@@ -39,6 +40,10 @@
 #include <spa/utils/result.h>
 
 #include "capturepipewire.h"
+
+#ifndef PW_KEY_OBJECT_SERIAL
+#define PW_KEY_OBJECT_SERIAL "object.serial"
+#endif
 
 using SpaFmtToAkFmtMap = QMap<spa_video_format, AkVideoCaps::PixelFormat>;
 
@@ -276,9 +281,10 @@ class CapturePipeWirePrivate
         QMap<QString, FrameRateRange> m_frameRateRange;
         QMap<QString, DeviceControls> m_devicesControls;
         QMap<uint32_t, QString> m_deviceIds;
+        QMap<uint32_t, QString> m_deviceSerials;
         QMap<uint32_t, pw_node *> m_deviceNodes;
         QMap<int32_t, SequenceParam> m_sequenceParams;
-        QMap<QString, spa_hook> m_nodeHooks;
+        QMap<uint32_t, spa_hook> m_nodeHooks;
         QReadWriteLock m_controlsMutex;
         QVariantList m_globalImageControls;
         QVariantList m_globalCameraControls;
@@ -338,6 +344,8 @@ class CapturePipeWirePrivate
 
         explicit CapturePipeWirePrivate(CapturePipeWire *self);
         ~CapturePipeWirePrivate();
+        bool isNameInUse(const QString &name) const;
+        QString targetObject(const QString &device) const;
         static void sequenceDone(void *userData, uint32_t id, int seq);
         void readPropInfo(int seq, const spa_pod *param);
         void readProps(int seq, const spa_pod *param);
@@ -754,6 +762,34 @@ class CapturePipeWirePrivate
         }
 };
 
+// The device tables are written by the PipeWire thread loop with its lock
+// held, so any other thread must take the same lock to read them. The lock is
+// recursive, so it is safe to use it from code that already holds it.
+class PwLoopLocker
+{
+    public:
+        explicit PwLoopLocker(const CapturePipeWirePrivate *d):
+            m_d(d),
+            m_loop(d->m_pwLoop)
+        {
+            if (this->m_loop)
+                this->m_d->pwThreadLoopLock(this->m_loop);
+        }
+
+        PwLoopLocker(const PwLoopLocker &) = delete;
+        PwLoopLocker &operator =(const PwLoopLocker &) = delete;
+
+        ~PwLoopLocker()
+        {
+            if (this->m_loop)
+                this->m_d->pwThreadLoopUnlock(this->m_loop);
+        }
+
+    private:
+        const CapturePipeWirePrivate *m_d;
+        pw_thread_loop *m_loop;
+};
+
 static const struct pw_core_events pipewireCameraCoreEvents = {
     .version = PW_VERSION_CORE_EVENTS              ,
     .done    = CapturePipeWirePrivate::sequenceDone,
@@ -902,6 +938,8 @@ CapturePipeWire::~CapturePipeWire()
 
 QStringList CapturePipeWire::webcams() const
 {
+    PwLoopLocker locker(this->d);
+
     return this->d->m_devices;
 }
 
@@ -912,6 +950,8 @@ QString CapturePipeWire::device() const
 
 QList<int> CapturePipeWire::streams()
 {
+    PwLoopLocker locker(this->d);
+
     if (!this->d->m_streams.isEmpty())
         return this->d->m_streams;
 
@@ -928,6 +968,7 @@ QList<int> CapturePipeWire::listTracks(AkCaps::CapsType type)
     if (type != AkCaps::CapsVideo && type != AkCaps::CapsUnknown)
         return {};
 
+    PwLoopLocker locker(this->d);
     auto caps = this->d->m_devicesCaps.value(this->d->m_device);
     QList<int> streams;
 
@@ -949,12 +990,15 @@ int CapturePipeWire::nBuffers() const
 
 QString CapturePipeWire::description(const QString &webcam) const
 {
+    PwLoopLocker locker(this->d);
+
     return this->d->m_descriptions.value(webcam);
 }
 
 AkCapsList CapturePipeWire::caps(const QString &webcam) const
 {
     AkCapsList caps;
+    PwLoopLocker locker(this->d);
 
     for (auto &format: this->d->m_devicesCaps.value(webcam))
         caps << format.caps;
@@ -1147,8 +1191,9 @@ bool CapturePipeWire::init()
     this->d->pwThreadLoopLock(this->d->m_pwLoop);
 
 #if PW_CHECK_VERSION(0, 3, 44)
+    QString target = this->d->targetObject(this->d->m_curDevice);
     char cCurDev[2048];
-    snprintf(cCurDev, 2048, "%s", this->d->m_curDevice.toStdString().c_str());
+    snprintf(cCurDev, 2048, "%s", target.toStdString().c_str());
 #endif
 
     spa_dict_item items[] = {
@@ -1180,7 +1225,7 @@ bool CapturePipeWire::init()
     auto podBuilder = SPA_POD_BUILDER_INIT(buffer, bufferSize);
 
     if (caps.type() == AkCaps::CapsVideo) {
-        if (!this->d->m_rawFormats.isEmpty())
+        if (!this->d->m_rawFormats.value(this->d->m_curDevice).isEmpty())
             params << this->d->buildFormat(&podBuilder,
                                            subType,
                                            format,
@@ -1212,7 +1257,7 @@ bool CapturePipeWire::init()
                                                height,
                                                fps);
 
-        if (!this->d->m_rawFormats.isEmpty()) {
+        if (!this->d->m_rawFormats.value(this->d->m_curDevice).isEmpty()) {
             auto &rawFormats = this->d->m_rawFormats[this->d->m_curDevice];
             params << this->d->buildFormat(&podBuilder,
                                            SPA_MEDIA_SUBTYPE_raw,
@@ -1273,6 +1318,7 @@ void CapturePipeWire::setDevice(const QString &device)
         this->d->m_globalCameraControls.clear();
         this->d->m_controlsMutex.unlock();
     } else {
+        PwLoopLocker loopLocker(this->d);
         this->d->m_controlsMutex.lockForWrite();
 
         if (this->d->m_devicesControls.contains(device)) {
@@ -1316,7 +1362,12 @@ void CapturePipeWire::setStreams(const QList<int> &streams)
     if (stream < 0)
         return;
 
-    auto supportedCaps = this->d->m_devicesCaps.value(this->d->m_device);
+    SpaFormats supportedCaps;
+
+    {
+        PwLoopLocker locker(this->d);
+        supportedCaps = this->d->m_devicesCaps.value(this->d->m_device);
+    }
 
     if (stream >= supportedCaps.length())
         return;
@@ -1351,7 +1402,13 @@ void CapturePipeWire::resetDevice()
 
 void CapturePipeWire::resetStreams()
 {
-    auto supportedCaps = this->d->m_devicesCaps.value(this->d->m_device);
+    SpaFormats supportedCaps;
+
+    {
+        PwLoopLocker locker(this->d);
+        supportedCaps = this->d->m_devicesCaps.value(this->d->m_device);
+    }
+
     QList<int> streams;
 
     if (!supportedCaps.isEmpty())
@@ -1421,6 +1478,39 @@ CapturePipeWirePrivate::CapturePipeWirePrivate(CapturePipeWire *self):
 
 CapturePipeWirePrivate::~CapturePipeWirePrivate()
 {
+}
+
+/* Several nodes can share the same node.name. The application
+ * identifies a webcam by that name, so the data keyed by it is shared
+ * by all of them and must live until the last one disappears.
+ */
+bool CapturePipeWirePrivate::isNameInUse(const QString &name) const
+{
+    return std::find(this->m_deviceIds.cbegin(),
+                     this->m_deviceIds.cend(),
+                     name) != this->m_deviceIds.cend();
+}
+
+/* Value for PW_KEY_TARGET_OBJECT. The node.name is used when it is
+ * unique; when several nodes share it, the object.serial of the
+ * first one is used instead, so the choice is deterministic.
+ */
+QString CapturePipeWirePrivate::targetObject(const QString &device) const
+{
+    int count = 0;
+    QString serial;
+
+    for (auto it = this->m_deviceIds.cbegin();
+         it != this->m_deviceIds.cend();
+         ++it)
+        if (it.value() == device) {
+            count++;
+
+            if (serial.isEmpty())
+                serial = this->m_deviceSerials.value(it.key());
+        }
+
+    return count > 1 && !serial.isEmpty()? serial: device;
 }
 
 void CapturePipeWirePrivate::sequenceDone(void *userData, uint32_t id, int seq)
@@ -2023,6 +2113,12 @@ void CapturePipeWirePrivate::deviceAdded(void *userData,
     if (!path)
         return;
 
+    // A node without name cannot be identified by the application.
+    auto name = spa_dict_lookup(props, PW_KEY_NODE_NAME);
+
+    if (!name)
+        return;
+
     auto node =
         reinterpret_cast<pw_node *>(pw_registry_bind(self->m_pwRegistry,
                                                      id,
@@ -2033,17 +2129,25 @@ void CapturePipeWirePrivate::deviceAdded(void *userData,
     if (!node)
         return;
 
-    auto name = spa_dict_lookup(props, PW_KEY_NODE_NAME);
     auto description = spa_dict_lookup(props, PW_KEY_NODE_DESCRIPTION);
+    auto serial = spa_dict_lookup(props, PW_KEY_OBJECT_SERIAL);
 
     if (!self->m_devices.contains(name))
         self->m_devices << name;
 
     self->m_descriptions[name] = description;
     self->m_deviceIds[id] = name;
+    self->m_deviceSerials[id] = serial? QString(serial): QString();
     self->m_deviceNodes[id] = node;
-    self->m_nodeHooks[name] = {};
-    auto &hook = self->m_nodeHooks[name];
+
+    // Key the listener hook by the node's global id, not by its name: a hook
+    // still linked into another proxy's listener list must never be reused,
+    // or that list gets corrupted and the next event crashes.
+    if (self->m_nodeHooks.contains(id))
+        spa_hook_remove(&self->m_nodeHooks[id]);
+
+    self->m_nodeHooks[id] = {};
+    auto &hook = self->m_nodeHooks[id];
     self->pwProxyAddObjectListener(reinterpret_cast<pw_proxy *>(node),
                                    &hook,
                                    &pipewireCameraNodeEvents,
@@ -2059,15 +2163,32 @@ void CapturePipeWirePrivate::deviceRemoved(void *userData, uint32_t id)
     if (name.isEmpty())
         return;
 
+    auto node = self->m_deviceNodes.take(id);
+    self->m_deviceIds.remove(id);
+    self->m_deviceSerials.remove(id);
+
+    if (self->m_nodeHooks.contains(id)) {
+        spa_hook_remove(&self->m_nodeHooks[id]);
+        self->m_nodeHooks.remove(id);
+    }
+
+    // The proxy created by pw_registry_bind() is owned by us.
+    if (node)
+        self->pwProxyDestroy(reinterpret_cast<pw_proxy *>(node));
+
+    // Another node may share this name: the webcam stays, with its data.
+    if (self->isNameInUse(name))
+        return;
+
     self->m_devices.removeAll(name);
     self->m_descriptions.remove(name);
     self->m_devicesCaps.remove(name);
-    self->m_deviceIds.remove(id);
-    self->m_deviceNodes.remove(id);
+    self->m_rawFormats.remove(name);
+    self->m_encodedFormats.remove(name);
+    self->m_widthRange.remove(name);
+    self->m_heightRange.remove(name);
+    self->m_frameRateRange.remove(name);
     self->m_devicesControls.remove(name);
-    auto &hook = self->m_nodeHooks[name];
-    spa_hook_remove(&hook);
-    self->m_nodeHooks.remove(name);
     emit self->self->webcamsChanged(self->m_devices);
 }
 
@@ -2266,6 +2387,10 @@ void CapturePipeWirePrivate::setControls(const QVariantMap &controls)
     if (!this->m_pwLoop)
         return;
 
+    // The tables are written by the PipeWire thread: hold its lock from the
+    // first read until the last use of what was read.
+    PwLoopLocker locker(this);
+
     if (!this->m_devicesControls.contains(this->m_curDevice))
         return;
 
@@ -2275,8 +2400,6 @@ void CapturePipeWirePrivate::setControls(const QVariantMap &controls)
 
     if (!node)
         return;
-
-    this->pwThreadLoopLock(this->m_pwLoop);
 
     for (auto it = controls.cbegin(); it != controls.cend(); it++)
         for (auto &control: controlsTable)
@@ -2313,8 +2436,6 @@ void CapturePipeWirePrivate::setControls(const QVariantMap &controls)
                                                                     &podFrame));
                 pw_node_set_param(node, SPA_PARAM_Props, 0, param);
             }
-
-    this->pwThreadLoopUnlock(this->m_pwLoop);
 }
 
 const spa_pod *CapturePipeWirePrivate::buildFormat(spa_pod_builder *podBuilder,
@@ -2404,6 +2525,8 @@ void CapturePipeWirePrivate::subTypeAndFormatFromCaps(const QString &device,
 {
     subType = SPA_MEDIA_SUBTYPE_unknown;
     format = SPA_VIDEO_FORMAT_UNKNOWN;
+
+    PwLoopLocker locker(this);
 
     if (!this->m_devicesCaps.contains(device))
         return;

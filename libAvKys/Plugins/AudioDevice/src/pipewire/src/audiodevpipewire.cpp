@@ -17,15 +17,20 @@
  * Web-Site: http://webcamoid.github.io/
  */
 
+#include <algorithm>
 #include <QCoreApplication>
 #include <QDir>
+#include <QJsonDocument>
+#include <QJsonObject>
 #include <QMap>
 #include <QMutex>
+#include <QSet>
 #include <QVector>
 #include <QtConcurrent>
 #include <QtDebug>
 #include <akaudioconverter.h>
 #include <akaudiopacket.h>
+#include <pipewire/extensions/metadata.h>
 #include <pipewire/pipewire.h>
 #include <spa/debug/types.h>
 #include <spa/param/audio/format-utils.h>
@@ -33,6 +38,13 @@
 #include <spa/utils/result.h>
 
 #include "audiodevpipewire.h"
+
+#ifndef PW_KEY_OBJECT_SERIAL
+#define PW_KEY_OBJECT_SERIAL "object.serial"
+#endif
+
+// Maximum time to wait for the device enumeration to finish, in seconds.
+#define PIPEWIRE_ENUMERATION_TIMEOUT 5
 
 class SampleFormat
 {
@@ -182,7 +194,7 @@ class AudioDevPipeWirePrivate
         QMap<uint32_t, QString> m_deviceIds;
         QMap<uint32_t, pw_node *> m_deviceNodes;
         QMap<int32_t, SequenceParam> m_sequenceParams;
-        QMap<QString, spa_hook> m_nodeHooks;
+        QMap<uint32_t, spa_hook> m_nodeHooks;
         QMutex m_mutex;
         QMutex m_streamMutex;
         QWaitCondition m_bufferIsNotEmpty;
@@ -203,7 +215,15 @@ class AudioDevPipeWirePrivate
         AkAudioConverter m_audioConvert;
         size_t m_maxBufferSize {0};
         bool m_isCapture {false};
-        int m_pendingNodes {0};
+        QMap<uint32_t, QString> m_deviceSerials;
+        QSet<uint32_t> m_sourceNodes;
+        QSet<uint32_t> m_nodesAwaitingInfo;
+        QString m_metadataDefaultSink;
+        QString m_metadataDefaultSource;
+        pw_proxy *m_pwMetadata {nullptr};
+        spa_hook m_metadataHook;
+        bool m_barrierDone {false};
+        int m_outstandingSyncs {0};
 
         // PipeWire function pointers
 
@@ -241,6 +261,9 @@ class AudioDevPipeWirePrivate
 #endif
 
         explicit AudioDevPipeWirePrivate(AudioDevPipeWire *self);
+        static QStringList uniqueNames(const QMap<uint32_t, QString> &nodes);
+        bool isNameInUse(const QString &name) const;
+        QString targetObject(const QString &device, bool isCapture) const;
         static void sequenceDone(void *userData, uint32_t id, int seq);
         void readFormats(int seq, const spa_pod *param);
         static void nodeInfoChanged(void *userData,
@@ -262,6 +285,15 @@ class AudioDevPipeWirePrivate
                                    uint32_t id,
                                    const struct spa_pod *param);
         static void onProcess(void *userData);
+        static int onMetadataProperty(void *userData,
+                                      uint32_t subject,
+                                      const char *key,
+                                      const char *type,
+                                      const char *value);
+        static void onEnumerationTimeout(void *userData, uint64_t expirations);
+        void bindMetadata(uint32_t id, const char *type, const spa_dict *props);
+        void checkEnumerationDone();
+        void releaseNodes();
         void updateDevices();
         const spa_pod *buildFormat(struct spa_pod_builder *podBuilder,
                                    spa_audio_format format,
@@ -624,6 +656,11 @@ static const struct pw_core_events pipewireAudioCoreEvents = {
     .done    = AudioDevPipeWirePrivate::sequenceDone,
 };
 
+static const struct pw_metadata_events pipewireAudioMetadataEvents = {
+    .version  = PW_VERSION_METADATA_EVENTS                   ,
+    .property = AudioDevPipeWirePrivate::onMetadataProperty  ,
+};
+
 static const struct pw_node_events pipewireAudioNodeEvents = {
     .version = PW_VERSION_NODE_EVENTS                   ,
     .info    = AudioDevPipeWirePrivate::nodeInfoChanged ,
@@ -715,14 +752,14 @@ QStringList AudioDevPipeWire::inputs()
 {
     QMutexLocker locker(&this->d->m_mutex);
 
-    return this->d->m_sources.values();
+    return AudioDevPipeWirePrivate::uniqueNames(this->d->m_sources);
 }
 
 QStringList AudioDevPipeWire::outputs()
 {
     QMutexLocker locker(&this->d->m_mutex);
 
-    return this->d->m_sinks.values();
+    return AudioDevPipeWirePrivate::uniqueNames(this->d->m_sinks);
 }
 
 QString AudioDevPipeWire::description(const QString &device)
@@ -866,8 +903,16 @@ bool AudioDevPipeWire::init(const QString &device, const AkAudioCaps &caps)
     }
 
 #if PW_CHECK_VERSION(0, 3, 44)
+    QString target;
+
+    {
+        QMutexLocker locker(&this->d->m_mutex);
+        target = this->d->targetObject(this->d->m_curDevice,
+                                       this->d->m_isCapture);
+    }
+
     char cCurDev[2048];
-    snprintf(cCurDev, 2048, "%s", this->d->m_curDevice.toStdString().c_str());
+    snprintf(cCurDev, 2048, "%s", target.toStdString().c_str());
 #endif
 
     spa_dict_item items[] = {
@@ -1034,6 +1079,52 @@ AudioDevPipeWirePrivate::AudioDevPipeWirePrivate(AudioDevPipeWire *self):
 #endif
 }
 
+/* Several nodes can share the same node.name (for example, two audio
+ * streams from the same browser), so the lists given to the
+ * application must not repeat names.
+ */
+QStringList AudioDevPipeWirePrivate::uniqueNames(const QMap<uint32_t, QString> &nodes)
+{
+    QStringList names;
+
+    for (auto &name: nodes)
+        if (!names.contains(name))
+            names << name;
+
+    return names;
+}
+
+/* Data keyed by node.name is shared by every node with that name, so
+ * it must live until the last of them disappears.
+ */
+bool AudioDevPipeWirePrivate::isNameInUse(const QString &name) const
+{
+    return std::find(this->m_deviceIds.cbegin(),
+                     this->m_deviceIds.cend(),
+                     name) != this->m_deviceIds.cend();
+}
+
+/* Value for PW_KEY_TARGET_OBJECT. The node.name is used when it is
+ * unique; when several nodes share it, the object.serial of the
+ * first one is used instead, so the choice is deterministic.
+ */
+QString AudioDevPipeWirePrivate::targetObject(const QString &device, bool isCapture) const
+{
+    auto &nodes = isCapture? this->m_sources: this->m_sinks;
+    int count = 0;
+    QString serial;
+
+    for (auto it = nodes.cbegin(); it != nodes.cend(); ++it)
+        if (it.value() == device) {
+            count++;
+
+            if (serial.isEmpty())
+                serial = this->m_deviceSerials.value(it.key());
+        }
+
+    return count > 1 && !serial.isEmpty()? serial: device;
+}
+
 void AudioDevPipeWirePrivate::sequenceDone(void *userData, uint32_t id, int seq)
 {
     Q_UNUSED(id)
@@ -1041,13 +1132,128 @@ void AudioDevPipeWirePrivate::sequenceDone(void *userData, uint32_t id, int seq)
     auto self = reinterpret_cast<AudioDevPipeWirePrivate *>(userData);
     self->m_sequenceParams.remove(seq - 1);
 
-    // Each node fires sequenceDone once its EnumFormat params are done.
-    // When all pending nodes finish, the enumeration is complete and we
-    // can quit the loop.
-    self->m_pendingNodes--;
+    // The first sync is the barrier sent right after creating the registry:
+    // the server answers it after sending every existing global, so once it
+    // is done we know that all the nodes have been bound. Every other sync
+    // belongs to a request that updateDevices() is waiting for.
+    if (!self->m_barrierDone)
+        self->m_barrierDone = true;
+    else
+        self->m_outstandingSyncs--;
 
-    if (self->m_pendingNodes <= 0 && self->m_pwDevicesLoop)
+    self->checkEnumerationDone();
+}
+
+void AudioDevPipeWirePrivate::checkEnumerationDone()
+{
+    // The enumeration is complete when the barrier is done, every bound node
+    // has reported its info and every EnumFormat request has been answered.
+    if (this->m_barrierDone
+        && this->m_nodesAwaitingInfo.isEmpty()
+        && this->m_outstandingSyncs <= 0
+        && this->m_pwDevicesLoop)
+        this->pwMainLoopQuit(this->m_pwDevicesLoop);
+}
+
+void AudioDevPipeWirePrivate::onEnumerationTimeout(void *userData,
+                                                   uint64_t expirations)
+{
+    Q_UNUSED(expirations)
+
+    auto self = reinterpret_cast<AudioDevPipeWirePrivate *>(userData);
+    qWarning() << "PipeWire device enumeration timed out";
+
+    if (self->m_pwDevicesLoop)
         self->pwMainLoopQuit(self->m_pwDevicesLoop);
+}
+
+int AudioDevPipeWirePrivate::onMetadataProperty(void *userData,
+                                                uint32_t subject,
+                                                const char *key,
+                                                const char *type,
+                                                const char *value)
+{
+    Q_UNUSED(type)
+
+    auto self = reinterpret_cast<AudioDevPipeWirePrivate *>(userData);
+
+    if (subject != PW_ID_CORE || !key)
+        return 0;
+
+    QString *target = nullptr;
+
+    if (!strcmp(key, "default.audio.sink"))
+        target = &self->m_metadataDefaultSink;
+    else if (!strcmp(key, "default.audio.source"))
+        target = &self->m_metadataDefaultSource;
+    else
+        return 0;
+
+    // The value is a JSON object like {"name":"<node.name>"}.
+    if (value)
+        *target = QJsonDocument::fromJson(QByteArray(value))
+                      .object()
+                      .value("name")
+                      .toString();
+    else
+        target->clear();
+
+    return 0;
+}
+
+void AudioDevPipeWirePrivate::bindMetadata(uint32_t id,
+                                           const char *type,
+                                           const spa_dict *props)
+{
+    if (this->m_pwMetadata || !props)
+        return;
+
+    auto name = spa_dict_lookup(props, PW_KEY_METADATA_NAME);
+
+    if (!name || strcmp(name, "default"))
+        return;
+
+    this->m_pwMetadata =
+        reinterpret_cast<pw_proxy *>(pw_registry_bind(this->m_pwRegistry,
+                                                      id,
+                                                      type,
+                                                      PW_VERSION_METADATA,
+                                                      0));
+
+    if (!this->m_pwMetadata)
+        return;
+
+    memset(&this->m_metadataHook, 0, sizeof(spa_hook));
+    this->pwProxyAddObjectListener(this->m_pwMetadata,
+                                   &this->m_metadataHook,
+                                   &pipewireAudioMetadataEvents,
+                                   this);
+
+    // The current properties are sent right after binding; wait for them.
+    this->m_outstandingSyncs++;
+    pw_core_sync(this->m_pwDeviceCore, PW_ID_CORE, 0);
+}
+
+void AudioDevPipeWirePrivate::releaseNodes()
+{
+    for (auto it = this->m_deviceNodes.begin();
+         it != this->m_deviceNodes.end();
+         ++it) {
+        if (this->m_nodeHooks.contains(it.key()))
+            spa_hook_remove(&this->m_nodeHooks[it.key()]);
+
+        if (it.value())
+            this->pwProxyDestroy(reinterpret_cast<pw_proxy *>(it.value()));
+    }
+
+    this->m_deviceNodes.clear();
+    this->m_nodeHooks.clear();
+
+    if (this->m_pwMetadata) {
+        spa_hook_remove(&this->m_metadataHook);
+        this->pwProxyDestroy(this->m_pwMetadata);
+        this->m_pwMetadata = nullptr;
+    }
 }
 
 void AudioDevPipeWirePrivate::readFormats(int seq, const spa_pod *param)
@@ -1103,7 +1309,7 @@ void AudioDevPipeWirePrivate::nodeInfoChanged(void *userData,
             auto node = self->m_deviceNodes.value(info->id);
 
             if (!node)
-                return;
+                break;
 
             auto &deviceId = self->m_deviceIds[info->id];
 
@@ -1118,6 +1324,7 @@ void AudioDevPipeWirePrivate::nodeInfoChanged(void *userData,
                                            nullptr);
             self->m_sequenceParams[seq] = {info->id, id};
             pw_core_sync(self->m_pwDeviceCore, PW_ID_CORE, seq);
+            self->m_outstandingSyncs++;
 
             break;
         }
@@ -1126,6 +1333,12 @@ void AudioDevPipeWirePrivate::nodeInfoChanged(void *userData,
             break;
         }
     }
+
+    // First info of the node: it has no more work to report to the
+    // enumeration, either because it requested its formats above or because
+    // it has none to request.
+    if (self->m_nodesAwaitingInfo.remove(info->id))
+        self->checkEnumerationDone();
 }
 
 void AudioDevPipeWirePrivate::nodeParamChanged(void *userData,
@@ -1164,6 +1377,12 @@ void AudioDevPipeWirePrivate::deviceAdded(void *userData,
 
     auto self = reinterpret_cast<AudioDevPipeWirePrivate *>(userData);
 
+    if (QString(type) == PW_TYPE_INTERFACE_Metadata) {
+        self->bindMetadata(id, type, props);
+
+        return;
+    }
+
     if (QString(type) != PW_TYPE_INTERFACE_Node)
         return;
 
@@ -1195,6 +1414,12 @@ void AudioDevPipeWirePrivate::deviceAdded(void *userData,
     if (!classSupported)
         return;
 
+    // A node without name cannot be identified by the application.
+    auto nodeName = spa_dict_lookup(props, PW_KEY_NODE_NAME);
+
+    if (!nodeName)
+        return;
+
     auto node =
         reinterpret_cast<pw_node *>(pw_registry_bind(self->m_pwRegistry,
                                                      id,
@@ -1205,8 +1430,8 @@ void AudioDevPipeWirePrivate::deviceAdded(void *userData,
     if (!node)
         return;
 
-    auto nodeName = spa_dict_lookup(props, PW_KEY_NODE_NAME);
     auto description = spa_dict_lookup(props, PW_KEY_NODE_DESCRIPTION);
+    auto serial = spa_dict_lookup(props, PW_KEY_OBJECT_SERIAL);
     bool isSink = QString(mediaClass) == "Audio/Sink";
 
     if (isSink)
@@ -1215,35 +1440,34 @@ void AudioDevPipeWirePrivate::deviceAdded(void *userData,
         self->m_sources[id] = nodeName;
 
     self->m_pinDescriptionMap[nodeName] = description;
-    self->m_formats[nodeName] = {};
+
+    // Nodes sharing a node.name also share their format list: do not discard
+    // what a previous node with the same name has already reported.
+    if (!self->m_formats.contains(nodeName))
+        self->m_formats[nodeName] = {};
+
     self->m_deviceIds[id] = nodeName;
     self->m_deviceNodes[id] = node;
-    self->m_nodeHooks[nodeName] = {};
-    auto &hook = self->m_nodeHooks[nodeName];
+    self->m_deviceSerials[id] = serial? QString(serial): QString();
+
+    if (QString(mediaClass) == "Audio/Source")
+        self->m_sourceNodes << id;
+
+    // Key the listener hook by the node's global id, not by its name: a hook
+    // still linked into another proxy's listener list must never be reused,
+    // or that list gets corrupted and the next event crashes.
+    if (self->m_nodeHooks.contains(id))
+        spa_hook_remove(&self->m_nodeHooks[id]);
+
+    self->m_nodeHooks[id] = {};
+    auto &hook = self->m_nodeHooks[id];
     self->pwProxyAddObjectListener(reinterpret_cast<pw_proxy *>(node),
                                    &hook,
                                    &pipewireAudioNodeEvents,
                                    self);
-    // Each bound node will trigger sequenceDone once; track how many
-    // are pending so updateDevices() knows when enumeration is complete.
-    self->m_pendingNodes++;
-
-    if (isSink)
-        emit self->self->outputsChanged(self->m_sinks.values());
-    else
-        emit self->self->inputsChanged(self->m_sources.values());
-
-    if (self->m_defaultSource.isEmpty()
-        && QString(mediaClass) == "Audio/Source") {
-        self->m_defaultSource = nodeName;
-        emit self->self->defaultInputChanged(self->m_defaultSource);
-    }
-
-    if (self->m_defaultSink.isEmpty()
-        && QString(mediaClass) == "Audio/Sink") {
-        self->m_defaultSink = nodeName;
-        emit self->self->defaultOutputChanged(self->m_defaultSink);
-    }
+    // updateDevices() waits until the node reports its info and, if it has
+    // formats to enumerate, until those are received.
+    self->m_nodesAwaitingInfo << id;
 }
 
 void AudioDevPipeWirePrivate::deviceRemoved(void *userData, uint32_t id)
@@ -1261,28 +1485,30 @@ void AudioDevPipeWirePrivate::deviceRemoved(void *userData, uint32_t id)
     else
         self->m_sources.remove(id);
 
-    self->m_pinDescriptionMap.remove(name);
-    self->m_formats.remove(name);
+    auto node = self->m_deviceNodes.take(id);
     self->m_deviceIds.remove(id);
-    self->m_deviceNodes.remove(id);
-    auto &hook = self->m_nodeHooks[name];
-    spa_hook_remove(&hook);
-    self->m_nodeHooks.remove(name);
+    self->m_deviceSerials.remove(id);
+    self->m_sourceNodes.remove(id);
+    self->m_nodesAwaitingInfo.remove(id);
 
-    if (isSink)
-        emit self->self->outputsChanged(self->m_sinks.values());
-    else
-        emit self->self->inputsChanged(self->m_sources.values());
-
-    if (self->m_defaultSource == name) {
-        self->m_defaultSource = self->m_sources.values().value(0);
-        emit self->self->defaultInputChanged(self->m_defaultSource);
+    if (self->m_nodeHooks.contains(id)) {
+        spa_hook_remove(&self->m_nodeHooks[id]);
+        self->m_nodeHooks.remove(id);
     }
 
-    if (self->m_defaultSink == name) {
-        self->m_defaultSink = self->m_sinks.values().value(0);
-        emit self->self->defaultOutputChanged(self->m_defaultSink);
+    // The proxy created by pw_registry_bind() is owned by us.
+    if (node)
+        self->pwProxyDestroy(reinterpret_cast<pw_proxy *>(node));
+
+    // Another node may share this name: keep the shared data for it.
+    if (!self->isNameInUse(name)) {
+        self->m_pinDescriptionMap.remove(name);
+        self->m_formats.remove(name);
     }
+
+    // The lists and the default devices are published when the enumeration
+    // ends, see updateDevices().
+    self->checkEnumerationDone();
 }
 
 void AudioDevPipeWirePrivate::onParamChanged(void *userData,
@@ -1412,6 +1638,7 @@ void AudioDevPipeWirePrivate::updateDevices()
 
     if (!pwContext) {
         this->pwMainLoopDestroy(this->m_pwDevicesLoop);
+        this->m_pwDevicesLoop = nullptr;
 
         return;
     }
@@ -1421,6 +1648,7 @@ void AudioDevPipeWirePrivate::updateDevices()
     if (!this->m_pwDeviceCore) {
         this->pwContextDestroy(pwContext);
         this->pwMainLoopDestroy(this->m_pwDevicesLoop);
+        this->m_pwDevicesLoop = nullptr;
 
         return;
     }
@@ -1439,20 +1667,116 @@ void AudioDevPipeWirePrivate::updateDevices()
         this->pwCoreDisconnect(this->m_pwDeviceCore);
         this->pwContextDestroy(pwContext);
         this->pwMainLoopDestroy(this->m_pwDevicesLoop);
+        this->m_pwDevicesLoop = nullptr;
 
         return;
     }
+
+    // The enumeration starts from scratch, so the devices that disappeared
+    // since the last time are dropped. The previous state is kept to notify
+    // only what changed.
+    QStringList oldInputs;
+    QStringList oldOutputs;
+    QString oldDefaultSource;
+    QString oldDefaultSink;
+
+    {
+        QMutexLocker locker(&this->m_mutex);
+        oldInputs = uniqueNames(this->m_sources);
+        oldOutputs = uniqueNames(this->m_sinks);
+        oldDefaultSource = this->m_defaultSource;
+        oldDefaultSink = this->m_defaultSink;
+        this->m_sinks.clear();
+        this->m_sources.clear();
+        this->m_formats.clear();
+        this->m_pinDescriptionMap.clear();
+        this->m_deviceIds.clear();
+        this->m_deviceSerials.clear();
+        this->m_sourceNodes.clear();
+        this->m_sequenceParams.clear();
+        this->m_defaultSource.clear();
+        this->m_defaultSink.clear();
+    }
+
+    this->m_nodesAwaitingInfo.clear();
+    this->m_metadataDefaultSink.clear();
+    this->m_metadataDefaultSource.clear();
+    this->m_barrierDone = false;
+    this->m_outstandingSyncs = 0;
 
     memset(&this->m_deviceHook, 0, sizeof(spa_hook));
     pw_registry_add_listener(this->m_pwRegistry,
                              &this->m_deviceHook,
                              &pipewireAudioDeviceEvents,
                              this);
+
+    // The server answers this sync after sending all the existing globals.
+    // Without it the loop would never end if there is nothing to wait for.
+    pw_core_sync(this->m_pwDeviceCore, PW_ID_CORE, 0);
+
+    // Never block forever if the server does not answer as expected.
+    auto loop = this->pwMainLoopGetLoop(this->m_pwDevicesLoop);
+    auto timer = pw_loop_add_timer(loop,
+                                   AudioDevPipeWirePrivate::onEnumerationTimeout,
+                                   this);
+
+    if (timer) {
+        timespec timeout {PIPEWIRE_ENUMERATION_TIMEOUT, 0};
+        pw_loop_update_timer(loop, timer, &timeout, nullptr, false);
+    }
+
     this->pwMainLoopRun(this->m_pwDevicesLoop);
+
+    if (timer)
+        pw_loop_destroy_source(loop, timer);
+
+    this->releaseNodes();
     this->pwProxyDestroy((struct pw_proxy *) this->m_pwRegistry);
+    this->m_pwRegistry = nullptr;
     this->pwCoreDisconnect(this->m_pwDeviceCore);
+    this->m_pwDeviceCore = nullptr;
     this->pwContextDestroy(pwContext);
     this->pwMainLoopDestroy(this->m_pwDevicesLoop);
+    this->m_pwDevicesLoop = nullptr;
+
+    // Choose the default devices: the ones PipeWire reports, or else the
+    // first available.
+    QStringList inputs;
+    QStringList outputs;
+
+    {
+        QMutexLocker locker(&this->m_mutex);
+        inputs = uniqueNames(this->m_sources);
+        outputs = uniqueNames(this->m_sinks);
+
+        if (!this->m_metadataDefaultSink.isEmpty()
+            && outputs.contains(this->m_metadataDefaultSink)) {
+            this->m_defaultSink = this->m_metadataDefaultSink;
+        } else {
+            this->m_defaultSink = outputs.value(0);
+        }
+
+        if (!this->m_metadataDefaultSource.isEmpty()
+            && inputs.contains(this->m_metadataDefaultSource)) {
+            this->m_defaultSource = this->m_metadataDefaultSource;
+        } else if (!this->m_sourceNodes.isEmpty()) {
+            auto firstSource = *std::min_element(this->m_sourceNodes.cbegin(),
+                                                 this->m_sourceNodes.cend());
+            this->m_defaultSource = this->m_sources.value(firstSource);
+        }
+    }
+
+    if (inputs != oldInputs)
+        emit this->self->inputsChanged(inputs);
+
+    if (outputs != oldOutputs)
+        emit this->self->outputsChanged(outputs);
+
+    if (this->m_defaultSource != oldDefaultSource)
+        emit this->self->defaultInputChanged(this->m_defaultSource);
+
+    if (this->m_defaultSink != oldDefaultSink)
+        emit this->self->defaultOutputChanged(this->m_defaultSink);
 }
 
 const spa_pod *AudioDevPipeWirePrivate::buildFormat(spa_pod_builder *podBuilder,
