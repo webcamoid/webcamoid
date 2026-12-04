@@ -19,6 +19,7 @@
 
 #include <QMutex>
 #include <QMutexLocker>
+#include <akalgorithm.h>
 #include <akfrac.h>
 #include <akvideoconverter.h>
 
@@ -30,6 +31,34 @@ class VCamPrivate
         static AkVideoCaps defaultCaps()
         {
             return {AkVideoCaps::Format_yuyv422, 640, 480, AkFrac(30, 1)};
+        }
+
+        /* Scale the size up to the next width that is multiple
+         * of 32, keeping the aspect ratio.
+         */
+        static AkVideoCaps alignedCaps(const AkVideoCaps &caps)
+        {
+            int width = caps.width();
+            int height = caps.height();
+
+            if (width < 1 || height < 1)
+                return caps;
+
+            int alignedWidth = AkAlgorithm::alignUp(width, 32);
+
+            if (alignedWidth == width)
+                return caps;
+
+            // Keep the aspect ratio, and the height even for the subsampled
+            // formats.
+            auto scaledHeight = qRound64(qreal(height) * alignedWidth / width);
+            int alignedHeight =
+                    AkAlgorithm::alignUp(int(scaledHeight), 2);
+
+            return {caps.format(),
+                    alignedWidth,
+                    alignedHeight,
+                    caps.fps()};
         }
 
         QString m_description;
@@ -140,7 +169,7 @@ bool VCam::init()
         return true;
 
     this->d->m_mutex.lock();
-    auto caps = this->d->m_outputCaps;
+    auto caps = VCamPrivate::alignedCaps(this->d->m_outputCaps);
     this->d->m_mutex.unlock();
 
     if (!caps)

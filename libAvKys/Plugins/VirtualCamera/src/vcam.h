@@ -36,6 +36,9 @@ using VCamPtr = QSharedPointer<VCam>;
  * class converts them to the format defined in outputCaps, so the plugins
  * only need to negotiate the format with the driver (openDevice()) and copy
  * the already converted frames to it (writeFrame()).
+ *
+ * If the width of outputCaps is not multiple of 32, init() scales the size up
+ * to the next multiple of 32 keeping the aspect ratio.
  */
 class VCam: public QObject
 {
