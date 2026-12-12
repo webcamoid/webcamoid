@@ -168,14 +168,11 @@ Webcamoid 9.3.0:
   - Disabled x86 builds for Android.
   - Removed MultiSink element, using muxers and encoders directly for recording.
 
-Webcamoid 9.2.4:
+Webcamoid 9.2.3:
 
 - Added checks with VirusTotal (it still can throw false positives).
 - Added NOCHECKUPDATES option for disable updates check when compiling (issue #717).
 - Enabled VLC support again.
-
-Webcamoid 9.2.3:
-
 - Only compress Android package with ads.
 
 Webcamoid 9.2.2:
