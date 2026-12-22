@@ -1085,7 +1085,6 @@ ApplicationWindow {
 
         sourceComponent: AboutDialog {
             id: aboutDialog
-            anchors.centerIn: Overlay.overlay
         }
     }
 }

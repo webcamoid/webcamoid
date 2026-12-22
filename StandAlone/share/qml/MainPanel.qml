@@ -275,19 +275,15 @@ OptionsPanel {
     }
     VideoInputAddCamera {
         id: videoInputAddCamera
-        anchors.centerIn: Overlay.overlay
     }
     VideoInputAddScreen {
         id: videoInputAddScreen
-        anchors.centerIn: Overlay.overlay
     }
     VideoInputAddWindow {
         id: videoInputAddWindow
-        anchors.centerIn: Overlay.overlay
     }
     VideoInputAddEdit {
         id: videoInputAddEdit
-        anchors.centerIn: Overlay.overlay
 
         onEdited: videoInputOptions.closeOption()
     }
