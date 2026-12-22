@@ -67,6 +67,6 @@ ScrollView {
 
     AudioOutputDeviceOptions {
         id: deviceOptions
-        anchors.centerIn: Overlay.overlay
+
     }
 }
