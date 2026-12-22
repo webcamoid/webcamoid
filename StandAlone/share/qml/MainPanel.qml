@@ -271,7 +271,7 @@ OptionsPanel {
 
     AudioInputAdd {
         id: audioInputAdd
-        anchors.centerIn: Overlay.overlay
+
     }
     VideoInputAddCamera {
         id: videoInputAddCamera
@@ -289,7 +289,6 @@ OptionsPanel {
     }
     VideoOutputAddEdit {
         id: videoOutputAddEdit
-        anchors.centerIn: Overlay.overlay
 
         onOpenErrorDialog: (title, message) =>
             panel.openErrorDialog(title, message)
@@ -297,14 +296,12 @@ OptionsPanel {
     }
     VideoOutputPicture {
         id: videoOutputPicture
-        anchors.centerIn: Overlay.overlay
 
         onOpenErrorDialog: (title, message) =>
             panel.openErrorDialog(title, message)
     }
     DownloadDialog {
         id: vcamDownload
-        anchors.centerIn: Overlay.overlay
 
         onDownloadSucceeded: installerFile =>
             vcamDownloadSucceeded.openWithInstaller(installerFile)
@@ -317,11 +314,11 @@ OptionsPanel {
     }
     DownloadSucceededDialog {
         id: vcamDownloadSucceeded
-        anchors.centerIn: Overlay.overlay
+
     }
     DownloadFailedDialog {
         id: vcamDownloadFailed
-        anchors.centerIn: Overlay.overlay
+
     }
     VCamInstallSucceededDialog {
         id: vcamInstallSucceeded

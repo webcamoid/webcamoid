@@ -919,7 +919,7 @@ ApplicationWindow {
         id: runCommandDialog
         title: qsTr("Installing virtual camera")
         message: qsTr("Running commands")
-        anchors.centerIn: Overlay.overlay
+
     }
     Loader {
         id: picturesGalleryLoader
@@ -992,7 +992,7 @@ ApplicationWindow {
     }
     CaptureSettingsDialog {
         id: captureSettingsDialog
-        anchors.centerIn: Overlay.overlay
+
     }
     StreamingStartStopDialog {
         id: streamingStartStopDialog
