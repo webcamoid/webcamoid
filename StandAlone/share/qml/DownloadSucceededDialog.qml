@@ -27,14 +27,21 @@ import Webcamoid
 Dialog {
     standardButtons: Dialog.Yes | Dialog.No
     width: physicalWidth <= 100 || physicalHeight <= 100?
-               wdgMainWidget.width: wdgMainWidget.width * 0.5
+                wdgMainWidget.contentItem.width: wdgMainWidget.contentItem.width * 0.5
     height: physicalWidth <= 100 || physicalHeight <= 100?
-                wdgMainWidget.height: wdgMainWidget.height * 0.5
+                 wdgMainWidget.contentItem.height: wdgMainWidget.contentItem.height * 0.5
     modal: true
+    parent: Overlay.overlay
+    x: wdgMainWidget.contentItem.mapToItem(parent,
+                                           (wdgMainWidget.contentItem.width - width) / 2,
+                                           0).x
+    y: wdgMainWidget.contentItem.mapToItem(parent,
+                                           0,
+                                           (wdgMainWidget.contentItem.height - height) / 2).y
     title: qsTr("Download ready")
 
-    property real physicalWidth: wdgMainWidget.width / Screen.pixelDensity
-    property real physicalHeight: wdgMainWidget.height / Screen.pixelDensity
+    property real physicalWidth: wdgMainWidget.contentItem.width / Screen.pixelDensity
+    property real physicalHeight: wdgMainWidget.contentItem.height / Screen.pixelDensity
     property string installerFile: ""
 
     function openWithInstaller(installer)
