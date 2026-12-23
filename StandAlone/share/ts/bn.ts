@@ -166,7 +166,7 @@
         <translation>যোগ করার জন্য অডিও উৎস নির্বাচন করুন</translation>
     </message>
     <message>
-        <location filename="../qml/AudioInputAdd.qml" line="55"/>
+        <location filename="../qml/AudioInputAdd.qml" line="62"/>
         <source>Audio input</source>
         <translation>অডিও ইনপুট</translation>
     </message>
@@ -179,24 +179,24 @@
         <translation>অডিও ইনপুট সেটিংস</translation>
     </message>
     <message>
-        <location filename="../qml/AudioInputDeviceOptions.qml" line="124"/>
+        <location filename="../qml/AudioInputDeviceOptions.qml" line="131"/>
         <source>Sample Format</source>
         <extracomment>A sample represents the strength of the wave at a certain time. A sample can be expressed as the number of bits defining it (more bits better sound), the type of data representing it (signed integer, unsigned integer, floating point), and the endianness of the data (big endian, little endian). The sample format is the representation of that information. For example, &apos;s16le&apos; means that each sample format is represented by a 16 bits signed integer arranged as little endian.</extracomment>
         <translation>স্যাম্পল ফরম্যাট</translation>
     </message>
     <message>
-        <location filename="../qml/AudioInputDeviceOptions.qml" line="142"/>
+        <location filename="../qml/AudioInputDeviceOptions.qml" line="149"/>
         <source>Channels</source>
         <translation>চ্যানেলগুলি</translation>
     </message>
     <message>
-        <location filename="../qml/AudioInputDeviceOptions.qml" line="161"/>
+        <location filename="../qml/AudioInputDeviceOptions.qml" line="168"/>
         <source>Sample Rate</source>
         <extracomment>Number of audio samples per channel to be played per second.</extracomment>
         <translation>স্যাম্পল রেট</translation>
     </message>
     <message>
-        <location filename="../qml/AudioInputDeviceOptions.qml" line="188"/>
+        <location filename="../qml/AudioInputDeviceOptions.qml" line="195"/>
         <source>Latency (ms)</source>
         <extracomment>The latency is the amount of accumulated audio ready to play, measured in time. Higher latency == smoother audio playback, but more desynchronization with the video. Lowerer latency == audio synchronization near to the video, but glitchy audio playback. https://en.wikipedia.org/wiki/Latency_(audio)</extracomment>
         <translation>বিলম্ব (মিলিসেকেন্ড)</translation>
@@ -244,29 +244,29 @@
         <translation>অডিও ডিভাইস বিকল্পগুলি</translation>
     </message>
     <message>
-        <location filename="../qml/AudioOutputDeviceOptions.qml" line="120"/>
+        <location filename="../qml/AudioOutputDeviceOptions.qml" line="127"/>
         <source>Audio input</source>
         <translation>অডিও ইনপুট</translation>
     </message>
     <message>
-        <location filename="../qml/AudioOutputDeviceOptions.qml" line="186"/>
+        <location filename="../qml/AudioOutputDeviceOptions.qml" line="193"/>
         <source>Sample Format</source>
         <extracomment>An sample represents the strength of the wave at a certain time. A sample can be expressed as the number of bits defining it (more bits better sound), the type of data representing it (signed integer, unsigned integer, floating point), and the endianness of the data (big endian, little endian). The sample format is the representation of that information. For example, &apos;s16le&apos; means that each sample format is represented by a 16 bits signed integer arranged as little endian.</extracomment>
         <translation>স্যাম্পল ফরম্যাট</translation>
     </message>
     <message>
-        <location filename="../qml/AudioOutputDeviceOptions.qml" line="207"/>
+        <location filename="../qml/AudioOutputDeviceOptions.qml" line="214"/>
         <source>Channels</source>
         <translation>চ্যানেলগুলি</translation>
     </message>
     <message>
-        <location filename="../qml/AudioOutputDeviceOptions.qml" line="229"/>
+        <location filename="../qml/AudioOutputDeviceOptions.qml" line="236"/>
         <source>Sample Rate</source>
         <extracomment>Number of audio samples per channel to be played per second.</extracomment>
         <translation>স্যাম্পল রেট</translation>
     </message>
     <message>
-        <location filename="../qml/AudioOutputDeviceOptions.qml" line="259"/>
+        <location filename="../qml/AudioOutputDeviceOptions.qml" line="266"/>
         <source>Latency (ms)</source>
         <extracomment>The latency is the amount of accumulated audio ready to play, measured in time. Higher latency == smoother audio playback, but more desynchronization with the video. Lowerer latency == audio synchronization near to the video, but glitchy audio playback. https://en.wikipedia.org/wiki/Latency_(audio)</extracomment>
         <translation>বিলম্ব (মিলিসেকেন্ড)</translation>
@@ -293,39 +293,39 @@
         <translation>ছবি ক্যাপচার সেটিংস</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="58"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="65"/>
         <source>Use flash</source>
         <translation>ফ্ল্যাশ ব্যবহার করুন</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="61"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="68"/>
         <source>Use flash when taking a photo</source>
         <translation>ছবি তোলার সময় ফ্ল্যাশ ব্যবহার করুন</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="66"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="73"/>
         <source>Delay</source>
         <translation>বিলম্ব</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="70"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="77"/>
         <source>Photo timer</source>
         <translation>ছবি টাইমার</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="71"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="78"/>
         <source>The time to wait before the photo is taken</source>
         <translation>ছবি তোলার আগে অপেক্ষার সময়</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="77"/>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="94"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="84"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="101"/>
         <source>Now</source>
         <translation>এখন</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="95"/>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="110"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="102"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="117"/>
         <source>%1 seconds</source>
         <translation>%1 সেকেন্ড</translation>
     </message>
@@ -947,32 +947,32 @@
 <context>
     <name>DownloadDialog</name>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="35"/>
+        <location filename="../qml/DownloadDialog.qml" line="42"/>
         <source>Downloading %1</source>
         <translation>%1 ডাউনলোড করা হচ্ছে</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="155"/>
+        <location filename="../qml/DownloadDialog.qml" line="162"/>
         <source>&lt;b&gt;From:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;থেকে:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="160"/>
+        <location filename="../qml/DownloadDialog.qml" line="167"/>
         <source>&lt;b&gt;To:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;প্রতি:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="165"/>
+        <location filename="../qml/DownloadDialog.qml" line="172"/>
         <source>&lt;b&gt;Size:&lt;/b&gt; %1 %2B / %3 %4B</source>
         <translation>&lt;b&gt;আকার:&lt;/b&gt; %1 %2B / %3 %4B</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="173"/>
+        <location filename="../qml/DownloadDialog.qml" line="180"/>
         <source>&lt;b&gt;Speed:&lt;/b&gt; %1 %2B/s</source>
         <translation>&lt;b&gt;গতি:&lt;/b&gt; %1 %2B/s</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="179"/>
+        <location filename="../qml/DownloadDialog.qml" line="186"/>
         <source>&lt;b&gt;Time remaining:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;অবশিষ্ট সময়:&lt;/b&gt; %1</translation>
     </message>
@@ -980,7 +980,7 @@
 <context>
     <name>DownloadFailedDialog</name>
     <message>
-        <location filename="../qml/DownloadFailedDialog.qml" line="34"/>
+        <location filename="../qml/DownloadFailedDialog.qml" line="41"/>
         <source>Download failed</source>
         <translation>ডাউনলোড ব্যর্থ হয়েছে</translation>
     </message>
@@ -988,12 +988,12 @@
 <context>
     <name>DownloadSucceededDialog</name>
     <message>
-        <location filename="../qml/DownloadSucceededDialog.qml" line="34"/>
+        <location filename="../qml/DownloadSucceededDialog.qml" line="41"/>
         <source>Download ready</source>
         <translation>ডাউনলোড প্রস্তুত</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadSucceededDialog.qml" line="52"/>
+        <location filename="../qml/DownloadSucceededDialog.qml" line="59"/>
         <source>Install the virtual camera?</source>
         <translation>ভার্চুয়াল ক্যামেরা ইনস্টল করবেন?</translation>
     </message>
@@ -3659,7 +3659,7 @@
         <translation>যোগ করার জন্য ক্যামেরা নির্বাচন করুন</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddCamera.qml" line="55"/>
+        <location filename="../qml/VideoInputAddCamera.qml" line="65"/>
         <source>Camera</source>
         <translation>ক্যামেরা</translation>
     </message>
@@ -3667,81 +3667,81 @@
 <context>
     <name>VideoInputAddEdit</name>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="97"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="107"/>
         <source>Rename text source</source>
         <translation>টেক্সট উৎসের নাম পরিবর্তন</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="103"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="113"/>
         <source>Leave empty to use the color</source>
         <translation>রং ব্যবহার করতে খালি রাখুন</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="104"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="114"/>
         <source>Rename color source</source>
         <translation>রঙের উৎসের নাম পরিবর্তন</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="108"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="118"/>
         <source>Edit media file source</source>
         <translation>মিডিয়া ফাইল উৎস সম্পাদনা</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="112"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="122"/>
         <source>Edit media URL source</source>
         <translation>মিডিয়া URL উৎস সম্পাদনা</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="116"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="126"/>
         <source>Add media file source</source>
         <translation>মিডিয়া ফাইল উৎস যোগ</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="117"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="127"/>
         <source>Add media URL source</source>
         <translation>মিডিয়া URL উৎস যোগ</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="151"/>
-        <location filename="../qml/VideoInputAddEdit.qml" line="198"/>
-        <location filename="../qml/VideoInputAddEdit.qml" line="243"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="161"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="208"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="253"/>
         <source>Description</source>
         <translation>বিবরণ</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="157"/>
-        <location filename="../qml/VideoInputAddEdit.qml" line="204"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="167"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="214"/>
         <source>Source title</source>
         <translation>উৎসের শিরোনাম</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="167"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="177"/>
         <source>Path</source>
         <translation>পাথ</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="177"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="187"/>
         <source>File path</source>
         <translation>ফাইলের পাথ</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="178"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="188"/>
         <source>Search file to use as source</source>
         <translation>উৎস হিসেবে ব্যবহারের জন্য ফাইল খুঁজুন</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="214"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="224"/>
         <source>URL</source>
         <translation>URL</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="96"/>
-        <location filename="../qml/VideoInputAddEdit.qml" line="249"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="106"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="259"/>
         <source>Leave empty to use the text</source>
         <translation>টেক্সট ব্যবহার করতে খালি রাখুন</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="309"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="319"/>
         <source>Choose the file to add as source</source>
         <translation>উৎস হিসেবে যোগ করার ফাইল নির্বাচন করুন</translation>
     </message>
@@ -3754,7 +3754,7 @@
         <translation>যোগ করার জন্য স্ক্রিন নির্বাচন করুন</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddScreen.qml" line="55"/>
+        <location filename="../qml/VideoInputAddScreen.qml" line="65"/>
         <source>Screen</source>
         <translation>স্ক্রিন</translation>
     </message>
@@ -3767,7 +3767,7 @@
         <translation>যোগ করার জন্য উইন্ডো নির্বাচন করুন</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddWindow.qml" line="55"/>
+        <location filename="../qml/VideoInputAddWindow.qml" line="65"/>
         <source>Window</source>
         <translation>উইন্ডো</translation>
     </message>
@@ -3967,53 +3967,53 @@
 <context>
     <name>VideoOutputAddEdit</name>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="82"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="90"/>
         <source>Edit Virtual Camera</source>
         <translation>ভার্চুয়াল ক্যামেরা সম্পাদনা করুন</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="83"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="91"/>
         <source>Add Virtual Camera</source>
         <translation>ভার্চুয়াল ক্যামেরা যোগ করুন</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="134"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="142"/>
         <source>Virtual camera name</source>
         <translation>ভার্চুয়াল ক্যামেরার নাম</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="157"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="165"/>
         <source>Format</source>
         <translation>ফরম্যাট</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="172"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="180"/>
         <source>Can&apos;t edit the virtual camera</source>
         <translation>ভার্চুয়াল ক্যামেরা সম্পাদনা করা যাচ্ছে না</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="173"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="181"/>
         <source>Can&apos;t add the virtual camera</source>
         <translation>ভার্চুয়াল ক্যামেরা যোগ করা যাচ্ছে না</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="115"/>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="182"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="123"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="190"/>
         <source>Error editing the virtual camera</source>
         <translation>ভার্চুয়াল ক্যামেরা সম্পাদনায় ত্রুটি</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="183"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="191"/>
         <source>Error adding the virtual camera</source>
         <translation>ভার্চুয়াল ক্যামেরা যোগ করতে ত্রুটি</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="184"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="192"/>
         <source>Camera description can&apos;t be empty.</source>
         <translation>ক্যামেরার বর্ণনা খালি থাকতে পারে না।</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="106"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="114"/>
         <source>Error creating the virtual camera</source>
         <translation>ভার্চুয়াল ক্যামেরা তৈরি করতে ত্রুটি</translation>
     </message>
@@ -4026,37 +4026,37 @@
         <translation>ভার্চুয়াল ক্যামেরা আউটপুট ছবি</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="75"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="82"/>
         <source>Virtual camera default output picture</source>
         <translation>ভার্চুয়াল ক্যামেরা ডিফল্ট আউটপুট ছবি</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="76"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="83"/>
         <source>Search image to use as default output picture</source>
         <translation>ডিফল্ট আউটপুট ছবি হিসেবে ব্যবহারের জন্য ছবি অনুসন্ধান করুন</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="97"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="104"/>
         <source>Can&apos;t set virtual camera picture</source>
         <translation>ভার্চুয়াল ক্যামেরা ছবি সেট করা যাচ্ছে না</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="101"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="108"/>
         <source>Error Removing Virtual Cameras</source>
         <translation>ভার্চুয়াল ক্যামেরা অপসারণে ত্রুটি</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="113"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="120"/>
         <source>Please choose an image file</source>
         <translation>দয়া করে একটি ছবি ফাইল নির্বাচন করুন</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="115"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="122"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
         <translation>ছবির ফাইল (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="116"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="123"/>
         <source>All files (*)</source>
         <translation>সব ফাইল (*)</translation>
     </message>

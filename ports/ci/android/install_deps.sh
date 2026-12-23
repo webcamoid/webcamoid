@@ -161,6 +161,12 @@ pacman --noconfirm --needed -S \
     qt6-svg \
     qt6-tools
 
+plat6formPath=/opt/android-sdk/platforms/android-${ANDROID_TARGET_PLATFORM}
+
+if [ -e "${plat6formPath}.0" ]; then
+    ln -s "${plat6formPath}.0" "${plat6formPath}"
+fi
+
 for arch_ in $(echo "${TARGET_ARCH}" | tr ":" "\n"); do
     envArch=${arch_}
 

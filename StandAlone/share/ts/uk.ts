@@ -166,7 +166,7 @@
         <translation>Виберіть джерело аудіо для додавання</translation>
     </message>
     <message>
-        <location filename="../qml/AudioInputAdd.qml" line="55"/>
+        <location filename="../qml/AudioInputAdd.qml" line="62"/>
         <source>Audio input</source>
         <translation>Аудіовхід</translation>
     </message>
@@ -179,24 +179,24 @@
         <translation>Налаштування аудіовходу</translation>
     </message>
     <message>
-        <location filename="../qml/AudioInputDeviceOptions.qml" line="124"/>
+        <location filename="../qml/AudioInputDeviceOptions.qml" line="131"/>
         <source>Sample Format</source>
         <extracomment>A sample represents the strength of the wave at a certain time. A sample can be expressed as the number of bits defining it (more bits better sound), the type of data representing it (signed integer, unsigned integer, floating point), and the endianness of the data (big endian, little endian). The sample format is the representation of that information. For example, &apos;s16le&apos; means that each sample format is represented by a 16 bits signed integer arranged as little endian.</extracomment>
         <translation>Формат семплу</translation>
     </message>
     <message>
-        <location filename="../qml/AudioInputDeviceOptions.qml" line="142"/>
+        <location filename="../qml/AudioInputDeviceOptions.qml" line="149"/>
         <source>Channels</source>
         <translation>Канали</translation>
     </message>
     <message>
-        <location filename="../qml/AudioInputDeviceOptions.qml" line="161"/>
+        <location filename="../qml/AudioInputDeviceOptions.qml" line="168"/>
         <source>Sample Rate</source>
         <extracomment>Number of audio samples per channel to be played per second.</extracomment>
         <translation>Частота дискретизації</translation>
     </message>
     <message>
-        <location filename="../qml/AudioInputDeviceOptions.qml" line="188"/>
+        <location filename="../qml/AudioInputDeviceOptions.qml" line="195"/>
         <source>Latency (ms)</source>
         <extracomment>The latency is the amount of accumulated audio ready to play, measured in time. Higher latency == smoother audio playback, but more desynchronization with the video. Lowerer latency == audio synchronization near to the video, but glitchy audio playback. https://en.wikipedia.org/wiki/Latency_(audio)</extracomment>
         <translation>Затримка (мс)</translation>
@@ -244,29 +244,29 @@
         <translation>Параметри аудіопристрою</translation>
     </message>
     <message>
-        <location filename="../qml/AudioOutputDeviceOptions.qml" line="120"/>
+        <location filename="../qml/AudioOutputDeviceOptions.qml" line="127"/>
         <source>Audio input</source>
         <translation>Аудіовхід</translation>
     </message>
     <message>
-        <location filename="../qml/AudioOutputDeviceOptions.qml" line="186"/>
+        <location filename="../qml/AudioOutputDeviceOptions.qml" line="193"/>
         <source>Sample Format</source>
         <extracomment>An sample represents the strength of the wave at a certain time. A sample can be expressed as the number of bits defining it (more bits better sound), the type of data representing it (signed integer, unsigned integer, floating point), and the endianness of the data (big endian, little endian). The sample format is the representation of that information. For example, &apos;s16le&apos; means that each sample format is represented by a 16 bits signed integer arranged as little endian.</extracomment>
         <translation>Формат семплу</translation>
     </message>
     <message>
-        <location filename="../qml/AudioOutputDeviceOptions.qml" line="207"/>
+        <location filename="../qml/AudioOutputDeviceOptions.qml" line="214"/>
         <source>Channels</source>
         <translation>Канали</translation>
     </message>
     <message>
-        <location filename="../qml/AudioOutputDeviceOptions.qml" line="229"/>
+        <location filename="../qml/AudioOutputDeviceOptions.qml" line="236"/>
         <source>Sample Rate</source>
         <extracomment>Number of audio samples per channel to be played per second.</extracomment>
         <translation>Частота дискретизації</translation>
     </message>
     <message>
-        <location filename="../qml/AudioOutputDeviceOptions.qml" line="259"/>
+        <location filename="../qml/AudioOutputDeviceOptions.qml" line="266"/>
         <source>Latency (ms)</source>
         <extracomment>The latency is the amount of accumulated audio ready to play, measured in time. Higher latency == smoother audio playback, but more desynchronization with the video. Lowerer latency == audio synchronization near to the video, but glitchy audio playback. https://en.wikipedia.org/wiki/Latency_(audio)</extracomment>
         <translation>Затримка (мс)</translation>
@@ -293,39 +293,39 @@
         <translation>Налаштування захоплення зображень</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="58"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="65"/>
         <source>Use flash</source>
         <translation>Використовувати спалах</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="61"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="68"/>
         <source>Use flash when taking a photo</source>
         <translation>Використовувати спалах при фотографуванні</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="66"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="73"/>
         <source>Delay</source>
         <translation>Затримка</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="70"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="77"/>
         <source>Photo timer</source>
         <translation>Таймер фотографії</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="71"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="78"/>
         <source>The time to wait before the photo is taken</source>
         <translation>Час очікування перед зйомкою фотографії</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="77"/>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="94"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="84"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="101"/>
         <source>Now</source>
         <translation>Зараз</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="95"/>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="110"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="102"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="117"/>
         <source>%1 seconds</source>
         <translation>%1 секунд</translation>
     </message>
@@ -947,32 +947,32 @@
 <context>
     <name>DownloadDialog</name>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="35"/>
+        <location filename="../qml/DownloadDialog.qml" line="42"/>
         <source>Downloading %1</source>
         <translation>Завантаження %1</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="155"/>
+        <location filename="../qml/DownloadDialog.qml" line="162"/>
         <source>&lt;b&gt;From:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;З:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="160"/>
+        <location filename="../qml/DownloadDialog.qml" line="167"/>
         <source>&lt;b&gt;To:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;До:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="165"/>
+        <location filename="../qml/DownloadDialog.qml" line="172"/>
         <source>&lt;b&gt;Size:&lt;/b&gt; %1 %2B / %3 %4B</source>
         <translation>&lt;b&gt;Розмір:&lt;/b&gt; %1 %2Б / %3 %4Б</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="173"/>
+        <location filename="../qml/DownloadDialog.qml" line="180"/>
         <source>&lt;b&gt;Speed:&lt;/b&gt; %1 %2B/s</source>
         <translation>&lt;b&gt;Швидкість:&lt;/b&gt; %1 %2Б/с</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="179"/>
+        <location filename="../qml/DownloadDialog.qml" line="186"/>
         <source>&lt;b&gt;Time remaining:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;Залишилось часу:&lt;/b&gt; %1</translation>
     </message>
@@ -980,7 +980,7 @@
 <context>
     <name>DownloadFailedDialog</name>
     <message>
-        <location filename="../qml/DownloadFailedDialog.qml" line="34"/>
+        <location filename="../qml/DownloadFailedDialog.qml" line="41"/>
         <source>Download failed</source>
         <translation>Завантаження не вдалося</translation>
     </message>
@@ -988,12 +988,12 @@
 <context>
     <name>DownloadSucceededDialog</name>
     <message>
-        <location filename="../qml/DownloadSucceededDialog.qml" line="34"/>
+        <location filename="../qml/DownloadSucceededDialog.qml" line="41"/>
         <source>Download ready</source>
         <translation>Завантаження готове</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadSucceededDialog.qml" line="52"/>
+        <location filename="../qml/DownloadSucceededDialog.qml" line="59"/>
         <source>Install the virtual camera?</source>
         <translation>Встановити віртуальну камеру?</translation>
     </message>
@@ -3660,7 +3660,7 @@
         <translation>Виберіть камеру для додавання</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddCamera.qml" line="55"/>
+        <location filename="../qml/VideoInputAddCamera.qml" line="65"/>
         <source>Camera</source>
         <translation>Камера</translation>
     </message>
@@ -3668,81 +3668,81 @@
 <context>
     <name>VideoInputAddEdit</name>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="97"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="107"/>
         <source>Rename text source</source>
         <translation>Перейменувати текстове джерело</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="103"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="113"/>
         <source>Leave empty to use the color</source>
         <translation>Залиште порожнім, щоб використовувати колір</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="104"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="114"/>
         <source>Rename color source</source>
         <translation>Перейменувати джерело кольору</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="108"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="118"/>
         <source>Edit media file source</source>
         <translation>Редагувати джерело медіафайлу</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="112"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="122"/>
         <source>Edit media URL source</source>
         <translation>Редагувати URL-джерело медіа</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="116"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="126"/>
         <source>Add media file source</source>
         <translation>Додати джерело медіафайлу</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="117"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="127"/>
         <source>Add media URL source</source>
         <translation>Додати URL-джерело медіа</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="151"/>
-        <location filename="../qml/VideoInputAddEdit.qml" line="198"/>
-        <location filename="../qml/VideoInputAddEdit.qml" line="243"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="161"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="208"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="253"/>
         <source>Description</source>
         <translation>Опис</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="157"/>
-        <location filename="../qml/VideoInputAddEdit.qml" line="204"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="167"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="214"/>
         <source>Source title</source>
         <translation>Назва джерела</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="167"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="177"/>
         <source>Path</source>
         <translation>Шлях</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="177"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="187"/>
         <source>File path</source>
         <translation>Шлях до файлу</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="178"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="188"/>
         <source>Search file to use as source</source>
         <translation>Знайти файл для використання як джерело</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="214"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="224"/>
         <source>URL</source>
         <translation>URL-адреса</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="96"/>
-        <location filename="../qml/VideoInputAddEdit.qml" line="249"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="106"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="259"/>
         <source>Leave empty to use the text</source>
         <translation>Залиште порожнім, щоб використовувати текст</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="309"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="319"/>
         <source>Choose the file to add as source</source>
         <translation>Виберіть файл для додавання як джерело</translation>
     </message>
@@ -3755,7 +3755,7 @@
         <translation>Виберіть екран для додавання</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddScreen.qml" line="55"/>
+        <location filename="../qml/VideoInputAddScreen.qml" line="65"/>
         <source>Screen</source>
         <translation>Екран</translation>
     </message>
@@ -3768,7 +3768,7 @@
         <translation>Виберіть вікно для додавання</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddWindow.qml" line="55"/>
+        <location filename="../qml/VideoInputAddWindow.qml" line="65"/>
         <source>Window</source>
         <translation>Вікно</translation>
     </message>
@@ -3968,53 +3968,53 @@
 <context>
     <name>VideoOutputAddEdit</name>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="82"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="90"/>
         <source>Edit Virtual Camera</source>
         <translation>Редагувати віртуальну камеру</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="83"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="91"/>
         <source>Add Virtual Camera</source>
         <translation>Додати віртуальну камеру</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="134"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="142"/>
         <source>Virtual camera name</source>
         <translation>Назва віртуальної камери</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="157"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="165"/>
         <source>Format</source>
         <translation>Формат</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="172"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="180"/>
         <source>Can&apos;t edit the virtual camera</source>
         <translation>Не вдається редагувати віртуальну камеру</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="173"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="181"/>
         <source>Can&apos;t add the virtual camera</source>
         <translation>Не вдається додати віртуальну камеру</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="115"/>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="182"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="123"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="190"/>
         <source>Error editing the virtual camera</source>
         <translation>Помилка редагування віртуальної камери</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="183"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="191"/>
         <source>Error adding the virtual camera</source>
         <translation>Помилка додавання віртуальної камери</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="184"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="192"/>
         <source>Camera description can&apos;t be empty.</source>
         <translation>Опис камери не може бути порожнім.</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="106"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="114"/>
         <source>Error creating the virtual camera</source>
         <translation>Помилка створення віртуальної камери</translation>
     </message>
@@ -4027,37 +4027,37 @@
         <translation>Вихідне зображення віртуальної камери</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="75"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="82"/>
         <source>Virtual camera default output picture</source>
         <translation>Типове вихідне зображення віртуальної камери</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="76"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="83"/>
         <source>Search image to use as default output picture</source>
         <translation>Знайти зображення для використання як типове вихідне зображення</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="97"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="104"/>
         <source>Can&apos;t set virtual camera picture</source>
         <translation>Не вдається встановити зображення віртуальної камери</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="101"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="108"/>
         <source>Error Removing Virtual Cameras</source>
         <translation>Помилка видалення віртуальних камер</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="113"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="120"/>
         <source>Please choose an image file</source>
         <translation>Будь ласка, оберіть файл зображення</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="115"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="122"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
         <translation>Файли зображень (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="116"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="123"/>
         <source>All files (*)</source>
         <translation>Усі файли (*)</translation>
     </message>

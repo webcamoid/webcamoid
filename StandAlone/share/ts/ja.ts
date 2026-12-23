@@ -166,7 +166,7 @@
         <translation>追加するオーディオソースを選択</translation>
     </message>
     <message>
-        <location filename="../qml/AudioInputAdd.qml" line="55"/>
+        <location filename="../qml/AudioInputAdd.qml" line="62"/>
         <source>Audio input</source>
         <translation>オーディオ入力</translation>
     </message>
@@ -179,24 +179,24 @@
         <translation>オーディオ入力設定</translation>
     </message>
     <message>
-        <location filename="../qml/AudioInputDeviceOptions.qml" line="124"/>
+        <location filename="../qml/AudioInputDeviceOptions.qml" line="131"/>
         <source>Sample Format</source>
         <extracomment>A sample represents the strength of the wave at a certain time. A sample can be expressed as the number of bits defining it (more bits better sound), the type of data representing it (signed integer, unsigned integer, floating point), and the endianness of the data (big endian, little endian). The sample format is the representation of that information. For example, &apos;s16le&apos; means that each sample format is represented by a 16 bits signed integer arranged as little endian.</extracomment>
         <translation>サンプル形式</translation>
     </message>
     <message>
-        <location filename="../qml/AudioInputDeviceOptions.qml" line="142"/>
+        <location filename="../qml/AudioInputDeviceOptions.qml" line="149"/>
         <source>Channels</source>
         <translation>チャンネル</translation>
     </message>
     <message>
-        <location filename="../qml/AudioInputDeviceOptions.qml" line="161"/>
+        <location filename="../qml/AudioInputDeviceOptions.qml" line="168"/>
         <source>Sample Rate</source>
         <extracomment>Number of audio samples per channel to be played per second.</extracomment>
         <translation>サンプルレート</translation>
     </message>
     <message>
-        <location filename="../qml/AudioInputDeviceOptions.qml" line="188"/>
+        <location filename="../qml/AudioInputDeviceOptions.qml" line="195"/>
         <source>Latency (ms)</source>
         <extracomment>The latency is the amount of accumulated audio ready to play, measured in time. Higher latency == smoother audio playback, but more desynchronization with the video. Lowerer latency == audio synchronization near to the video, but glitchy audio playback. https://en.wikipedia.org/wiki/Latency_(audio)</extracomment>
         <translation>遅延 (ms)</translation>
@@ -244,29 +244,29 @@
         <translation>オーディオデバイスオプション</translation>
     </message>
     <message>
-        <location filename="../qml/AudioOutputDeviceOptions.qml" line="120"/>
+        <location filename="../qml/AudioOutputDeviceOptions.qml" line="127"/>
         <source>Audio input</source>
         <translation>オーディオ入力</translation>
     </message>
     <message>
-        <location filename="../qml/AudioOutputDeviceOptions.qml" line="186"/>
+        <location filename="../qml/AudioOutputDeviceOptions.qml" line="193"/>
         <source>Sample Format</source>
         <extracomment>An sample represents the strength of the wave at a certain time. A sample can be expressed as the number of bits defining it (more bits better sound), the type of data representing it (signed integer, unsigned integer, floating point), and the endianness of the data (big endian, little endian). The sample format is the representation of that information. For example, &apos;s16le&apos; means that each sample format is represented by a 16 bits signed integer arranged as little endian.</extracomment>
         <translation>サンプル形式</translation>
     </message>
     <message>
-        <location filename="../qml/AudioOutputDeviceOptions.qml" line="207"/>
+        <location filename="../qml/AudioOutputDeviceOptions.qml" line="214"/>
         <source>Channels</source>
         <translation>チャンネル</translation>
     </message>
     <message>
-        <location filename="../qml/AudioOutputDeviceOptions.qml" line="229"/>
+        <location filename="../qml/AudioOutputDeviceOptions.qml" line="236"/>
         <source>Sample Rate</source>
         <extracomment>Number of audio samples per channel to be played per second.</extracomment>
         <translation>サンプルレート</translation>
     </message>
     <message>
-        <location filename="../qml/AudioOutputDeviceOptions.qml" line="259"/>
+        <location filename="../qml/AudioOutputDeviceOptions.qml" line="266"/>
         <source>Latency (ms)</source>
         <extracomment>The latency is the amount of accumulated audio ready to play, measured in time. Higher latency == smoother audio playback, but more desynchronization with the video. Lowerer latency == audio synchronization near to the video, but glitchy audio playback. https://en.wikipedia.org/wiki/Latency_(audio)</extracomment>
         <translation>遅延 (ms)</translation>
@@ -293,39 +293,39 @@
         <translation>画像キャプチャ設定</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="58"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="65"/>
         <source>Use flash</source>
         <translation>フラッシュを使用</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="61"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="68"/>
         <source>Use flash when taking a photo</source>
         <translation>写真撮影時にフラッシュを使用</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="66"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="73"/>
         <source>Delay</source>
         <translation>遅延</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="70"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="77"/>
         <source>Photo timer</source>
         <translation>写真タイマー</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="71"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="78"/>
         <source>The time to wait before the photo is taken</source>
         <translation>写真撮影前の待機時間</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="77"/>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="94"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="84"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="101"/>
         <source>Now</source>
         <translation>今すぐ</translation>
     </message>
     <message>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="95"/>
-        <location filename="../qml/CaptureSettingsDialog.qml" line="110"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="102"/>
+        <location filename="../qml/CaptureSettingsDialog.qml" line="117"/>
         <source>%1 seconds</source>
         <translation>%1 秒</translation>
     </message>
@@ -947,32 +947,32 @@
 <context>
     <name>DownloadDialog</name>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="35"/>
+        <location filename="../qml/DownloadDialog.qml" line="42"/>
         <source>Downloading %1</source>
         <translation>%1 をダウンロード中</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="155"/>
+        <location filename="../qml/DownloadDialog.qml" line="162"/>
         <source>&lt;b&gt;From:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;送信元:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="160"/>
+        <location filename="../qml/DownloadDialog.qml" line="167"/>
         <source>&lt;b&gt;To:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;宛先:&lt;/b&gt; %1</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="165"/>
+        <location filename="../qml/DownloadDialog.qml" line="172"/>
         <source>&lt;b&gt;Size:&lt;/b&gt; %1 %2B / %3 %4B</source>
         <translation>&lt;b&gt;サイズ:&lt;/b&gt; %1 %2B / %3 %4B</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="173"/>
+        <location filename="../qml/DownloadDialog.qml" line="180"/>
         <source>&lt;b&gt;Speed:&lt;/b&gt; %1 %2B/s</source>
         <translation>&lt;b&gt;速度:&lt;/b&gt; %1 %2B/s</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadDialog.qml" line="179"/>
+        <location filename="../qml/DownloadDialog.qml" line="186"/>
         <source>&lt;b&gt;Time remaining:&lt;/b&gt; %1</source>
         <translation>&lt;b&gt;残り時間:&lt;/b&gt; %1</translation>
     </message>
@@ -980,7 +980,7 @@
 <context>
     <name>DownloadFailedDialog</name>
     <message>
-        <location filename="../qml/DownloadFailedDialog.qml" line="34"/>
+        <location filename="../qml/DownloadFailedDialog.qml" line="41"/>
         <source>Download failed</source>
         <translation>ダウンロードに失敗しました</translation>
     </message>
@@ -988,12 +988,12 @@
 <context>
     <name>DownloadSucceededDialog</name>
     <message>
-        <location filename="../qml/DownloadSucceededDialog.qml" line="34"/>
+        <location filename="../qml/DownloadSucceededDialog.qml" line="41"/>
         <source>Download ready</source>
         <translation>ダウンロード完了</translation>
     </message>
     <message>
-        <location filename="../qml/DownloadSucceededDialog.qml" line="52"/>
+        <location filename="../qml/DownloadSucceededDialog.qml" line="59"/>
         <source>Install the virtual camera?</source>
         <translation>仮想カメラをインストールしますか？</translation>
     </message>
@@ -3658,7 +3658,7 @@
         <translation>追加するカメラを選択</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddCamera.qml" line="55"/>
+        <location filename="../qml/VideoInputAddCamera.qml" line="65"/>
         <source>Camera</source>
         <translation>カメラ</translation>
     </message>
@@ -3666,81 +3666,81 @@
 <context>
     <name>VideoInputAddEdit</name>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="97"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="107"/>
         <source>Rename text source</source>
         <translation>テキストソースの名前を変更</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="103"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="113"/>
         <source>Leave empty to use the color</source>
         <translation>色を使用する場合は空欄にしてください</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="104"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="114"/>
         <source>Rename color source</source>
         <translation>カラーソースの名前を変更</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="108"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="118"/>
         <source>Edit media file source</source>
         <translation>メディアファイルソースを編集</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="112"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="122"/>
         <source>Edit media URL source</source>
         <translation>メディアURLソースを編集</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="116"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="126"/>
         <source>Add media file source</source>
         <translation>メディアファイルソースを追加</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="117"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="127"/>
         <source>Add media URL source</source>
         <translation>メディアURLソースを追加</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="151"/>
-        <location filename="../qml/VideoInputAddEdit.qml" line="198"/>
-        <location filename="../qml/VideoInputAddEdit.qml" line="243"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="161"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="208"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="253"/>
         <source>Description</source>
         <translation>説明</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="157"/>
-        <location filename="../qml/VideoInputAddEdit.qml" line="204"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="167"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="214"/>
         <source>Source title</source>
         <translation>ソース名</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="167"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="177"/>
         <source>Path</source>
         <translation>パス</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="177"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="187"/>
         <source>File path</source>
         <translation>ファイルパス</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="178"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="188"/>
         <source>Search file to use as source</source>
         <translation>ソースとして使用するファイルを検索</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="214"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="224"/>
         <source>URL</source>
         <translation>URL</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="96"/>
-        <location filename="../qml/VideoInputAddEdit.qml" line="249"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="106"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="259"/>
         <source>Leave empty to use the text</source>
         <translation>テキストを使用する場合は空欄にしてください</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddEdit.qml" line="309"/>
+        <location filename="../qml/VideoInputAddEdit.qml" line="319"/>
         <source>Choose the file to add as source</source>
         <translation>ソースとして追加するファイルを選択</translation>
     </message>
@@ -3753,7 +3753,7 @@
         <translation>追加する画面を選択</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddScreen.qml" line="55"/>
+        <location filename="../qml/VideoInputAddScreen.qml" line="65"/>
         <source>Screen</source>
         <translation>画面</translation>
     </message>
@@ -3766,7 +3766,7 @@
         <translation>追加するウィンドウを選択</translation>
     </message>
     <message>
-        <location filename="../qml/VideoInputAddWindow.qml" line="55"/>
+        <location filename="../qml/VideoInputAddWindow.qml" line="65"/>
         <source>Window</source>
         <translation>ウィンドウ</translation>
     </message>
@@ -3966,53 +3966,53 @@
 <context>
     <name>VideoOutputAddEdit</name>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="82"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="90"/>
         <source>Edit Virtual Camera</source>
         <translation>仮想カメラを編集</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="83"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="91"/>
         <source>Add Virtual Camera</source>
         <translation>仮想カメラを追加</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="134"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="142"/>
         <source>Virtual camera name</source>
         <translation>仮想カメラ名</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="157"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="165"/>
         <source>Format</source>
         <translation>形式</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="172"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="180"/>
         <source>Can&apos;t edit the virtual camera</source>
         <translation>仮想カメラを編集できません</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="173"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="181"/>
         <source>Can&apos;t add the virtual camera</source>
         <translation>仮想カメラを追加できません</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="115"/>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="182"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="123"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="190"/>
         <source>Error editing the virtual camera</source>
         <translation>仮想カメラの編集エラー</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="183"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="191"/>
         <source>Error adding the virtual camera</source>
         <translation>仮想カメラの追加エラー</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="184"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="192"/>
         <source>Camera description can&apos;t be empty.</source>
         <translation>カメラの説明は空にできません。</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputAddEdit.qml" line="106"/>
+        <location filename="../qml/VideoOutputAddEdit.qml" line="114"/>
         <source>Error creating the virtual camera</source>
         <translation>仮想カメラの作成エラー</translation>
     </message>
@@ -4025,37 +4025,37 @@
         <translation>仮想カメラ出力画像</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="75"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="82"/>
         <source>Virtual camera default output picture</source>
         <translation>仮想カメラデフォルト出力画像</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="76"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="83"/>
         <source>Search image to use as default output picture</source>
         <translation>デフォルト出力画像として使用する画像を検索</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="97"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="104"/>
         <source>Can&apos;t set virtual camera picture</source>
         <translation>仮想カメラ画像を設定できません</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="101"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="108"/>
         <source>Error Removing Virtual Cameras</source>
         <translation>仮想カメラの削除エラー</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="113"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="120"/>
         <source>Please choose an image file</source>
         <translation>画像ファイルを選択してください</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="115"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="122"/>
         <source>Image files (*.png *.jpg *.jpeg *.bmp *.gif *.webp)</source>
         <translation>すべてのファイル（*）</translation>
     </message>
     <message>
-        <location filename="../qml/VideoOutputPicture.qml" line="116"/>
+        <location filename="../qml/VideoOutputPicture.qml" line="123"/>
         <source>All files (*)</source>
         <translation>ネットワークカメラを追加</translation>
     </message>
