@@ -39,7 +39,7 @@ class AkSimdRVVI32
 
         inline size_t size() const
         {
-            return qMin(this->m_size, AKSIMDRVVI32_DEFAULT_SIZE);
+            return qMin<size_t>(this->m_size, AKSIMDRVVI32_DEFAULT_SIZE);
         }
 
         inline static void end()
@@ -93,9 +93,10 @@ class AkSimdRVVI32
 
         inline VectorType sdiv(VectorType a, VectorType b) const
         {
-            auto mask = __riscv_vmseq_vx_i32m1_b32(b, 0, this->m_size);
+            auto mask = __riscv_vmsne_vx_i32m1_b32(b, 0, this->m_size);
+            auto zero = __riscv_vmv_v_x_i32m1(0, this->m_size);
 
-            return __riscv_vdiv_vv_i32m1_m(mask, a, b, this->m_size);
+            return __riscv_vdiv_vv_i32m1_mu(mask, zero, a, b, this->m_size);
         }
 
         inline VectorType sdiv(VectorType a, NativeType b) const
@@ -108,10 +109,7 @@ class AkSimdRVVI32
 
         inline VectorType shr(VectorType a, size_t shift) const
         {
-            auto av = __riscv_vreinterpret_v_i32m1_u32m1(a);
-            auto r = __riscv_vsrl_vx_u32m1(av, shift, this->m_size);
-
-            return __riscv_vreinterpret_v_u32m1_i32m1(r);
+            return __riscv_vsra_vx_i32m1(a, shift, this->m_size);
         }
 
         inline VectorType min(VectorType a, VectorType b) const
